@@ -2,7 +2,7 @@
 
 Tudo o que fizemos para montar o **Todero**, a loja de soluções para casa com pagamento na entrega na Colômbia: os 35 produtos, a pesquisa de anúncios na Adminer, os custos na Drop Latam, as imagens feitas no GPT e a loja montada.
 
-**Painel visual (comece por aqui):** (link do painel)
+**Painel visual (comece por aqui):** https://claude.ai/artifact/Br7kkdiD4ksJyPD4QV6XL2
 **Prévia da loja funcionando:** https://claude.ai/artifact/XrujwRyTB5zdR3D4PCND8K
 
 ## Como está organizado
