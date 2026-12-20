@@ -1,0 +1,179 @@
+{
+  "key": "Almohada-Viajera",
+  "id": "6b26232d4abce200012d3eac",
+  "head": "- text: Detalhes do Produto\n- generic: Almohada Viajera Envolvente + Kit de Viaje\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 12° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: 0%\n- paragraph: Publicado em\n- paragraph: 18/12/2026\n- paragraph: Vendido Por\n- paragraph: CO$109,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 19/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"5\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"5\"\n- link \"Página de Vendas\":\n  - /url: https://www.miloworld.co/products/almohada-viajera-envolvente-kit-de-viaje\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- paragraph: Gráfico momentaneamente indisponível. Estamos capturando a escala deste produto.\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://www.miloworld.co/products/almohada-viajera-envolvente-kit-de-viaje",
+  "chart": [],
+  "cardCount": 3,
+  "advertisers": [
+    "Central de Ofertas"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b262303dc3582587b8d30ff",
+      "advertiser": "Central de Ofertas",
+      "date": "18 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "imagem",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b262303dc3582587b8d30ff",
+      "copy": "Empieza el año viajando cómodo ✈️🚌\n\nDuerme todo el viaje con la almohada envolvente: te sostiene la cabeza por los lados y por delante.\n\n✅ Almohada de espuma con memoria\n✅ Antifaz, tapones y bolsa\n🎁 Botiquín de viaje de REGALO\n\n💵 Pagas cuando te llega.\n👉 Toca «Comprar» y pide la tuya.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "Central de Ofertas",
+        "miloworld.co",
+        "Empieza el año viajando cómodo ✈️🚌",
+        "Duerme todo el viaje con la almohada envolvente: te sostiene la cabeza por los lados y por delante.",
+        "✅ Almohada de espuma con memoria",
+        "✅ Antifaz, tapones y bolsa",
+        "🎁 Botiquín de viaje de REGALO",
+        "💵 Pagas cuando te llega."
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=775033779021665&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Kit de viaje + botiquín de regalo",
+        "Miloworld"
+      ],
+      "sales": "https://www.miloworld.co/products/almohada-viajera-envolvente-kit-de-viaje",
+      "truncated": false,
+      "file": "C01-imagem.jpg",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b25dff7bb2a10fadc8c0c67",
+      "advertiser": "Central de Ofertas",
+      "date": "18 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b25dff7bb2a10fadc8c0c67",
+      "copy": "¿Horas de bus a la costa y llegas con el cuello torcido? 😩La almohada envolvente te sostiene la cab Ver mais...",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há um dia",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "Central de Ofertas",
+        "www.miloworld.co",
+        "¿Horas de bus a la costa y llegas con el cuello torcido? 😩La almohada envolvente te sostiene la cab Ver mais...",
+        "Biblioteca",
+        "Página Venda",
+        "Duerme todo el viaje + botiquín de regalo",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=775033779021665&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Duerme todo el viaje + botiquín de regalo"
+      ],
+      "sales": "https://www.miloworld.co/products/almohada-viajera-envolvente-kit-de-viaje",
+      "truncated": true,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b262303d50ee6c9449a202a",
+      "advertiser": "Central de Ofertas",
+      "date": "18 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b262303d50ee6c9449a202a",
+      "copy": "¿Horas de bus a la costa y llegas con el cuello torcido? 😩\n\nLa almohada envolvente te sostiene la cabeza por los lados y por delante, para que duermas todo el viaje.\n\n✅ Almohada de espuma con memoria\n✅ Antifaz, tapones y bolsa para guardarla\n🎁 Botiquín de viaje de REGALO\n\n💵 Pagas cuando te llega.\n👉 Toca «Comprar» y pide la tuya.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "Central de Ofertas",
+        "www.miloworld.co",
+        "¿Horas de bus a la costa y llegas con el cuello torcido? 😩",
+        "La almohada envolvente te sostiene la cabeza por los lados y por delante, para que duermas todo el viaje.",
+        "✅ Almohada de espuma con memoria",
+        "✅ Antifaz, tapones y bolsa para guardarla",
+        "🎁 Botiquín de viaje de REGALO",
+        "💵 Pagas cuando te llega."
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=775033779021665&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Duerme todo el viaje + botiquín de regalo"
+      ],
+      "sales": "https://www.miloworld.co/products/almohada-viajera-envolvente-kit-de-viaje",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [
+      {
+        "mark": " fcod-cta fcod-brillo fcod-resplandor ",
+        "text": "Pedir ahora\nPagas al recibir · Envío gratis"
+      }
+    ],
+    "body": "Botiquín de viaje de regalo\nPaga al recibir tu pedido\nCompra fácil y segura\nAtención para tu pedido\nBotiquín de viaje de regalo\nPaga al recibir tu pedido\nCompra fácil y segura\nAtención para tu pedido\nALMOHADA VIAJERA ENVOLVENTE + KIT DE VIAJE\n\nPagas cuando lo recibes en tu casa\n\n★★★★★\n4.8\nOpiniones de viajeros\n$109.900\n+\nDe regalo: Botiquín de viaje — GRATIS\nMás apoyo al descansar\nUn kit para tu trayecto\nAcompaña tu postura\nFácil de llevar contigo\nPedir ahora\nPagas al recibir · Envío gratis\nPago contra entrega\nBotiquín de regalo\nCompra con confianza\n\nCompra 100% segura\n\n19 dic\nPediste\n22 dic\nLo despachamos\n25 dic\nTe llega y pagas\n★★★★★\nCompra verificada\nFui a visitar a mi familia en bus y esta vez sentí la cabeza más estable cuando me quedé dormido. El kit me acompañó todo el camino.\nCarlos R. · Medellín\n★★★★★\nCompra verificada\nMe gustó tener la almohada, el antifaz y los tapones juntos. En el trayecto pude acomodarme y descansar un rato con más comodidad.\nAndrea G. · Cali\n★★★★★\nCompra verificada\nEn carretera suelo moverme buscando dónde apoyar el cuello. La forma envolvente me dio una sensación de apoyo que agradecí durante el viaje.\nJorge M. · Barranquilla\nDetalles del kit viajero\nEnvío y pago\n\nVIAJES LARGOS\n\nCuando intentas dormir sentado en el bus, la cabeza se te vence y terminas despertándote para acomodarte.\n\nEn ese viaje nocturno para visitar a tu familia, buscas una postura cómoda mientras el bus sigue su camino. Pruebas con la chaqueta o te acomodas una y otra vez, pero el movimiento vuelve a cambiar tu posición. Así, el trayecto se llena de despertares para acomodarte y cuesta aprovecharlo para descansar.\n\nTU KIT DE DESCANSO\n\nPrepara tu descanso para el camino\n\nTodo lo necesario para acompañar tus momentos de descanso en carretera.\n\nLa almohada rodea el cuello por delante y por los lados para acompañar tu cabeza mientras descansas sentado. Súmale el antifaz y los tapones para los oídos: tienes tres accesorios a mano para preparar tu momento de descanso y viajar con más comodidad.\n\nCÓMO PREPARARTE\n\nTu pausa de descanso, paso a paso\n\nPrepara el kit cuando quieras descansar durante el trayecto.\n\n1\nColoca la almohada\n\nRodéate el cuello y acomoda el apoyo por delante y a los lados.\n\n2\nPrepara tu pausa\n\nPonte el antifaz y los tapones cuando quieras descansar.\n\n3\nGuárdala al terminar\n\nEnrolla la almohada y guárdala en su bolsa impermeable.\n\nEL CAMBIO\n\nUn trayecto listo para descansar\nEL PROBLEMA\n\nLa cabeza cambia de posición al dormir sentado\n\nVS\nLA SOLUCIÓN\n\nApoyo envolvente para tu pausa en el camino\n\nImagenes ilustrativas del uso del producto. Los resultados pueden variar.\n\nUn kit pensado para acompañar tus viajes\n0\nUNIDADES\nAccesorios de descanso\n\nalmohada, antifaz y tapones para tu trayecto\n\n0\nMEDIOS\nPara distintos recorridos\n\nbus, carro y avión\n\n0\nBOLSA\nAlmacenamiento práctico\n\nimpermeable y colgable del equipaje\n\nDiseño envolvente para el cuello\nEspuma con memoria\nUn kit para tu pausa\nListo para bus, carro o avión\nDiseño envolvente para el cuello\nEspuma con memoria\nUn kit para tu pausa\nListo para bus, carro o avión\nLo que suma a tu descanso viajero\nApoyo envolvente por delante y lados\nOtros no\nEspuma con memoria\nOtros no\nIncluye antifaz y tapones\nOtros no\nBolsa impermeable colgable\nOtros no\n+ Botiquín de viaje GRATIS\nOtros no\n\n¿TIENES DUDAS?\n\nLo que necesitas saber\n\nEL PRODUCTO\n\n¿Cómo se coloca la almohada?\n¿Qué incluye la compra?\n¿En qué viajes puedo usarla?\n\nPEDIDO Y ENVÍO\n\n¿El botiquín tiene costo?\n¿Puedo pagar cuando llegue?\n¿Cómo puedo consultar mi pedido?\n¿Cuánto tarda la entrega?\nGARANTÍA\n30\nDÍAS\n\nCOMPRA CON CONFIANZA\n\nQueremos que tu pedido te acompañe\n\nSi tienes alguna inquietud con tu pedido, contáctanos para revisar tu caso y orientarte sobre las opciones disponibles.\n\nPago contra entrega disponible\nBotiquín de viaje de regalo\nAtención para resolver tus dudas",
+    "checkoutTags": [],
+    "colors": {
+      "body": {
+        "bg": "rgb(249, 236, 237)",
+        "fg": "rgb(20, 17, 15)"
+      },
+      "cta": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(255, 255, 255)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(18, 18, 18)"
+      }
+    },
+    "headings": [
+      "ALMOHADA VIAJERA ENVOLVENTE + KIT DE VIAJE",
+      "Detalles del kit viajero",
+      "Envío y pago",
+      "Cuando intentas dormir sentado en el bus, la cabeza se te vence y terminas despertándote para acomodarte.",
+      "Prepara tu descanso para el camino",
+      "Tu pausa de descanso, paso a paso",
+      "Coloca la almohada",
+      "Prepara tu pausa",
+      "Guárdala al terminar",
+      "Un trayecto listo para descansar",
+      "Un kit pensado para acompañar tus viajes",
+      "Accesorios de descanso",
+      "Para distintos recorridos",
+      "Almacenamiento práctico",
+      "Lo que suma a tu descanso viajero",
+      "Lo que necesitas saber",
+      "¿Cómo se coloca la almohada?",
+      "¿Qué incluye la compra?",
+      "¿En qué viajes puedo usarla?",
+      "¿El botiquín tiene costo?",
+      "¿Puedo pagar cuando llegue?",
+      "¿Cómo puedo consultar mi pedido?",
+      "¿Cuánto tarda la entrega?",
+      "Queremos que tu pedido te acompañe"
+    ],
+    "title": "Almohada Viajera Envolvente + Kit de Viaje – Miloworld",
+    "url": "https://www.miloworld.co/products/almohada-viajera-envolvente-kit-de-viaje",
+    "blocked": false,
+    "print": "pagina-miloworld.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

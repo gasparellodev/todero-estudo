@@ -1,0 +1,240 @@
+{
+  "c": "03-Lavandería y orden",
+  "n": "Mop autoescorrível",
+  "id": "670c0e5f4a562120dfa7286c",
+  "es": "¿Te toca escurrir el trapero con la mano? Usa el balde giratorio para retirar el exceso de agua.",
+  "terms": [
+    "trapero autoescurrible 360 microfibra",
+    "mopa giratoria exprimidor integrado"
+  ],
+  "doubts": "Qual o volume do balde, peso da caixa, material e quantidade de refis? A oferta bate com o anúncio exato?",
+  "score": 5,
+  "url": "https://app.adminer.pro/users/me/products/670c0e5f4a562120dfa7286c",
+  "ads": "7",
+  "cards": [
+    {
+      "advertiser": "TECNONNEK",
+      "days": 38,
+      "key": "https://adminer.b-cdn.net/store-products/4f3c076d40730569d7b6c2b356d7d346.jpg",
+      "kind": "IMG",
+      "reuse": 1,
+      "time": "21 Oct 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f073cf4a989bc12c9b"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 57,
+      "key": "https://adminer.b-cdn.net/videos-products/512b3ab6807d66afe0745f07f2d5096e.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "02 Oct 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f02ae6324082535cdb"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 68,
+      "key": "https://adminer.b-cdn.net/videos-products/da8dc96863ddf79e3b48204248c40eec.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "21 Sep 2026",
+      "title": "{{product.description}}",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f0b0cc05e632168b78"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 69,
+      "key": "https://adminer.b-cdn.net/videos-products/1d4516215f498d933d4f979f8dd8ca5a.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "20 Sep 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f0413846dac77ff430"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 2,
+      "key": "https://adminer.b-cdn.net/store-products/4f3c076d40730569d7b6c2b356d7d346.jpg",
+      "kind": "IMG",
+      "reuse": 1,
+      "time": "24 Jul 2026",
+      "title": "Trapero grande 360 mas mopas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a6498fd3e1b579b926d24df"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 2,
+      "key": "https://adminer.b-cdn.net/videos-products/81872dde3ae8bc153d464fdf38b56de3.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "18 Jul 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a5caf02a6591cbaae94e2ef"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 1,
+      "key": "https://adminer.b-cdn.net/videos-products/f863a4c946cd63a28418ad514d9886f5.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "16 Jul 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a5937658c52adf7ee82a900"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 3,
+      "key": "https://adminer.b-cdn.net/videos-products/022446f9dc767fbd89a4721ef7de298e.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "08 Jul 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a50280946a8a73070a6c0d5"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 27,
+      "key": "https://adminer.b-cdn.net/videos-products/022446f9dc767fbd89a4721ef7de298e.mp4",
+      "kind": "VIDEO",
+      "reuse": 3,
+      "time": "18 Jun 2026",
+      "title": "📢 ultimas",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a50280923b454c84c42e3b9"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 77,
+      "key": "https://adminer.b-cdn.net/store-products/4f3c076d40730569d7b6c2b356d7d346.jpg",
+      "kind": "IMG",
+      "reuse": 1,
+      "time": "17 Jun 2026",
+      "title": "Envio gratis 🚚🚚🚚",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a98059ff4789d3dc953a77e"
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 33,
+      "key": "https://adminer.b-cdn.net/store-products/4f3c076d40730569d7b6c2b356d7d346.jpg",
+      "kind": "IMG",
+      "reuse": 1,
+      "time": "08 Jun 2026",
+      "title": "Trapero grande premiummas 3",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a5028097783f9f835dd4ec5"
+    }
+  ],
+  "chart": [
+    "16/1216/12",
+    "17/1217/12",
+    "18/1218/12",
+    "19/1219/12"
+  ],
+  "creatives": "5",
+  "peak": "29/11/2026",
+  "photoSrc": "https://adminer.b-cdn.net/store-products/da41f32d83f16c8629245732da85eac3.jpg",
+  "price": "CO$99,900.00",
+  "published": "24/06/2024",
+  "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+  "seven": "Diminuiu 47%",
+  "title": "Trapero autoescurrible 360°",
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/03-Lavandería y orden/Mop autoescorrível",
+  "final": [
+    {
+      "advertiser": "TECNONNEK",
+      "days": 38,
+      "key": "https://adminer.b-cdn.net/store-products/4f3c076d40730569d7b6c2b356d7d346.jpg",
+      "kind": "IMG",
+      "reuse": 1,
+      "time": "21 Oct 2026",
+      "title": "50% DE DESCUENTO Y COMPRA AHORA Y PAGAS EN CASA!!!!🪄 · 📢 ULTIMAS UNIDADES🚨‼️‼️‼️‼️ ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f073cf4a989bc12c9b",
+      "copy": "50% DE DESCUENTO Y COMPRA AHORA Y PAGAS EN CASA!!!!🪄\n¡😴Cansado de mojar tus manos y mancharlas con productos de limpieza tenemos la solución nuestro trapero de 360 grados🎁",
+      "cta": "Saiba mais",
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=102218731536899&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "published": "21/10/2026",
+      "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+      "src": "https://s3.wasabisys.com/images-ads/064cb895bca067dffaa64bde7aae2aff.jpg",
+      "truncated": false,
+      "file": "C01-50-de-descuento-y-compra-ahora-y-pagas-en-casa-u.jpg",
+      "sha": "b8e074b29536a1a301f7b70a7070d55a71f448c438ae927817d30e6a1443da3d",
+      "bytes": 54358
+    }
+  ],
+  "errors": [
+    "https://app.adminer.pro/users/me/ads_premium/6a50280923b454c84c42e3b9 Error: Error: Timed out after 11000ms waiting for download."
+  ],
+  "names": [
+    "TECNONNEK"
+  ],
+  "s": {
+    "faq": [],
+    "h": 9198,
+    "heads": [],
+    "tags": [
+      [
+        "",
+        "_rsi-buy-now-button-app-block-hook",
+        ""
+      ]
+    ],
+    "text": "PAGAR CON TARJETA O NEQUI\nPAGAR EN CASA",
+    "title": "TRAPERO CON BALDE 360 GRANDE EXCLUSIVO + 3 MOPA DE REGALO 🚚 ¡ENVÍO GRA – TECNONNEK OFICIAL",
+    "w": 1408,
+    "url": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+    "rawPrint": "pagina-tecnonnek.jpg"
+  },
+  "photo": "foto-produto.jpg",
+  "capturedAds": [
+    {
+      "advertiser": "TECNONNEK",
+      "days": 27,
+      "key": "https://adminer.b-cdn.net/videos-products/022446f9dc767fbd89a4721ef7de298e.mp4",
+      "kind": "VIDEO",
+      "reuse": 3,
+      "time": "18 Jun 2026",
+      "title": "50% DE DESCUENTO Y COMPRA AHORA Y PAGAS EN CASA!!!!🪄 · 📢 ULTIMAS UNIDADES🚨‼️‼️‼️‼️ ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a50280923b454c84c42e3b9",
+      "copy": "{{product.brand}}",
+      "cta": "Saiba mais",
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=102218731536899&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "published": "18/06/2026",
+      "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+      "src": "https://adminer.b-cdn.net/videos-products/022446f9dc767fbd89a4721ef7de298e.mp4",
+      "truncated": false
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 38,
+      "key": "https://adminer.b-cdn.net/store-products/4f3c076d40730569d7b6c2b356d7d346.jpg",
+      "kind": "IMG",
+      "reuse": 1,
+      "time": "21 Oct 2026",
+      "title": "50% DE DESCUENTO Y COMPRA AHORA Y PAGAS EN CASA!!!!🪄 · 📢 ULTIMAS UNIDADES🚨‼️‼️‼️‼️ ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f073cf4a989bc12c9b",
+      "copy": "50% DE DESCUENTO Y COMPRA AHORA Y PAGAS EN CASA!!!!🪄\n¡😴Cansado de mojar tus manos y mancharlas con productos de limpieza tenemos la solución nuestro trapero de 360 grados🎁",
+      "cta": "Saiba mais",
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=102218731536899&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "published": "21/10/2026",
+      "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+      "src": "https://s3.wasabisys.com/images-ads/064cb895bca067dffaa64bde7aae2aff.jpg",
+      "truncated": false
+    },
+    {
+      "advertiser": "TECNONNEK",
+      "days": 1,
+      "key": "https://adminer.b-cdn.net/videos-products/f863a4c946cd63a28418ad514d9886f5.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "16 Jul 2026",
+      "title": "50% DE DESCUENTO Y COMPRA AHORA Y PAGAS EN CASA!!!!🪄 · 📢 ULTIMAS UNIDADES🚨‼️‼️‼️‼️ ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a5937658c52adf7ee82a900",
+      "copy": "DESCUBRE EL SECRETO PARA LIMPIAR SIN MOJARSE LAS MANOS!\nTrapero de 360 grados: la solución perfecta para un hogar limpio sin esfuerzo. ¡COMPRALO AHORA Y PAGA EN CASA CON 50% DE DESCUENTO!",
+      "cta": "Saiba mais",
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=102218731536899&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "published": "16/07/2026",
+      "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+      "src": "https://adminer.b-cdn.net/videos-products/f863a4c946cd63a28418ad514d9886f5.mp4",
+      "truncated": false
+    }
+  ]
+}

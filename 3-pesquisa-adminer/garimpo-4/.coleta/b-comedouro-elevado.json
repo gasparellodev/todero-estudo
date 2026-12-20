@@ -1,0 +1,983 @@
+{
+  "target": {
+    "slug": "comedouro-elevado",
+    "label": "PetBowl Pro | Comedero Elevado x 2 unidades",
+    "admin": "https://app.adminer.pro/users/me/products/6b0135271250470001cc6805",
+    "sales": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades?variant=50383158673600",
+    "lastAd": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades?variant=50383158673600",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Comedero-Elevado/C01-Dois-gatos-e-alavanca.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b21eaf8f2c65cf0dad88df1",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** gatos utilizando comedouros coloridos. **5,2s:** acionamento da fixação na base. **8–10,5s:** alimentação e ajuste de altura. **13s:** consumo de água. **15,7–18,4s:** abastecimento e retirada do recipiente. Legendas enfatizam estabilidade, tamanho e organização. Sem preço ou CTA identificado. **Hipótese de adaptação.** **Prova funcional múltipla:** animal usando, fixação, regulagem e limpeza. Cada função pode ser verificada separadamente.",
+        "id": "C01",
+        "advertiser": "NAIA",
+        "reuse": 4,
+        "days": 19
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Comedero-Elevado/C02-Chihuahua-ventosa-e-limpeza.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b21edd9a4d502ae9a628ea2",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** produto isolado. **2,7s:** posicionado junto a outro recipiente. **5,5–11s:** cão pequeno se alimentando; texto *“Postura más natural”*. **13,7s:** ventosa em close. **16–21s:** cão e produto, com animações de corações e texto sobre permanecer no lugar. Sem oferta numérica ou CTA identificado. **Hipótese de adaptação.** **Gancho de identificação com o pet:** alternar planos do animal com detalhes do mecanismo. A ventosa pode ser testada com deslocamento controlado; a alegação postural não fica comprovada.",
+        "id": "C02",
+        "advertiser": "NAIA",
+        "reuse": 1,
+        "days": 19
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Comedero-Elevado/C03-Dachshund-altura-e-base.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b21eddb95c2eb297396bae3",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** comedouro no chão. **6,2s:** cão comendo. **12,4s:** destaque textual da postura. **15,5s:** recipiente retirado. **18,6s:** lavagem. **21,7s:** animal ao lado do produto com corações. Sem preço ou CTA identificado. **Hipótese de adaptação.** **Rotina completa:** alimentação, manutenção e limpeza. Diferencia-se de C02 por privilegiar a desmontagem do recipiente.",
+        "id": "C03",
+        "advertiser": "NAIA",
+        "reuse": 4,
+        "days": 19
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Comedero-Elevado/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "28",
+    "creatives": "16",
+    "grid": [
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · + 1580 clientes satisfechos · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eaf877f8a69c3ca76d7d"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · + 1580 clientes satisfechos · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eaf8f2c65cf0dad88df1"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21edd9a4d502ae9a628ea2"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · + 1580 clientes satisfechos · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eaf8cc41fcfc733a2637"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eddaf733c33c6fd1c121"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24a63f5f91e5bbb6fd5f71"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eddb95c2eb297396bae3"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21edd89682fd3129e40d37"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21edd81383133e485a478c"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21ee8e7e9028676876cb38"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · + 1580 clientes satisfechos · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24a63f5a4cbbb95bed4b6a"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21ee8f175e35f303dc9ba2"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eddb886bc6f5073830c4"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b237c8736d398bd14e31ae5"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · + 1580 clientes satisfechos · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21edda9a085dd1a7c1638b"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21ee8e1383133e485a6050"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21eddb70a844673d80fdf4"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222c459810b8f934c5b8ad"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ súper promo hoy ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21ee8e1383133e485a605a"
+      },
+      {
+        "advertiser": "NAIA",
+        "desc": "NAIA · naiastore.com · ver mais ... · ¡ últimas unidades ! · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0134d47b58ed4c0a5f8806"
+      }
+    ],
+    "sales": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades",
+    "seven": "Aumentou 366%",
+    "title": "PetBowl Pro | Comedero Elevado x 2 unidades"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/comedouro-elevado-naiastore",
+  "url": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades?variant=50383158673600",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "NAIA STORE",
+        "index": 1,
+        "priority": 0,
+        "section": "¿Te pasa esto?",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/LOGO_NAIA.png?v=1748833125&width=234",
+          "https://naiastore.com/cdn/shop/files/LOGO_NAIA.png?v=1748833125&width=130"
+        ],
+        "type": "candidate",
+        "y": 4061
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso1866_7x_720x720_27704bf5-7a21-417f-98bd-5a5eae8a36bb.webp?v=1790804222&width=700",
+          "https://naiastore.com/cdn/shop/files/Recurso1866_7x_720x720_27704bf5-7a21-417f-98bd-5a5eae8a36bb.webp?v=1790804222&width=100",
+          "https://naiastore.com/cdn/shop/files/Recurso1866_7x_720x720_27704bf5-7a21-417f-98bd-5a5eae8a36bb.webp?v=1790804222&width=200",
+          "https://naiastore.com/cdn/shop/files/Recurso1866_7x_720x720_27704bf5-7a21-417f-98bd-5a5eae8a36bb.webp?v=1790804222&width=400",
+          "https://naiastore.com/cdn/shop/files/Recurso1866_7x_720x720_27704bf5-7a21-417f-98bd-5a5eae8a36bb.webp?v=1790804222&width=600"
+        ],
+        "type": "candidate",
+        "y": 184
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/t9_1000x_720x720_b1719903-f181-4de2-88a1-57a3e94ca3f5.webp?v=1790804222&width=700",
+          "https://naiastore.com/cdn/shop/files/t9_1000x_720x720_b1719903-f181-4de2-88a1-57a3e94ca3f5.webp?v=1790804222&width=100",
+          "https://naiastore.com/cdn/shop/files/t9_1000x_720x720_b1719903-f181-4de2-88a1-57a3e94ca3f5.webp?v=1790804222&width=200",
+          "https://naiastore.com/cdn/shop/files/t9_1000x_720x720_b1719903-f181-4de2-88a1-57a3e94ca3f5.webp?v=1790804222&width=400",
+          "https://naiastore.com/cdn/shop/files/t9_1000x_720x720_b1719903-f181-4de2-88a1-57a3e94ca3f5.webp?v=1790804222&width=600"
+        ],
+        "type": "candidate",
+        "y": 184
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/t8_1000x_720x720_4d52a721-d0e4-4d44-a76d-2019dd88a090.webp?v=1790804222&width=700",
+          "https://naiastore.com/cdn/shop/files/t8_1000x_720x720_4d52a721-d0e4-4d44-a76d-2019dd88a090.webp?v=1790804222&width=100",
+          "https://naiastore.com/cdn/shop/files/t8_1000x_720x720_4d52a721-d0e4-4d44-a76d-2019dd88a090.webp?v=1790804222&width=200",
+          "https://naiastore.com/cdn/shop/files/t8_1000x_720x720_4d52a721-d0e4-4d44-a76d-2019dd88a090.webp?v=1790804222&width=400",
+          "https://naiastore.com/cdn/shop/files/t8_1000x_720x720_4d52a721-d0e4-4d44-a76d-2019dd88a090.webp?v=1790804222&width=600"
+        ],
+        "type": "candidate",
+        "y": 184
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/t5_1000x_720x720_97487714-303c-4a1a-a5cb-5fe12dcbacf9.webp?v=1790804222&width=700",
+          "https://naiastore.com/cdn/shop/files/t5_1000x_720x720_97487714-303c-4a1a-a5cb-5fe12dcbacf9.webp?v=1790804222&width=100",
+          "https://naiastore.com/cdn/shop/files/t5_1000x_720x720_97487714-303c-4a1a-a5cb-5fe12dcbacf9.webp?v=1790804222&width=200",
+          "https://naiastore.com/cdn/shop/files/t5_1000x_720x720_97487714-303c-4a1a-a5cb-5fe12dcbacf9.webp?v=1790804222&width=400",
+          "https://naiastore.com/cdn/shop/files/t5_1000x_720x720_97487714-303c-4a1a-a5cb-5fe12dcbacf9.webp?v=1790804222&width=600"
+        ],
+        "type": "candidate",
+        "y": 184
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/t4_1000x_720x720_8ef38345-d421-4e51-90ef-a306788c0d93.webp?v=1790804222&width=700",
+          "https://naiastore.com/cdn/shop/files/t4_1000x_720x720_8ef38345-d421-4e51-90ef-a306788c0d93.webp?v=1790804222&width=100",
+          "https://naiastore.com/cdn/shop/files/t4_1000x_720x720_8ef38345-d421-4e51-90ef-a306788c0d93.webp?v=1790804222&width=200",
+          "https://naiastore.com/cdn/shop/files/t4_1000x_720x720_8ef38345-d421-4e51-90ef-a306788c0d93.webp?v=1790804222&width=400",
+          "https://naiastore.com/cdn/shop/files/t4_1000x_720x720_8ef38345-d421-4e51-90ef-a306788c0d93.webp?v=1790804222&width=600"
+        ],
+        "type": "candidate",
+        "y": 184
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/H2be53f7affe042b18a2584e5b4930454l_720x720_d11972a7-ef54-472a-973b-40c73afec9e5.webp?v=1790804222&width=700",
+          "https://naiastore.com/cdn/shop/files/H2be53f7affe042b18a2584e5b4930454l_720x720_d11972a7-ef54-472a-973b-40c73afec9e5.webp?v=1790804222&width=100",
+          "https://naiastore.com/cdn/shop/files/H2be53f7affe042b18a2584e5b4930454l_720x720_d11972a7-ef54-472a-973b-40c73afec9e5.webp?v=1790804222&width=200",
+          "https://naiastore.com/cdn/shop/files/H2be53f7affe042b18a2584e5b4930454l_720x720_d11972a7-ef54-472a-973b-40c73afec9e5.webp?v=1790804222&width=400",
+          "https://naiastore.com/cdn/shop/files/H2be53f7affe042b18a2584e5b4930454l_720x720_d11972a7-ef54-472a-973b-40c73afec9e5.webp?v=1790804222&width=600"
+        ],
+        "type": "candidate",
+        "y": 184
+      },
+      {
+        "alt": "",
+        "index": 15,
+        "priority": 0,
+        "section": "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_2634_7x_5fddb7a6-9a34-469a-93b3-eb0bb05adbf9.png?v=1790803967"
+        ],
+        "type": "candidate",
+        "y": 1317
+      },
+      {
+        "alt": "",
+        "index": 16,
+        "priority": 0,
+        "section": "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0856/4106/8858/files/H9f421024d15e4c6fa6d2c76a16db5612k.webp?v=1782136536"
+        ],
+        "type": "candidate",
+        "y": 1598
+      },
+      {
+        "alt": "",
+        "index": 17,
+        "priority": 0,
+        "section": "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Captura_de_pantalla_2026-09-30_a_la_s_4.28.26_p.m..png?v=1790804003"
+        ],
+        "type": "candidate",
+        "y": 2002
+      },
+      {
+        "alt": "",
+        "index": 18,
+        "priority": 0,
+        "section": "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_187_39x_3cffb7db-bfec-4f3f-84c2-5f06c3578452.png?v=1749434828"
+        ],
+        "type": "candidate",
+        "y": 2387
+      },
+      {
+        "alt": "",
+        "index": 21,
+        "priority": 0,
+        "section": "¿Te pasa esto?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0856/4106/8858/files/Had56560f30d74b02bcdf6fe0212f09853.webp?v=1782136706"
+        ],
+        "type": "candidate",
+        "y": 3937
+      },
+      {
+        "alt": "",
+        "index": 22,
+        "priority": 0,
+        "section": "¿Te pasa esto?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_2635_7x_38a4410e-8b9e-4bb4-8869-f93726a27ad2.png?v=1790804068"
+        ],
+        "type": "candidate",
+        "y": 4392
+      },
+      {
+        "alt": "",
+        "index": 23,
+        "priority": 0,
+        "section": "La solución definitiva: PetBowl Pro | Comedero Elevado",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0856/4106/8858/files/Recurso_1863_7x_24fce33f-fb20-4295-93ec-42647e61b4d7.png?v=1782136779"
+        ],
+        "type": "candidate",
+        "y": 5117
+      },
+      {
+        "alt": "",
+        "index": 24,
+        "priority": 0,
+        "section": "La solución definitiva: PetBowl Pro | Comedero Elevado",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0856/4106/8858/files/Gemini_Generated_Image_nehahknehahkneha.png?v=1782136816"
+        ],
+        "type": "candidate",
+        "y": 5431
+      },
+      {
+        "alt": "",
+        "index": 25,
+        "priority": 0,
+        "section": "🧪 ¿CÓMO FUNCIONA?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0856/4106/8858/files/t4_1000x_dfa682b8-0a6f-4567-b30d-0e40d415b96b.webp?v=1782136840"
+        ],
+        "type": "candidate",
+        "y": 6151
+      },
+      {
+        "alt": "",
+        "index": 26,
+        "priority": 0,
+        "section": "🧪 ¿CÓMO FUNCIONA?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_14_39x_d22a8ad2-f61e-41b3-84b7-9061b8e6e754.png?v=1770664375"
+        ],
+        "type": "candidate",
+        "y": 6555
+      },
+      {
+        "alt": "",
+        "index": 27,
+        "priority": 0,
+        "section": "💎 BENEFICIOS CLAVE",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_2636_7x_d408bfc6-f16c-461d-8677-3df21b4bbb62.png?v=1790804155"
+        ],
+        "type": "candidate",
+        "y": 7435
+      },
+      {
+        "alt": "",
+        "index": 28,
+        "priority": 0,
+        "section": "💎 BENEFICIOS CLAVE",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_2637_7x_f237f679-9c9a-4063-b7be-26f4a2f7b659.png?v=1790804176"
+        ],
+        "type": "candidate",
+        "y": 7616
+      },
+      {
+        "alt": "",
+        "index": 29,
+        "priority": 0,
+        "section": "🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Recurso_188_39x_fcaba06b-c3eb-4e7e-9024-d033eefb9f90.png?v=1749435256"
+        ],
+        "type": "candidate",
+        "y": 8128
+      },
+      {
+        "alt": "",
+        "index": 31,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/MEDIOS_DE_PAGO.png?v=1748839149&width=1"
+        ],
+        "type": "candidate",
+        "y": 8333
+      },
+      {
+        "alt": "Muñequera inteligente",
+        "index": 32,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso568_39x_720x720_8a5488a1-64a9-48ab-a51a-021af4a729c9.webp?v=1779721353&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "",
+        "index": 33,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/DILE_ADIOS_AL_DOLOR_DE_MUNECA_7_720x720_2cf0bc6c-53de-4086-817d-b1db98b3a69a.webp?v=1779721359&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "Baletas Elegantes de Encaje",
+        "index": 34,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso1576_7x_720x720_5c9507ad-4147-4d0a-89c1-4f4201d02381.webp?v=1784661924&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "",
+        "index": 35,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": true,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/1_720x720_8f231e95-4c8f-42e1-8c45-0d65d43e8c47.webp?v=1784661925&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "Estuche Organizador de Joyas para Viajes",
+        "index": 38,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso195_39x_720x720_62c1a4bf-7ebb-4488-878d-d739697fd93d.webp?v=1774406695&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "",
+        "index": 39,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/71sMcX-CTyL._AC_SL1500_720x720_cd055cd8-c58c-4ce1-819a-bc4fade00028.webp?v=1774406711&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "Organizador impermeable de documentos importantes",
+        "index": 40,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso318_39x_720x720_e25c4ada-4017-470d-af13-b6efee22a417.webp?v=1776868184&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "",
+        "index": 41,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/a654f3d1-bcd7-420e-8fb6-cba2a22af7af.6c9cd88c29b83b2875fce433d5db789e_720x720_409c3b93-a35a-46bf-bf27-3c8593ecbf75.webp?v=1776868189&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "Zapatos Nube | Cómodos Para Todo El Día",
+        "index": 42,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/disfruta-de-la-combinacion-perfecta-entre-comodida-landing-198538-optimized.webp?v=1782982284&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "CONJUNTO DE CAMISA DE CUELLO A RAYAS",
+        "index": 43,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/s-l1600_116ed71f-26de-45e0-a16e-3493d3298869.webp?v=1772043975&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "",
+        "index": 44,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso157_39x_2f7d33e5-79f8-49ac-b78e-415c5bc3a506.png?v=1772044000&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "ESCALERA PARA MASCOTAS",
+        "index": 45,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/dale-a-tu-mascota-la-comodidad-y-seguridad-que-mer-landing-198412-optimized.webp?v=1783033931&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "Reloj de Gato con movimiento de cola",
+        "index": 46,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/variation_87c3d2d9_c2c1d16f-aa8d-4408-906e-e301ae7a0d77.webp?v=1774053473&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "",
+        "index": 47,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/variation_3f4d000d_92faa7e5-0ca0-4099-9239-8479a4500b84.webp?v=1774053473&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "Bolso MegaOrganizador | Multi Bolsillos",
+        "index": 48,
+        "priority": 0,
+        "section": "Te puede gustar también.",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/el-bolso-megaorganizador-multi-bolsillos-es-la-sol-landing-198545-optimized.webp?v=1782982553&width=1"
+        ],
+        "type": "candidate",
+        "y": 8499
+      },
+      {
+        "alt": "PetBowl Pro | Comedero Elevado x 2 unidades",
+        "index": 49,
+        "priority": 0,
+        "section": "¿Te pasa esto?",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/Recurso1866_7x_720x720_27704bf5-7a21-417f-98bd-5a5eae8a36bb.webp?v=1790804222&width=1"
+        ],
+        "type": "candidate",
+        "y": 4221
+      },
+      {
+        "alt": "",
+        "index": 50,
+        "priority": 0,
+        "section": "La solución definitiva: PetBowl Pro | Comedero Elevado",
+        "shown": false,
+        "sources": [
+          "https://naiastore.com/cdn/shop/files/MEDIOS_DE_PAGO.png?v=1748839149&width=1"
+        ],
+        "type": "candidate",
+        "y": 5016
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "PetBowl Pro | Comedero Elevado x 2 unidades",
+        "y": 690
+      },
+      {
+        "tag": "H4",
+        "text": "COLOR: ROJO",
+        "y": 795
+      },
+      {
+        "tag": "H2",
+        "text": "Esta oferta especial finaliza en:",
+        "y": 1006
+      },
+      {
+        "tag": "H2",
+        "text": "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+        "y": 1195
+      },
+      {
+        "tag": "H3",
+        "text": "¿Te pasa esto?",
+        "y": 2559
+      },
+      {
+        "tag": "H3",
+        "text": "La solución definitiva: PetBowl Pro | Comedero Elevado",
+        "y": 4647
+      },
+      {
+        "tag": "H3",
+        "text": "🧪 ¿CÓMO FUNCIONA?",
+        "y": 5835
+      },
+      {
+        "tag": "H3",
+        "text": "💎 BENEFICIOS CLAVE",
+        "y": 6976
+      },
+      {
+        "tag": "H3",
+        "text": "No sigas lidiando con derrames, desorden y posiciones incómodas al comer",
+        "y": 7798
+      },
+      {
+        "tag": "H2",
+        "text": "🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES",
+        "y": 8006
+      },
+      {
+        "tag": "H3",
+        "text": "Te puede gustar también.",
+        "y": 8439
+      },
+      {
+        "tag": "H3",
+        "text": "Muñequera inteligente",
+        "y": 8753
+      },
+      {
+        "tag": "H3",
+        "text": "Baletas Elegantes de Encaje",
+        "y": 8753
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "COMPRAR AHORA",
+        "y": 935
+      }
+    ],
+    "faq": [],
+    "fg": "rgb(135, 135, 135)",
+    "h": 9137,
+    "media": [
+      {
+        "alt": "",
+        "index": 30,
+        "section": "🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Copia_de_El_texto_del_parrafo.gif?v=1749437365"
+        ],
+        "type": "gif",
+        "y": 8195
+      }
+    ],
+    "sections": [
+      {
+        "heading": [
+          "PetBowl Pro | Comedero Elevado x 2 unidades",
+          "COLOR: ROJO",
+          "Esta oferta especial finaliza en:",
+          "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+          "¿Te pasa esto?"
+        ],
+        "height": 8181,
+        "lines": [
+          "Click para agrandar",
+          "PetBowl Pro | Comedero Elevado x 2 unidades",
+          "$189,900.00 $109,900.00 AHORRO $80,000.00",
+          "COLOR: ROJO",
+          "ROJOROSADO",
+          "COMPRAR AHORA",
+          "Esta oferta especial finaliza en:",
+          "Horas",
+          "Minutos",
+          "Segundos",
+          "Solo quedan 27 productos en stock.",
+          "personas",
+          "viendo este producto ahora!",
+          "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+          "La solución práctica y efectiva que permite a tu mascota comer y beber de forma más cómoda, limpia y saludable, sin complicaciones ni accesorios incómodos."
+        ],
+        "role": "shopify-section-template--18360271929536__main",
+        "y": 184
+      },
+      {
+        "heading": [
+          "Te puede gustar también.",
+          "Muñequera inteligente",
+          "Baletas Elegantes de Encaje"
+        ],
+        "height": 455,
+        "lines": [
+          "Te puede gustar también.",
+          "Muñequera inteligente",
+          "$169,900.00$99,900.00",
+          "Baletas Elegantes de Encaje",
+          "$149,900.00$99,900.00",
+          "Zapatos cómodos sin cordones para todo el día",
+          "$199,900.00$99,900.00",
+          "Estuche Organizador de Joyas para Viajes",
+          "$16,500.00 – $89,900.00",
+          "Organizador impermeable de documentos importantes",
+          "$199,900.00$129,900.00",
+          "Zapatos Nube | Cómodos Para Todo El Día",
+          "$149,900.00$99,900.00",
+          "CONJUNTO DE CAMISA DE CUELLO A RAYAS",
+          "$249,900.00$119,900.00"
+        ],
+        "role": "shopify-section-template--18360271929536__product-recommendations",
+        "y": 8439
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "shopify-block-AUng3RHcyeitGcVJ1M__releasit_cod_form_form_app_block_8T4D76",
+        "shopify-block shopify-app-block rsi-app-block-container",
+        false
+      ],
+      [
+        "_rsi-cod-form-embed-custom-hook",
+        "_rsi-buy-now-button-form-block-hook _rsi-buy-now-form-app-block-hook-force",
+        false
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-product-floating",
+        false
+      ]
+    ],
+    "text": "🔥 PROMOCIÓN POR TIEMPO LIMITADO 🔥\n🏃🏽‍♂️ CORRE ANTES DE QUE SE AGOTE 🏃🏽‍♂️\nClick para agrandar\nPetBowl Pro | Comedero Elevado x 2 unidades\n$189,900.00 $109,900.00 AHORRO $80,000.00\nCOLOR: ROJO\nROJOROSADO\nCOMPRAR AHORA\nEsta oferta especial finaliza en:\nHoras\nMinutos\nSegundos\nSolo quedan 27 productos en stock.\npersonas\nviendo este producto ahora!\nAlimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas\nLa solución práctica y efectiva que permite a tu mascota comer y beber de forma más cómoda, limpia y saludable, sin complicaciones ni accesorios incómodos.\n¿Te pasa esto?\nTu mascota debe agacharse demasiado para comer o beber.\nLos recipientes tradicionales se mueven constantemente, provocando derrames y suciedad en el piso.\nCon el tiempo, una mala postura puede generar incomodidad durante la alimentación, especialmente en mascotas mayores.\nAdemás, terminas limpiando agua y comida derramada varias veces al día.\n👉 Seguir así solo hace que el problema continúe.\nEs perfecto para todos los perros y gatos\nMejora la calidad de vida de tu peludo\nBonito y comodo\nLa solución definitiva: PetBowl Pro | Comedero Elevado\nDiseñado específicamente para brindar una experiencia de alimentación más cómoda, estable y saludable, permitiéndote:\n🔹 Reducir derrames y movimientos del recipiente\n🔹 Mejorar la comodidad de tu mascota al comer y beber\n🔹 Mantener el área de alimentación más limpia y organizada\nTodo en un solo producto, sin herramientas ni instalaciones complicadas.\n🧪 ¿CÓMO FUNCIONA?\n1️⃣ Ajusta la altura según el tamaño de tu mascota.\n2️⃣ Fija el soporte mediante la potente ventosa.\n3️⃣ Coloca el recipiente y agrega agua o alimento.\n4️⃣ Tu mascota disfruta una alimentación más cómoda y estable.\nAsí de fácil.\n💎 BENEFICIOS CLAVE\n🔹 Mejor Postura al Comer\nLa altura ajustable ayuda a que tu mascota se alimente de forma más cómoda, reduciendo la necesidad de inclinarse excesivamente.\n🔹 Menos Derrames y Más Limpieza\nLa base con sistema de fijación evita movimientos innecesarios y ayuda a mantener el piso limpio.\n🔹 Adaptable a Diferentes Mascotas\nSu diseño ajustable permite utilizarlo con perros y gatos de distintas edades y tamaños.\nNo sigas lidiando con derrames, desorden y posiciones incómodas al comer\nEmpieza hoy a disfrutar de una alimentación más cómoda, limpia y práctica para tu mascota con PetBowl Pro | Comedero Elevado.\n🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES\nMEDIOS DE PAGO\nTe puede gustar también.\nMuñequera inteligente\n$169,900.00$99,900.00\nBaletas Elegantes de Encaje\n$149,900.00$99,900.00\nZapatos cómodos sin cordones para todo el día\n$199,900.00$99,900.00\nEstuche Organizador de Joyas para Viajes\n$16,500.00 – $89,900.00\nOrganizador impermeable de documentos importantes\n$199,900.00$129,900.00\nZapatos Nube | Cómodos Para Todo El Día\nCONJUNTO DE CAMISA DE CUELLO A RAYAS\n$249,900.00$119,900.00\nESCALERA PARA MASCOTAS\n$249,900.00$189,900.00\nReloj de Gato con movimiento de cola\n$149,900.00$89,900.00\nBolso MegaOrganizador | Multi Bolsillos\n$149,900.00$74,900.00",
+    "title": "PetBowl Pro | Comedero Elevado x 2 unidades",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 9137,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "SELECT",
+        "required": false,
+        "type": "select-one"
+      },
+      {
+        "name": "Código de descuento",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "Eje: Pedro Andres",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Eje: Ortiz Vinegas",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "WhatsApp",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Selecciona tu Departamento",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Selecciona tu Ciudad",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Eje: Calle 58 # 31-52",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "#Casa / Torre / Apto / Barrio o Referencia",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Correo electrónico",
+        "required": true,
+        "type": "email"
+      }
+    ],
+    "offers": [
+      "Compra 2 unidades",
+      "¡ ENVÍO GRATIS !",
+      "$109,900.00",
+      "¡Compra 4 unidades con un 20% de descuento!",
+      "$219,800.00",
+      "$189,900.00",
+      "¡Compra 6 unidades con un 25% de descuento!",
+      "$329,700.00",
+      "$259,900.00",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "Método de envío",
+      "Envío Normal",
+      "Envío Express",
+      "$5,000.00",
+      "Información de Envío",
+      "PAGA CON TARJETA - $99,900.00",
+      "Descuento de $ 10.000 Pesos",
+      "PAGA CONTRAENTREGA - $109,900.00"
+    ],
+    "sections": [
+      "Completa tu Pedido Aquí",
+      "Compra 2 unidades",
+      "¡ ENVÍO GRATIS !",
+      "$109,900.00",
+      "1.",
+      "ROJO",
+      "ROSADO",
+      "¡Compra 4 unidades con un 20% de descuento!",
+      "¡ AHORRA 20 % MÁS !",
+      "$219,800.00",
+      "$189,900.00",
+      "¡Compra 6 unidades con un 25% de descuento!",
+      "¡ AHORRA 25 % MÁS !",
+      "$329,700.00",
+      "$259,900.00",
+      "Subtotal",
+      "Envío",
+      "Gratis",
+      "Total",
+      "Método de envío",
+      "Envío Normal",
+      "Envío Express",
+      "Tu pedido se alistará primero que los demás",
+      "$5,000.00",
+      "Aplicar",
+      "Ingrese sus datos personales"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 30,
+      "section": "🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0700/2387/2704/files/Copia_de_El_texto_del_parrafo.gif?v=1749437365"
+      ],
+      "type": "gif",
+      "y": 8195,
+      "file": "animacao-01.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 8792,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "COMPRAR AHORA",
+        "y": 434
+      }
+    ]
+  }
+}

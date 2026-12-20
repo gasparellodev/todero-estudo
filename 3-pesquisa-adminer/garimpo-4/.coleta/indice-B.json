@@ -1,0 +1,242 @@
+{
+  "stats": {
+    "png": 32,
+    "ctas": 31,
+    "pages_ctas": 20,
+    "forms_full": 8,
+    "app_Releasit": 19,
+    "pages": 22,
+    "ads": 34,
+    "ads_.jpg": 13,
+    "ads_.mp4": 21,
+    "media_ready": 28,
+    "media_.webp": 24,
+    "app_EasySell": 3,
+    "media_failed": 2,
+    "media_.gif": 3,
+    "pages_no_ads": 7,
+    "media_.mp4": 1
+  },
+  "rows": [
+    {
+      "slug": "tabua-de-flexoes",
+      "name": "Tábua de flexões",
+      "host": "bonarellis.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/tabua-de-flexoes-bonarellis/estrutura.md",
+      "objection": "Quais exercícios e acessórios vêm no kit? Galeria e mapa de cores. Quanto demora e qual a cobertura? Selos de entrega e garantia. O antes/depois não valida hipertrofia.",
+      "metric": "20",
+      "ctas": 1,
+      "motion": 0
+    },
+    {
+      "slug": "cubos-das-emocoes",
+      "name": "Cubos das emoções",
+      "host": "viveonlinenow.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/cubos-das-emocoes-viveonlinenow/estrutura.md",
+      "objection": "O que vem, de que idade e quantos podem jogar? Ficha e FAQ. Como se joga? Passos com cartas, cubos e campainha. Como pagar e receber? Bloco COD e FAQ.",
+      "metric": "5",
+      "ctas": 1,
+      "motion": 0
+    },
+    {
+      "slug": "suporte-tablet-carro",
+      "name": "Suporte de tablet para carro",
+      "host": "entregandobrand.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/suporte-tablet-carro-entregandobrand/estrutura.md",
+      "objection": "Serve no meu aparelho? Faixa de tela e exemplos. Inclina e estende? Imagens de rotação e montagem. Distância e diâmetro das hastes do encosto ainda precisam de medida.",
+      "metric": "6",
+      "ctas": 2,
+      "motion": 2
+    },
+    {
+      "slug": "sapateira",
+      "name": "Sapateira",
+      "host": "bluehome.store",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/sapateira-bluehome/estrutura.md",
+      "objection": "O que cabe e como abre? A galeria e a animação mostram as portas e prateleiras. Dimensões, número de pares grandes e montagem devem acompanhar a prova se o modelo do fornecedor mudar.",
+      "metric": "5",
+      "ctas": 1,
+      "motion": 1
+    },
+    {
+      "slug": "mop-360",
+      "name": "Mop 360",
+      "host": "tecnonnek.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/mop-360-tecnonnek/estrutura.md",
+      "objection": "Vem o balde e quantos refis? Hero em imagem. Como torce/escorre? Mídia de funcionamento. Checar peças incluídas e reposição por SKU.",
+      "metric": "7",
+      "ctas": 2,
+      "motion": 1
+    },
+    {
+      "slug": "potes-hermeticos",
+      "name": "Potes herméticos",
+      "host": "marahstore.com.co",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/potes-hermeticos-marahstore/estrutura.md",
+      "objection": "Qual a capacidade de cada peça, como fecha e quais acessórios? Medidas, fotos do kit e detalhe da tampa. Hermeticidade e vedação de líquido precisam de teste no SKU.",
+      "metric": "4",
+      "ctas": 0,
+      "motion": 1
+    },
+    {
+      "slug": "papel-aluminio-adesivo",
+      "name": "Papel de alumínio adesivo",
+      "host": "lasmegaofertas.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/papel-aluminio-adesivo-lasmegaofertas/estrutura.md",
+      "objection": "Vai colar, tirar sem resíduo, onde serve e quantos metros cobre? Demonstrações e FAQ. A vitrine alega resistência ao calor, sem comprovação independente de temperatura máxima nem distância segura da chama.",
+      "metric": "21",
+      "ctas": 1,
+      "motion": 10
+    },
+    {
+      "slug": "tampao-filtro-pia",
+      "name": "Tampão filtro de pia",
+      "host": "mipaquete.online",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/tampao-filtro-pia-mipaquete/estrutura.md",
+      "objection": "Encaixa no meu ralo e como limpa? Adaptador e faixa de medidas na ficha, cesto removível e sequência de uso. Divulgar diâmetro real de encaixe e espaço exigido abaixo da boca.",
+      "metric": "19",
+      "ctas": 1,
+      "motion": 1
+    },
+    {
+      "slug": "estante-com-ventosas",
+      "name": "Estante com ventosas",
+      "host": "mercadify.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/estante-com-ventosas-mercadify/estrutura.md",
+      "objection": "Gruda em qualquer parede e aguenta o quê? O anúncio C03 antecipa a necessidade de verificar a superfície. Repetir o aviso antes de pagar e validar carga/superfícies.",
+      "metric": "14",
+      "ctas": 3,
+      "motion": 1
+    },
+    {
+      "slug": "tapete-absorvente",
+      "name": "Tapete absorvente",
+      "host": "variadomundoco.shop",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/tapete-absorvente-variadomundoco/estrutura.md",
+      "objection": "Quanto absorve, seca em quanto tempo e desliza no piso real? A página mostra uso/material e alega desempenho. Prova doméstica com quantidade de água, tempo, medida e base seria necessária para sustentar o comparativo.",
+      "metric": "6",
+      "ctas": 1,
+      "motion": 1
+    },
+    {
+      "slug": "churrasqueira-portatil",
+      "name": "Churrasqueira portátil",
+      "host": "csmcolombia.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/churrasqueira-portatil-csmcolombia/estrutura.md",
+      "objection": "Quanto ocupa, qual a área útil e como abre? O corpo oferece seis passos de montagem e diagrama aberta/fechada. A FAQ mistura referências de outra categoria. Confirmar material, kit e medidas no SKU.",
+      "metric": "20",
+      "ctas": 0,
+      "motion": 0
+    },
+    {
+      "slug": "aspersor-360",
+      "name": "Aspersor 360°",
+      "host": "forja.com.im",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/aspersor-360-forja/estrutura.md",
+      "objection": "Funciona na minha mangueira e pressão? Ficha e FAQ. Alcance e estabilidade mudam por instalação, pressão e terreno. Sem vídeo publicitário arquivado, a promessa da Tendoryx não é comparada com sequência de imagens.",
+      "metric": "4",
+      "ctas": 3,
+      "motion": 0
+    },
+    {
+      "slug": "portao-de-tela-pet",
+      "name": "Portão de tela para pets",
+      "host": "viasky.shop",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/portao-de-tela-pet-viasky/estrutura.md",
+      "objection": "Cabe, a fixação segura e o animal consegue pular? Medidas e FAQ respondem parte da dúvida. A alegação de uso com bebês não confirma certificação nem segurança infantil.",
+      "metric": "6",
+      "ctas": 1,
+      "motion": 0
+    },
+    {
+      "slug": "removedor-de-pelos",
+      "name": "Removedor de pelos",
+      "host": "domistile.co",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/removedor-de-pelos-domistile/estrutura.md",
+      "objection": "Em quais fibras funciona e como se limpa o coletor? A página apoia-se nas imagens. A cobertura por material, resultado em tecido específico e manutenção precisam de demonstração própria.",
+      "metric": "5",
+      "ctas": 3,
+      "motion": 0
+    },
+    {
+      "slug": "comedouro-elevado",
+      "name": "Comedouro elevado",
+      "host": "naiastore.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/comedouro-elevado-naiastore/estrutura.md",
+      "objection": "Serve para meu animal, a base fixa e é fácil limpar? Produto e demonstrações tratam desses pontos. Validar capacidade, altura real e fixação em superfícies específicas. Efeito fisiológico não medido.",
+      "metric": "28",
+      "ctas": 1,
+      "motion": 1
+    },
+    {
+      "slug": "fecha-vao-dos-bancos",
+      "name": "Kit fecha-vão dos bancos",
+      "host": "savatienda.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/fecha-vao-dos-bancos-savatienda/estrutura.md",
+      "objection": "Cabe, atrapalha cinto/ajuste e vem para os dois lados? Desenho e lista do kit contextualizam. Confirmar largura, passagem de cinto e curso do banco no modelo real.",
+      "metric": "27",
+      "ctas": 1,
+      "motion": 2
+    },
+    {
+      "slug": "bolsa-viagem-expansivel",
+      "name": "Bolsa de viagem expansível",
+      "host": "variadomundoco.shop",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/bolsa-viagem-expansivel-variadomundoco/estrutura.md",
+      "objection": "Quanto cresce, o que cabe e serve como item de cabine? As dimensões e compartimentos são demonstrados na descrição. A aceitação como bagagem depende da companhia e da configuração da bolsa.",
+      "metric": "7",
+      "ctas": 1,
+      "motion": 1
+    },
+    {
+      "slug": "faixa-elastica",
+      "name": "Faixa elástica",
+      "host": "tupedidocolombia.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/faixa-elastica-tupedidocolombia/estrutura.md",
+      "objection": "Que resistência, que exercícios e para quem? Demonstrações e FAQ alegam segurança e uso em terapia. Verificar resistência, modo de prender e instruções antes de associar o produto a terapia ou segurança física.",
+      "metric": "14",
+      "ctas": 3,
+      "motion": 1
+    },
+    {
+      "slug": "pedal-exercitador",
+      "name": "Pedal exercitador",
+      "host": "importadoramaka.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/pedal-exercitador-importadoramaka/estrutura.md",
+      "objection": "Como ajustar carga, o que o painel mede, escorrega e vem montado? A ficha e o GIF detalham parte. Conferir firmeza, dimensões e montagem antes de anunciar uso específico.",
+      "metric": "13",
+      "ctas": 2,
+      "motion": 1
+    },
+    {
+      "slug": "jogo-triangulos",
+      "name": "Jogo de triângulos",
+      "host": "entreriosmarket.com",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/jogo-triangulos-entreriosmarket/estrutura.md",
+      "objection": "O que vem e como vence? Blocos de regra e FAQ. Confirmar faixa etária, supervisão e peças pequenas, além das quantidades apresentadas pela loja.",
+      "metric": "3",
+      "ctas": 1,
+      "motion": 0
+    },
+    {
+      "slug": "protetor-sofa",
+      "name": "Protetor de sofá",
+      "host": "novishop.co",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/protetor-sofa-novishop/estrutura.md",
+      "objection": "Qual peça serve e como assenta no sofá? Medidas e seleção. Fixação no uso, lavagem e diferença entre peça avulsa e conjunto precisam ser comunicadas de modo inequívoco.",
+      "metric": "21",
+      "ctas": 1,
+      "motion": 2
+    },
+    {
+      "slug": "luzes-solares",
+      "name": "Luzes solares",
+      "host": "zonat.online",
+      "path": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/luzes-solares-zonat/estrutura.md",
+      "objection": "Precisa de tomada, funciona na sombra, dura quanto e pode molhar? A página descreve carga, duração e IP65. Checar alegações no SKU e especificar exposição solar. Corrigir contradição em quantidade/preço.",
+      "metric": "163",
+      "ctas": 1,
+      "motion": 2
+    }
+  ]
+}

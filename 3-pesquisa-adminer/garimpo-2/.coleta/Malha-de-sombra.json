@@ -1,0 +1,171 @@
+{
+  "key": "Malha-de-sombra",
+  "id": "6b222d81d93b600001533cf8",
+  "head": "- text: Detalhes do Produto\n- generic: ShadePro™ - Tela de sombra reforzada 90% bloqueo solar\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 44° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: Aumentou 900%\n- paragraph: Publicado em\n- paragraph: 02/07/2026\n- paragraph: Vendido Por\n- paragraph: CO$89,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 19/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"20\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"17\"\n- link \"Página de Vendas\":\n  - /url: https://nitrogeno.shop/products/shadepro\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\" [active]\n- button \"Preço do Produto\"",
+  "u": "https://nitrogeno.shop/products/shadepro",
+  "chart": [
+    "16/12",
+    "17/12",
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 13,
+  "advertisers": [
+    "Nitrogeno"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b25f6bcd52db12994f5fb00",
+      "advertiser": "Nitrogeno",
+      "date": "16 Dec 2026",
+      "days": 3,
+      "reuse": 4,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b25f6bcd52db12994f5fb00",
+      "copy": "☀️🌿 ¿𝐐𝐮𝐢𝐞𝐫𝐞𝐬 𝐝𝐢𝐬𝐟𝐫𝐮𝐭𝐚𝐫 𝐭𝐮 𝐭𝐞𝐫𝐫𝐚𝐳𝐚 𝐬𝐢𝐧 𝐪𝐮𝐞 𝐞𝐥 𝐬𝐨𝐥 𝐭𝐞 𝐬𝐚𝐪𝐮� Ver mais...",
+      "cta": "Saiba mais",
+      "dts": [
+        "4 anúncios usam esse criativo",
+        "Atualizado há 21 horas",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "3 dias",
+        "Nitrogeno",
+        "nitrogeno.shop",
+        "☀️🌿 ¿𝐐𝐮𝐢𝐞𝐫𝐞𝐬 𝐝𝐢𝐬𝐟𝐫𝐮𝐭𝐚𝐫 𝐭𝐮 𝐭𝐞𝐫𝐫𝐚𝐳𝐚 𝐬𝐢𝐧 𝐪𝐮𝐞 𝐞𝐥 𝐬𝐨𝐥 𝐭𝐞 𝐬𝐚𝐪𝐮� Ver mais...",
+        "Biblioteca",
+        "Página Venda",
+        "🏡 Tu terraza fresca todo el día",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=252397961299094&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "🏡 Tu terraza fresca todo el día"
+      ],
+      "sales": "https://nitrogeno.shop/products/shadepro",
+      "truncated": true,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b25f730b342bfa7d0d806ae",
+      "advertiser": "Nitrogeno",
+      "date": "17 Dec 2026",
+      "days": 3,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b25f730b342bfa7d0d806ae",
+      "copy": "🌞🏡 ¿𝐓𝐮 𝐩𝐚𝐭𝐢𝐨 𝐬𝐞 𝐯𝐮𝐞𝐥𝐯𝐞 𝐮𝐧 𝐡𝐨𝐫𝐧𝐨 𝐚𝐩𝐞𝐧𝐚𝐬 𝐬𝐚𝐥𝐞 𝐞𝐥 𝐬𝐨𝐥? 𝐒𝐡𝐚𝐝� Ver mais...",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 21 horas",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "3 dias",
+        "Nitrogeno",
+        "nitrogeno.shop",
+        "🌞🏡 ¿𝐓𝐮 𝐩𝐚𝐭𝐢𝐨 𝐬𝐞 𝐯𝐮𝐞𝐥𝐯𝐞 𝐮𝐧 𝐡𝐨𝐫𝐧𝐨 𝐚𝐩𝐞𝐧𝐚𝐬 𝐬𝐚𝐥𝐞 𝐞𝐥 𝐬𝐨𝐥? 𝐒𝐡𝐚𝐝� Ver mais...",
+        "Biblioteca",
+        "Página Venda",
+        "🌿 Sombra fresca sin construir nada",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=252397961299094&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "🌿 Sombra fresca sin construir nada"
+      ],
+      "sales": "https://nitrogeno.shop/products/shadepro",
+      "truncated": true,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b237e385a4cbbb95be4d327",
+      "advertiser": "Nitrogeno",
+      "date": "02 Dec 2026",
+      "days": 16,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b237e385a4cbbb95be4d327",
+      "copy": "☀️🌿 ¿𝐓𝐮 𝐩𝐚𝐭𝐢𝐨 𝐬𝐞 𝐬𝐢𝐞𝐧𝐭𝐞 𝐦𝐮𝐲 𝐜𝐚𝐥𝐢𝐞𝐧𝐭𝐞 𝐞𝐧 𝐥𝐨𝐬 𝐝í𝐚𝐬 𝐝𝐞 𝐬𝐨𝐥? 𝐒� Ver mais...",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 3 dias",
+        "Plataformas",
+        "Publicado",
+        "02/12/2026",
+        "Ativo",
+        "16 dias",
+        "Nitrogeno",
+        "nitrogeno.shop",
+        "☀️🌿 ¿𝐓𝐮 𝐩𝐚𝐭𝐢𝐨 𝐬𝐞 𝐬𝐢𝐞𝐧𝐭𝐞 𝐦𝐮𝐲 𝐜𝐚𝐥𝐢𝐞𝐧𝐭𝐞 𝐞𝐧 𝐥𝐨𝐬 𝐝í𝐚𝐬 𝐝𝐞 𝐬𝐨𝐥? 𝐒� Ver mais...",
+        "Biblioteca",
+        "Página Venda",
+        "🌿 Disfruta más tus espacios al aire libre",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=252397961299094&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "🌿 Disfruta más tus espacios al aire libre"
+      ],
+      "sales": "https://nitrogeno.shop/products/shadepro",
+      "truncated": true,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [],
+    "body": "Paga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nPaga al recibir en 🏠 -\n\nEnvío gratis de 2 a 5 días hábiles -\n\n🚨 Descuentos en la 2da y 3ra unidad 🚨-\n\nIr directamente a la información del producto\nShadePro™ - Tela de sombra reforzada 90% bloqueo solar\n★ ★ ★ ★ ★\n63 reseñas\nANTES: $128.500,00 COP\n$89.900,00 COP\n30\n%\nAhorra $38.600,00\n \n\nEnvío Gratis  • Disponible\n\nCompra Garantizada. Compra tranquilo, este producto tiene 30 días de garantía\n\nMás Vendido Entre los productos de esta categoría\n\nMedidas\n2x3 \n3x4\n👉🏼 PEDIR Y PAGAR AL RECIBIR\nA y a otras 321 personas les gusta este producto\nTu patio no debería sentirse como un horno.\n\nShadePro™ bloquea aproximadamente el 90% de la luz solar directa, ayudando a crear espacios exteriores más frescos para disfrutar durante el día.\n\nInstálala en minutos, sin herramientas complicadas\n\n\nGracias a sus ojales reforzados puedes fijarla fácilmente en diferentes espacios exteriores y comenzar a disfrutar sombra casi de inmediato.\n\n\n\nProtege tus plantas del exceso de sol sin impedir que respiren.\n\nIdeal para jardines y huertos donde el exceso de radiación puede afectar el desarrollo de algunas plantas. ShadePro™ crea sombra mientras mantiene la circulación natural del aire.\n\nMenos exposición al sol, más tiempo disfrutando tu espacio.\n\nSu tejido de malla transpirable permite el paso del aire mientras reduce significativamente la radiación solar directa, evitando la sensación de encierro típica de una lona convencional.\n\nEspecificaciones\n\n✔️ Bloqueo solar aproximado: 90%\n\n✔️ Material: Malla transpirable de alta resistencia\n\n✔️ Ojales metálicos reforzados\n\n✔️ Disponible en diferentes tamaños\n\n✔️ Ideal para patios, jardines, terrazas, huertos, camping y parqueaderos\n\n🚨 30% de descuento sólo por hoy 🚨\nPreguntas frecuentes\n1️⃣ ¿Reduce la exposición directa al sol?\n2️⃣ ¿Genera mucho calor debajo?\n3️⃣ ¿Puedo usarla en diferentes lugares?\n4️⃣ ¿Es resistente para exteriores?\n\t\tOtros\n\nEnvío rápido\n\t\t\n\n\nPaga al recibir\n\t\t\n\n100% Garantía\n\t\t\n\n\nAtención al cliente\n\t\t\nGarantía 100%\n\nDisfruta de la tranquilidad con nuestra garantía. Tu satisfacción es nuestra prioridad.\n\n \nTienda Verificada\n\nSomos parte de Confecámaras, la Red de Cámaras de Comercio. Nuestra afiliación garantiza la confianza y seguridad en cada una de tus compras.\n\n \nSatisfacción Garantizada\n\nCon más de 90,000 productos vendidos y 65,000 clientes satisfechos, nuestra tienda es sinónimo de confianza y calidad.",
+    "checkoutTags": [],
+    "colors": {
+      "body": {
+        "bg": "rgb(224, 240, 244)",
+        "fg": "rgba(37, 41, 105, 0.75)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(37, 41, 105)"
+      }
+    },
+    "headings": [
+      "ShadePro™ - Tela de sombra reforzada 90% bloqueo solar",
+      "Tu patio no debería sentirse como un horno.",
+      "Instálala en minutos, sin herramientas complicadas",
+      "Protege tus plantas del exceso de sol sin impedir que respiren.",
+      "Menos exposición al sol, más tiempo disfrutando tu espacio.",
+      "Especificaciones",
+      "🚨 30% de descuento sólo por hoy 🚨",
+      "Preguntas frecuentes",
+      "1️⃣ ¿Reduce la exposición directa al sol?",
+      "1️⃣ ¿Reduce la exposición directa al sol?",
+      "2️⃣ ¿Genera mucho calor debajo?",
+      "2️⃣ ¿Genera mucho calor debajo?",
+      "3️⃣ ¿Puedo usarla en diferentes lugares?",
+      "3️⃣ ¿Puedo usarla en diferentes lugares?",
+      "4️⃣ ¿Es resistente para exteriores?",
+      "4️⃣ ¿Es resistente para exteriores?",
+      "Envío rápido",
+      "Paga al recibir",
+      "100% Garantía",
+      "Atención al cliente",
+      "Garantía 100%",
+      "Tienda Verificada",
+      "Satisfacción Garantizada"
+    ],
+    "title": "ShadePro™ - Tela de sombra reforzada 90% bloqueo solar – Nitrogeno",
+    "url": "https://nitrogeno.shop/products/shadepro",
+    "blocked": false,
+    "print": "pagina-nitrogeno.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

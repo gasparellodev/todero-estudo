@@ -1,0 +1,882 @@
+{
+  "target": {
+    "slug": "suporte-tablet-carro",
+    "label": "Soporte de Tablet para carro",
+    "admin": "https://app.adminer.pro/users/me/products/69289998c8bb240001404022",
+    "sales": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+    "lastAd": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Soporte-Tablet-Carro/C01-Tela-montada-e-uso-familiar.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b25f34bbb2a10fadc8c99ce",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** tablet instalado entre bancos; texto direcionado aos pais que viajam. **3s:** mãos posicionam suporte. **9s:** ajuste do tablet. **15s:** conteúdo infantil na tela. **Final:** envio grátis para toda a Colômbia. Sem preço ou CTA imperativo confirmado. **Hipótese de adaptação.** **Gancho persona/situação:** famílias em viagem. Demonstrar instalação e compatibilidade em veículo parado.",
+        "id": "C01",
+        "advertiser": "Entregando.Co",
+        "reuse": 4,
+        "days": 3
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Soporte-Tablet-Carro/C02-Giro-da-tela-e-oferta-de-viagem.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b24d013e9af65122e7118f6",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** suporte no encosto, headline de grande oferta para viagens. **4s:** tablet instalado. **12s:** extensão do braço. **20s:** posição vertical. **Final:** marca em fundo escuro. Sem desconto numérico, preço ou CTA confirmado. **Hipótese de adaptação.** **Detalhamento técnico:** alternar encaixe, extensão e orientação. A estabilidade em movimento não foi comprovada.",
+        "id": "C02",
+        "advertiser": "Entregando.Co",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Soporte-Tablet-Carro/C03-Futebol-encaixe-e-rotacao.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b091fdc2ae632408253561d",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** passageiro assistindo ao tablet. **1,3–2,7s:** fixação nas hastes do encosto. **4–5,3s:** encaixe e abertura do suporte. **6,6s:** texto *“Mobile/tablet universal”*. **8s:** ajuste telescópico. **10s:** rotação identificada como 360°. Envio grátis na Colômbia em parte da peça. Sem preço ou CTA identificado. **Hipótese de adaptação.** **Resultado → instalação → ajustes em poucos segundos.** Estrutura compacta particularmente útil como referência de D1; universalidade precisa de medidas reais.",
+        "id": "C03",
+        "advertiser": "Entregando.Co",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Soporte-Tablet-Carro/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "6",
+    "creatives": "4",
+    "grid": [
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d013e9af65122e7118f6"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d00ff7ac3666afe1834e"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "3 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b25f507d2cc9ba33db57570"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d00fb9c740f4d4655fd0"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d013862590eb5e3324b1"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "3 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b25f34bbb2a10fadc8c99ce"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d013924fda88597760d4"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d00f5cef838c9c0a4bce"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 4,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d00ff7ac3666afe1834c"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d013862590eb5e3324b3"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "2 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b091fdc2ae632408253561d"
+      },
+      {
+        "advertiser": "Entregando.Co",
+        "desc": "15 dias · Entregando.Co · entregandobrand.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b067bf8b5946a40ed737cc2"
+      }
+    ],
+    "sales": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+    "seven": "Aumentou 200%",
+    "title": "Soporte Tablet para carro"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/suporte-tablet-carro-entregandobrand",
+  "url": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=713",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1946",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=246",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=493",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=600",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=823",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=990",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1100",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1206",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1346",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1426",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1646"
+        ],
+        "type": "candidate",
+        "y": 40
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Soporte de Tablet para carro",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=750",
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=165",
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=360",
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=535",
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=1070",
+          "https://entregandobrand.com/cdn/shop/files/Oferta_de_Soportes_para_Entretenimiento.png?v=1793946240&width=1250"
+        ],
+        "type": "candidate",
+        "y": 678
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 1,
+        "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0601/7495/8807/files/g2-ezgif.com-gif-to-webp-converter_015198c8-7137-41b4-90e5-99940176dcb2.webp?v=1746738830"
+        ],
+        "type": "candidate",
+        "y": 1052
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0601/7495/8807/files/descarga_5.webp?v=1746736266"
+        ],
+        "type": "candidate",
+        "y": 1487
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0830/5272/4546/files/ENTREGANDO-ENVIO-GRATIS.webp?v=1716237805"
+        ],
+        "type": "candidate",
+        "y": 1659
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0830/5272/4546/files/tabletCarro_1.webp?v=1792038762"
+        ],
+        "type": "candidate",
+        "y": 1751
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/descarga_2_2c8e5bad-7f64-497f-ba73-e442fb3f1fd8.webp?v=1758042316&width=535",
+          "https://entregandobrand.com/cdn/shop/files/descarga_2_2c8e5bad-7f64-497f-ba73-e442fb3f1fd8.webp?v=1758042316&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/descarga_2_2c8e5bad-7f64-497f-ba73-e442fb3f1fd8.webp?v=1758042316&width=165",
+          "https://entregandobrand.com/cdn/shop/files/descarga_2_2c8e5bad-7f64-497f-ba73-e442fb3f1fd8.webp?v=1758042316&width=360",
+          "https://entregandobrand.com/cdn/shop/files/descarga_2_2c8e5bad-7f64-497f-ba73-e442fb3f1fd8.webp?v=1758042316&width=750",
+          "https://entregandobrand.com/cdn/shop/files/descarga_2_2c8e5bad-7f64-497f-ba73-e442fb3f1fd8.webp?v=1758042316&width=1070"
+        ],
+        "type": "candidate",
+        "y": 2713
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Compatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/descarga_4_cf212883-9c29-49d3-84f8-4b77141b900e.webp?v=1758042370&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/descarga_4_cf212883-9c29-49d3-84f8-4b77141b900e.webp?v=1758042370&width=165",
+          "https://entregandobrand.com/cdn/shop/files/descarga_4_cf212883-9c29-49d3-84f8-4b77141b900e.webp?v=1758042370&width=360",
+          "https://entregandobrand.com/cdn/shop/files/descarga_4_cf212883-9c29-49d3-84f8-4b77141b900e.webp?v=1758042370&width=535",
+          "https://entregandobrand.com/cdn/shop/files/descarga_4_cf212883-9c29-49d3-84f8-4b77141b900e.webp?v=1758042370&width=750",
+          "https://entregandobrand.com/cdn/shop/files/descarga_4_cf212883-9c29-49d3-84f8-4b77141b900e.webp?v=1758042370&width=1070"
+        ],
+        "type": "candidate",
+        "y": 3264
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Rotación de 360°",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/descarga_5_786fa6be-1c4c-4ddc-8ac3-a4d26e6109e6.webp?v=1758042382&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/descarga_5_786fa6be-1c4c-4ddc-8ac3-a4d26e6109e6.webp?v=1758042382&width=165",
+          "https://entregandobrand.com/cdn/shop/files/descarga_5_786fa6be-1c4c-4ddc-8ac3-a4d26e6109e6.webp?v=1758042382&width=360",
+          "https://entregandobrand.com/cdn/shop/files/descarga_5_786fa6be-1c4c-4ddc-8ac3-a4d26e6109e6.webp?v=1758042382&width=535",
+          "https://entregandobrand.com/cdn/shop/files/descarga_5_786fa6be-1c4c-4ddc-8ac3-a4d26e6109e6.webp?v=1758042382&width=750",
+          "https://entregandobrand.com/cdn/shop/files/descarga_5_786fa6be-1c4c-4ddc-8ac3-a4d26e6109e6.webp?v=1758042382&width=1070"
+        ],
+        "type": "candidate",
+        "y": 3675
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "Rotación de 360°",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/descarga_6_1308b02c-6876-496a-b3b8-c36cf81680f5.webp?v=1758042461&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/descarga_6_1308b02c-6876-496a-b3b8-c36cf81680f5.webp?v=1758042461&width=165",
+          "https://entregandobrand.com/cdn/shop/files/descarga_6_1308b02c-6876-496a-b3b8-c36cf81680f5.webp?v=1758042461&width=360",
+          "https://entregandobrand.com/cdn/shop/files/descarga_6_1308b02c-6876-496a-b3b8-c36cf81680f5.webp?v=1758042461&width=535",
+          "https://entregandobrand.com/cdn/shop/files/descarga_6_1308b02c-6876-496a-b3b8-c36cf81680f5.webp?v=1758042461&width=750",
+          "https://entregandobrand.com/cdn/shop/files/descarga_6_1308b02c-6876-496a-b3b8-c36cf81680f5.webp?v=1758042461&width=1070"
+        ],
+        "type": "candidate",
+        "y": 3857
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "Todo Lo Que Ofrece",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/descarga_7_2798737d-432d-4ca4-a967-723a71c53975.webp?v=1758042469&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/descarga_7_2798737d-432d-4ca4-a967-723a71c53975.webp?v=1758042469&width=165",
+          "https://entregandobrand.com/cdn/shop/files/descarga_7_2798737d-432d-4ca4-a967-723a71c53975.webp?v=1758042469&width=360",
+          "https://entregandobrand.com/cdn/shop/files/descarga_7_2798737d-432d-4ca4-a967-723a71c53975.webp?v=1758042469&width=535",
+          "https://entregandobrand.com/cdn/shop/files/descarga_7_2798737d-432d-4ca4-a967-723a71c53975.webp?v=1758042469&width=750",
+          "https://entregandobrand.com/cdn/shop/files/descarga_7_2798737d-432d-4ca4-a967-723a71c53975.webp?v=1758042469&width=1070"
+        ],
+        "type": "candidate",
+        "y": 4386
+      },
+      {
+        "alt": "",
+        "index": 12,
+        "priority": 1,
+        "section": "Todo Lo Que Ofrece",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/g1-ezgif.com-gif-to-webp-converter_1_de9001a7-14b9-471e-8019-2d93ed6af819.webp?v=1758042579&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/g1-ezgif.com-gif-to-webp-converter_1_de9001a7-14b9-471e-8019-2d93ed6af819.webp?v=1758042579&width=165",
+          "https://entregandobrand.com/cdn/shop/files/g1-ezgif.com-gif-to-webp-converter_1_de9001a7-14b9-471e-8019-2d93ed6af819.webp?v=1758042579&width=360",
+          "https://entregandobrand.com/cdn/shop/files/g1-ezgif.com-gif-to-webp-converter_1_de9001a7-14b9-471e-8019-2d93ed6af819.webp?v=1758042579&width=535",
+          "https://entregandobrand.com/cdn/shop/files/g1-ezgif.com-gif-to-webp-converter_1_de9001a7-14b9-471e-8019-2d93ed6af819.webp?v=1758042579&width=750",
+          "https://entregandobrand.com/cdn/shop/files/g1-ezgif.com-gif-to-webp-converter_1_de9001a7-14b9-471e-8019-2d93ed6af819.webp?v=1758042579&width=1070"
+        ],
+        "type": "candidate",
+        "y": 4550
+      },
+      {
+        "alt": "",
+        "index": 13,
+        "priority": 1,
+        "section": "Una inversión en paz mental y comodidad para toda la familia.",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/g3-ezgif.com-gif-to-webp-converter_ce226068-6156-4e7f-890d-e806a321c734.webp?v=1758042579&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/g3-ezgif.com-gif-to-webp-converter_ce226068-6156-4e7f-890d-e806a321c734.webp?v=1758042579&width=165",
+          "https://entregandobrand.com/cdn/shop/files/g3-ezgif.com-gif-to-webp-converter_ce226068-6156-4e7f-890d-e806a321c734.webp?v=1758042579&width=360",
+          "https://entregandobrand.com/cdn/shop/files/g3-ezgif.com-gif-to-webp-converter_ce226068-6156-4e7f-890d-e806a321c734.webp?v=1758042579&width=535",
+          "https://entregandobrand.com/cdn/shop/files/g3-ezgif.com-gif-to-webp-converter_ce226068-6156-4e7f-890d-e806a321c734.webp?v=1758042579&width=750",
+          "https://entregandobrand.com/cdn/shop/files/g3-ezgif.com-gif-to-webp-converter_ce226068-6156-4e7f-890d-e806a321c734.webp?v=1758042579&width=1070"
+        ],
+        "type": "candidate",
+        "y": 4923
+      },
+      {
+        "alt": "",
+        "index": 14,
+        "priority": 0,
+        "section": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/descarga_8_f2405cad-ef29-4372-a6c3-bbe4d3956791.webp?v=1758042578&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/descarga_8_f2405cad-ef29-4372-a6c3-bbe4d3956791.webp?v=1758042578&width=165",
+          "https://entregandobrand.com/cdn/shop/files/descarga_8_f2405cad-ef29-4372-a6c3-bbe4d3956791.webp?v=1758042578&width=360",
+          "https://entregandobrand.com/cdn/shop/files/descarga_8_f2405cad-ef29-4372-a6c3-bbe4d3956791.webp?v=1758042578&width=535",
+          "https://entregandobrand.com/cdn/shop/files/descarga_8_f2405cad-ef29-4372-a6c3-bbe4d3956791.webp?v=1758042578&width=750",
+          "https://entregandobrand.com/cdn/shop/files/descarga_8_f2405cad-ef29-4372-a6c3-bbe4d3956791.webp?v=1758042578&width=1070"
+        ],
+        "type": "candidate",
+        "y": 5239
+      },
+      {
+        "alt": "",
+        "index": 15,
+        "priority": 0,
+        "section": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/80.png?v=1763662132&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/80.png?v=1763662132&width=165",
+          "https://entregandobrand.com/cdn/shop/files/80.png?v=1763662132&width=360",
+          "https://entregandobrand.com/cdn/shop/files/80.png?v=1763662132&width=535",
+          "https://entregandobrand.com/cdn/shop/files/80.png?v=1763662132&width=750",
+          "https://entregandobrand.com/cdn/shop/files/80.png?v=1763662132&width=1070"
+        ],
+        "type": "candidate",
+        "y": 5433
+      },
+      {
+        "alt": "",
+        "index": 16,
+        "priority": 1,
+        "section": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=165",
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=360",
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=535",
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=750",
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=1070",
+          "https://entregandobrand.com/cdn/shop/files/entregando-en-casa-ezgif.com-gif-to-webp-converter.webp?v=1724171370&width=1250"
+        ],
+        "type": "candidate",
+        "y": 5781
+      },
+      {
+        "alt": "",
+        "index": 17,
+        "priority": 0,
+        "section": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=1500",
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=165",
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=360",
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=535",
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=750",
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=1070",
+          "https://entregandobrand.com/cdn/shop/files/COL_SELLO.webp?v=1716237823&width=1250"
+        ],
+        "type": "candidate",
+        "y": 5879
+      },
+      {
+        "alt": "",
+        "index": 18,
+        "priority": 0,
+        "section": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "shown": true,
+        "sources": [
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=713",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1946",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=246",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=493",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=600",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=823",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=990",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1100",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1206",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1346",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1426",
+          "https://entregandobrand.com/cdn/shop/files/Bluey_y_Bingo_juegan_en_el_jardin.png?v=1796223588&width=1646"
+        ],
+        "type": "candidate",
+        "y": 6052
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Soporte de Tablet para carro",
+        "y": 510
+      },
+      {
+        "tag": "H3",
+        "text": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+        "y": 930
+      },
+      {
+        "tag": "H2",
+        "text": "Compatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)",
+        "y": 3010
+      },
+      {
+        "tag": "H2",
+        "text": "Rotación de 360°",
+        "y": 3548
+      },
+      {
+        "tag": "H2",
+        "text": "Todo Lo Que Ofrece",
+        "y": 4147
+      },
+      {
+        "tag": "H2",
+        "text": "Una inversión en paz mental y comodidad para toda la familia.",
+        "y": 4786
+      },
+      {
+        "tag": "H2",
+        "text": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "y": 5159
+      },
+      {
+        "tag": "H2",
+        "text": "Aumenta el confort en tus viajes sin gastar una fortuna.",
+        "y": 5620
+      },
+      {
+        "tag": "H1",
+        "text": "Soporte de Tablet para carro",
+        "y": 6525
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Compra Aqui Contraentrega Envio Gratis",
+        "y": 595
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "Compra Aqui Contraentrega Envio Gratis",
+        "y": 6647
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(85, 85, 85, 0.9)",
+    "h": 6789,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Soporte de Tablet para carro",
+          "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto"
+        ],
+        "height": 2673,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "(50)",
+          "Nuevo | +1307 Vendidos",
+          "Soporte de Tablet para carro",
+          "Precio habitual",
+          "$89.900,00",
+          "Precio de oferta",
+          "$116.900,00",
+          "23% DCTO",
+          "Compra Aqui Contraentrega",
+          "Envio Gratis",
+          "add_shopping_cart",
+          "21. Dic",
+          "Despachado",
+          "local_shipping"
+        ],
+        "role": "shopify-section-template--25988047503682__main",
+        "y": 40
+      },
+      {
+        "heading": [
+          "Soporte de Tablet para carro",
+          "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto"
+        ],
+        "height": 2673,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "(50)",
+          "Nuevo | +1307 Vendidos",
+          "Soporte de Tablet para carro",
+          "Precio habitual",
+          "$89.900,00",
+          "Precio de oferta",
+          "$116.900,00",
+          "23% DCTO",
+          "Compra Aqui Contraentrega",
+          "Envio Gratis",
+          "add_shopping_cart",
+          "21. Dic",
+          "Despachado",
+          "local_shipping"
+        ],
+        "role": "MainProduct-template--25988047503682__main",
+        "y": 40
+      },
+      {
+        "heading": [
+          "Compatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)"
+        ],
+        "height": 551,
+        "lines": [
+          "SOPORTE PARA REPOSACABEZAS DE TABLETA",
+          "Compatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)",
+          "El brazo largo extensible te permite ver la tableta desde casi cualquier lugar del automóvil. Disfruta de un gran viaje en coche con tu familia y amigos."
+        ],
+        "role": "shopify-section-template--25988047503682__image_with_text_bnp9GJ",
+        "y": 2713
+      },
+      {
+        "heading": [
+          "Rotación de 360°"
+        ],
+        "height": 593,
+        "lines": [
+          "Rotación de 360°",
+          "Te permite ajustar la tableta en 360° y también inclinarla hacia abajo."
+        ],
+        "role": "shopify-section-template--25988047503682__image_with_text_67A4Ak",
+        "y": 3264
+      },
+      {
+        "heading": [
+          "Todo Lo Que Ofrece"
+        ],
+        "height": 693,
+        "lines": [
+          "CARACTERÍSTICAS",
+          "Todo Lo Que Ofrece",
+          "Compatibilidad Universal",
+          "Diseño 3 en 1 con Brazo Extensible",
+          "Rotación de 360°",
+          "Instalación Sencilla",
+          "Construcción Robusta"
+        ],
+        "role": "shopify-section-template--25988047503682__image_with_text_xCWTmw",
+        "y": 3857
+      },
+      {
+        "heading": [
+          "Una inversión en paz mental y comodidad para toda la familia."
+        ],
+        "height": 373,
+        "lines": [
+          "Una inversión en paz mental y comodidad para toda la familia."
+        ],
+        "role": "shopify-section-template--25988047503682__image_with_text_nyFTAr",
+        "y": 4550
+      },
+      {
+        "heading": [
+          "Aumenta el confort en tus viajes sin gastar una fortuna."
+        ],
+        "height": 509,
+        "lines": [
+          "Aumenta el confort en tus viajes sin gastar una fortuna."
+        ],
+        "role": "shopify-section-template--25988047503682__image_with_text_kEVdbC",
+        "y": 4923
+      },
+      {
+        "heading": [],
+        "height": 148,
+        "lines": [],
+        "role": "shopify-section-template--25988047503682__image_with_text_wQmYaN",
+        "y": 5433
+      },
+      {
+        "heading": [
+          "Aumenta el confort en tus viajes sin gastar una fortuna."
+        ],
+        "height": 119,
+        "lines": [
+          "Aumenta el confort en tus viajes sin gastar una fortuna."
+        ],
+        "role": "shopify-section-template--25988047503682__rich_text_AQ3Rci",
+        "y": 5611
+      },
+      {
+        "heading": [],
+        "height": 216,
+        "lines": [],
+        "role": "shopify-section-template--25988047503682__custom_columns_ey9M6F",
+        "y": 5760
+      },
+      {
+        "heading": [
+          "Soporte de Tablet para carro"
+        ],
+        "height": 812,
+        "lines": [
+          "(50)",
+          "Soporte de Tablet para carro",
+          "Precio habitual",
+          "$89.900,00",
+          "Precio de oferta",
+          "$116.900,00",
+          "23% DCTO",
+          "Compra Aqui Contraentrega",
+          "Envio Gratis",
+          "Ver todos los detalles"
+        ],
+        "role": "shopify-section-template--25988047503682__featured_product_Ugwg9X",
+        "y": 5977
+      },
+      {
+        "heading": [
+          "Soporte de Tablet para carro"
+        ],
+        "height": 812,
+        "lines": [
+          "(50)",
+          "Soporte de Tablet para carro",
+          "Precio habitual",
+          "$89.900,00",
+          "Precio de oferta",
+          "$116.900,00",
+          "23% DCTO",
+          "Compra Aqui Contraentrega",
+          "Envio Gratis",
+          "Ver todos los detalles"
+        ],
+        "role": "SECTION",
+        "y": 5977
+      }
+    ],
+    "tags": [
+      [
+        "shopify-block-AdGtTdTBVaGp0NGdFb__releasit_cod_form_upsells_button_app_block_e9ddXX",
+        "shopify-block shopify-app-block rsi-app-block-container",
+        true
+      ],
+      [
+        "rsi-button-hook",
+        "_rsi-buy-now-button-app-block-hook _rsi-buy-now-button-app-block-hook-force",
+        false
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "shopify-block-AOVo2dkpzRnhTZ0ZVW__releasit_cod_form_upsells_button_app_block_F4KiGb",
+        "shopify-block shopify-app-block rsi-app-block-container",
+        true
+      ],
+      [
+        "rsi-button-hook",
+        "_rsi-buy-now-button-app-block-hook _rsi-buy-now-button-app-block-hook-force",
+        false
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\n(50)\nNuevo | +1307 Vendidos\nSoporte de Tablet para carro\nPrecio habitual\n$89.900,00\nPrecio de oferta\n$116.900,00\n23% DCTO\nCompra Aqui Contraentrega\nEnvio Gratis\nadd_shopping_cart\n21. Dic\nDespachado\nlocal_shipping\n22. Dic / 24. Dic\nEn Transito\nredeem\n25. Dic\nEntregado\nLa solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto\nViajar en auto con niños o acompañantes puede convertirse en una pesadilla si no tienen cómo entretenerse. Con este soporte ajustable de tablet para el reposacabezas, transformas el asiento trasero en un mini cine móvil, mejorando cada trayecto familiar o de trabajo.\nSOPORTE PARA REPOSACABEZAS DE TABLETA\nCompatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)\nEl brazo largo extensible te permite ver la tableta desde casi cualquier lugar del automóvil. Disfruta de un gran viaje en coche con tu familia y amigos.\nRotación de 360°\nTe permite ajustar la tableta en 360° y también inclinarla hacia abajo.\nCARACTERÍSTICAS\nTodo Lo Que Ofrece\nCompatibilidad Universal\nDiseño 3 en 1 con Brazo Extensible\nInstalación Sencilla\nConstrucción Robusta\nUna inversión en paz mental y comodidad para toda la familia.\nAumenta el confort en tus viajes sin gastar una fortuna.\nVer todos los detalles",
+    "title": "Soporte de Tablet para carro",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 6789,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Nombre",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Apellido",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Celular",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Ej: Calle 10 # 54 - 23",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Departamento",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ciudad",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Correo electrónico",
+        "required": false,
+        "type": "email"
+      }
+    ],
+    "offers": [
+      "¡Compra 1 unidad con el 23 % Off!",
+      "Ahorra $27.000",
+      "$89.900,00",
+      "¡Compra 2 unidades con un mayor descuento!",
+      "$179.800,00",
+      "$119.900,00",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "Ingrese su dirección de envío",
+      "Agrega Envio Prioritario por solo $5.000,00",
+      "COMPLETAR COMPRA - $89.900,00"
+    ],
+    "sections": [
+      "PAGO CONTRA ENTREGA",
+      "¡Compra 1 unidad con el 23 % Off!",
+      "Ahorra $27.000",
+      "$89.900,00",
+      "¡Compra 2 unidades con un mayor descuento!",
+      "¡MAS VENDIDO! 33% OFF",
+      "$179.800,00",
+      "$119.900,00",
+      "Subtotal",
+      "Envío",
+      "Gratis",
+      "Total",
+      "Ingrese su dirección de envío",
+      "Nombre*",
+      "Apellido*",
+      "Celular*",
+      "Dirección*",
+      "Departamento*",
+      "Departamento",
+      "ANTIOQUIA",
+      "ARAUCA",
+      "ATLANTICO",
+      "BOLIVAR",
+      "BOYACA",
+      "CALDAS",
+      "CAQUETA"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 3,
+      "priority": 1,
+      "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0601/7495/8807/files/g2-ezgif.com-gif-to-webp-converter_015198c8-7137-41b4-90e5-99940176dcb2.webp?v=1746738830"
+      ],
+      "type": "animacao",
+      "y": 1052,
+      "file": "animacao-01.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0601/7495/8807/files/g2-ezgif.com-gif-to-webp-converter_015198c8-7137-41b4-90e5-99940176dcb2.webp?v=1746738830"
+    },
+    {
+      "alt": "",
+      "index": 5,
+      "priority": 0,
+      "section": "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0830/5272/4546/files/ENTREGANDO-ENVIO-GRATIS.webp?v=1716237805"
+      ],
+      "type": "animacao",
+      "y": 1659,
+      "file": "animacao-02.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0830/5272/4546/files/ENTREGANDO-ENVIO-GRATIS.webp?v=1716237805"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 7167,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Compra Aqui Contraentrega Envio Gratis",
+        "y": 224
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "Compra Aqui Contraentrega Envio Gratis",
+        "y": 6765
+      }
+    ]
+  }
+}

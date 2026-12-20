@@ -1,0 +1,176 @@
+{
+  "key": "Juego-Cubos-Emociones",
+  "id": "6b24d08f4abce200012cbc30",
+  "head": "- text: Detalhes do Produto\n- generic: Juego de emociones con cubos y campana · Caritas para armar en familia\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 12° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: 0%\n- paragraph: Publicado em\n- paragraph: 16/12/2026\n- paragraph: Vendido Por\n- paragraph: CO$79,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 18/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"5\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"5\"\n- link \"Página de Vendas\":\n  - /url: https://viveonlinenow.com/products/juego-emociones-cubos-campana\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+  "chart": [
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 3,
+  "advertisers": [
+    "Hogarivo"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b24d048b5ee1b904f763c5e",
+      "advertiser": "Hogarivo",
+      "date": "17 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b24d048b5ee1b904f763c5e",
+      "copy": "Un regalo de Navidad para jugar en familia: cubos con caritas, tarjetas, campana y una guía con 5 juegos de emociones. Llega en caja lista para regalar.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 2 dias",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "2 dias",
+        "Hogarivo",
+        "viveonlinenow.com",
+        "Un regalo de Navidad para jugar en familia: cubos con caritas, tarjetas, campana y una guía con 5 juegos de emociones. Llega en caja lista para regalar.",
+        "Biblioteca",
+        "Página Venda",
+        "Juego de emociones en caja de regalo",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=801591773043838&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Juego de emociones en caja de regalo"
+      ],
+      "sales": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b24d048f7ac3666afe1852e",
+      "advertiser": "Hogarivo",
+      "date": "17 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b24d048f7ac3666afe1852e",
+      "copy": "Abre la caja y salen 16 cubos con caritas, tarjetas de modelo, campana y una guía con 5 juegos para la familia. Listo para regalar esta Navidad.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 2 dias",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "2 dias",
+        "Hogarivo",
+        "viveonlinenow.com",
+        "Abre la caja y salen 16 cubos con caritas, tarjetas de modelo, campana y una guía con 5 juegos para la familia. Listo para regalar esta Navidad.",
+        "Biblioteca",
+        "Página Venda",
+        "Llegó el juego de emociones",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=801591773043838&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Llegó el juego de emociones"
+      ],
+      "sales": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+      "truncated": false,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b24d048b5f88350ccac126a",
+      "advertiser": "Hogarivo",
+      "date": "17 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b24d048b5f88350ccac126a",
+      "copy": "Un regalo que no se guarda en el closet: se juega. Cubos con caritas, tarjetas, campana y guía de 5 juegos en caja metálica.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 2 dias",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "2 dias",
+        "Hogarivo",
+        "viveonlinenow.com",
+        "Un regalo que no se guarda en el closet: se juega. Cubos con caritas, tarjetas, campana y guía de 5 juegos en caja metálica.",
+        "Biblioteca",
+        "Página Venda",
+        "¿Regalo de siempre o de emociones?",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=801591773043838&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "¿Regalo de siempre o de emociones?"
+      ],
+      "sales": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [
+      {
+        "mark": "rsi_buy_now_button sc-iJCSSv kSHrFN rsi_animation_shake ",
+        "text": "ORDENAR AHORA 🚛\n\nENVIO GRATIS + PAGO EN CASA"
+      }
+    ],
+    "body": "Ir directamente a la información del producto\nAbrir elemento multimedia 1 en una ventana modal\nREGALO DE NAVIDAD\n★★★★★\n4,8 · 1.506 reseñas\nJuego de emociones: arma la carita, ponle nombre y toca la campana\n16 cubos con caritas, tarjetas de modelo y una campana, en una caja metálica lista para regalar.\n$79,900\n$109,900\nAHORRAS $30,000 · 27% OFF\n🧩 16 cubos\ncon caritas\n🔔 Campana\ny tarjetas de modelo\n🎁 Caja metálica\nlista para regalar\n📦 Pagas al recibir\nenvío gratis\nPRECIO DE NAVIDAD\nELIGE TU OFERTA\nLLEVA 1 JUEGO + 1 REGALO SORPRESA\n$79,900\n$109,900\nPRECIO ESPECIAL\n1 regalo sorpresa\nMEJOR PRECIO\n2 JUEGOS: EL 2.º A $36.900 + 2 REGALOS SORPRESA\n$116,800\n$159,800\nAHORRAS $43.000\n2 regalos sorpresa\nORDENAR AHORA 🚛\n\nENVIO GRATIS + PAGO EN CASA\n\nAntes de pedir\nEnvío y entrega\nCómo pagas\nSe rieron toda la noche.\n— Carolina M. ★★★★★\nMi nieto no lo suelta.\n— Luz Dary R. ★★★★★\nLlegó rápido. Pagué al recibir.\n— Diana P. ★★★★★\n‹\n›\nPAGAS AL RECIBIR\nENVÍO GRATIS A TODA COLOMBIA\nTE ATENDEMOS POR WHATSAPP\nENVÍO GRATIS\nPAGAS AL RECIBIR\nCAJA DE REGALO\n2.º A $36.900\nENVÍO GRATIS\nPAGAS AL RECIBIR\nCAJA DE REGALO\n2.º A $36.900\nLo que cuentan los que ya lo tienen\nCarolina M.\nMedellín\n★\n★\n★\n★\n★\n\n\"En familia\"\n\nLo jugamos mi hijo, su papá y yo en el comedor. El niño saca la tarjeta, arma la carita y toca la campana. Pagué al recibir.\n\nCompra verificada\nRosalba T.\nPereira\n★\n★\n★\n★\n★\n\n\"Para los nietos\"\n\nMis dos nietos lo juegan en la sala: la niña arma la carita y el niño toca la campana, y se turnan. Ya pedí otro.\n\nCompra verificada\nBrayan S.\nBucaramanga\n★\n★\n★\n★\n★\n\n\"Dos juegos\"\n\nPedí dos: uno para mi hija y otro para mi sobrina. El segundo me salió a $36.900. Mi hija me ganó la primera ronda.\n\nCompra verificada\n\n¿PARA QUIÉN ES?\n\nPARA JUGAR EN FAMILIA\n\nSeis momentos en los que este juego se luce.\n\n1\n·\nLOS PAPÁS\n\nUna tarde sin pantallas.\n\n2\n·\nLOS ABUELOS\n\nPara jugar con los nietos.\n\n3\n·\nHERMANOS\n\nA ver quién arma primero.\n\n4\n·\nAMIGO SECRETO\n\nUn detalle que sí se juega.\n\n5\n·\nDE NAVIDAD\n\nRegalo en su caja metálica.\n\n6\n·\nTARDES DE LLUVIA\n\nUn juego para la mesa.\n\nUna caja para la mesa y listo.\n\nUna tarde para jugar en familia\n\n16 cubos con caritas, tarjetas de modelo y una campana, todo en una caja metálica. Pagas cuando llega a tu casa.\n\nCÓMO SE USA\n\nAsí de fácil: 3 pasos\n1\nSaca una tarjeta\n−\nCon una carita.\n2\nArma la carita\n−\nCon los cubos.\n3\nToca la campana\n−\nY a otra tarjeta.\n\nGUÍA GRATIS\n\n5 juegos de emociones para jugar en familia\n1. La carita de la tarjeta\nSacas una tarjeta y armas la misma carita con los cubos.\n2. Adivina cómo se siente\nUno arma una carita y los demás dicen qué emoción es.\n3. Carrera de campana\nEl primero que arma la carita y toca la campana gana la ronda.\n4. Cuéntame cuándo\nCada uno cuenta cuándo se sintió como la carita que armó.\n5. De memoria\nMiras la tarjeta 5 segundos, la tapas y armas la carita de memoria.\n\nPara jugar en la mesa, en la sala o en la sobremesa de Navidad.\n\nLO QUE RECIBES\n\nFicha del producto\nQué es\nJuego de emociones con cubos de caritas\nIncluye\n16 cubos, tarjetas de modelo, 1 campana y caja metálica\nCubos\n4 bloques de 2x2 cubos: azul, verde, amarillo y rojo\nEdad\nDesde 3 años, con un adulto cerca\nJugadores\nUno o varios, por turnos\nEntrega\nEn su caja metálica, lista para regalar\n\nImágenes de uso ilustrativas.\n\nESTE JUEGO VS. OTRA TARDE DE PANTALLAS\n\nJuego de emociones\n\nSolo pantallas\n\nSe juega en familia, en la mesa\nArmas la carita y le pones nombre\nCampana para el que termina primero\nCaja metálica lista para regalar\nPagas al recibir y envío gratis\nNos escriben así\n2:09\n‹\nCarolina\nHOY\n¡Hola Carolina! ¿Ya te llegó el juego? 😊\n2:04 p. m.\nsi ya llego, lo sacamos de la caja y lo pusimos en la cama del niño\n2:06 p. m.\nviene con la campana y las tarjetas\n2:07 p. m.\n¡Qué bueno! Gracias por contarnos 🙌\n2:08 p. m.\n+\n11:27\nDon Hernando\nHOY\n¡Hola don Hernando! ¿Cómo le fue?\n11:20 a. m.\nbien, lo estoy envolviendo para mi sobrino\n11:25 a. m.\nla caja metálica quedó bonita para regalo\n11:26 a. m.\n¡Con gusto! El segundo te sale en $36.900 😊\n11:27 a. m.\nMensaje\n6:46\n‹\nAndrea\nAYER\n¡Hola Andrea! ¿Le gustó?\n6:40 p. m.\nsi, mi hija lo armo en su escritorio y toco la campana\n6:43 p. m.\npague al recibir\n6:43 p. m.\n¡Gracias por la confianza! ✨\n6:45 p. m.\n+\n\nEN HOGARIVO LO VEMOS ASÍ:\n\nUna tarde de Navidad sin pantallas: arma la carita, ponle nombre y toca la campana.\n\nPAGAS AL RECIBIR\n\nPagas cuando lo recibes\n\nLo recibes, lo revisas y pagas al mensajero. Si tienes dudas, escríbenos por WhatsApp.\n\nPagas al recibir\nEnvío gratis\nTe respondemos por WhatsApp\n\nPREGUNTAS FRECUENTES\n\nAntes de pedirlo\n¿Qué trae?\n¿Para qué edad es?\n¿Cómo se juega?\n¿Pueden jugar varios?\n¿Sirve de regalo?\n¿Puedo pedir dos?\n¿Cuánto demora en llegar?\n¿Qué pasa si no me gusta?\nLo que dicen los que ya lo tienen\n5\n★\n(10)\n4\n★\n(1)\n3\n★\n(0)\n2\n★\n(0)\n1\n★\n(0)\nCarolina M.\n★\n★\n★\n★\n★\n\nlo jugamos con mi hijo y su papa en la sala, se rieron toda la noche\n\nCompra verificada\nAndrés F.\n★\n★\n★\n★\n★\n\nlo compre para el amigo secreto de la oficina, llego en su cajita metalica y se ve bonito\n\nCompra verificada\nLuz Dary R.\n★\n★\n★\n★\n★\n\nmi nieto lo arma solo y toca la campana, no lo suelta\n\nCompra verificada\nYuliana P.\n★\n★\n★\n★\n★\n\nmi hijo de 5 años lo juega en la alfombra, le gusta armar las caritas\n\nCompra verificada\nBrayan S.\n★\n★\n★\n★\n★\n\npedi dos, el segundo salio mas barato, uno para mi hija y otro para mi sobrina\n\nCompra verificada\nRosalba T.\n★\n★\n★\n★\n★\n\nlo envolvi de regalo de Navidad para mi sobrino y se ve lindo con el lazo\n\nCompra verificada\n1\n2",
+    "checkoutTags": [
+      [
+        "rsi_buy_now_button",
+        "sc-iJCSSv kSHrFN rsi_animation_shake"
+      ]
+    ],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgba(0, 0, 0, 0.75)"
+      },
+      "heading": null
+    },
+    "headings": [
+      "REGALO DE NAVIDAD\n★★★★★\n4,8 · 1.506 reseñas\nJuego de emociones: arma la carita, ponle nombre y toca la campana\n16 cubos con caritas, tarjetas de modelo y una campana, en una caja metálica lista para regalar.",
+      "Antes de pedir",
+      "Envío y entrega",
+      "Cómo pagas",
+      "Lo que cuentan los que ya lo tienen",
+      "PARA JUGAR EN FAMILIA",
+      "Una tarde para jugar en familia",
+      "Así de fácil: 3 pasos",
+      "5 juegos de emociones para jugar en familia",
+      "Ficha del producto",
+      "ESTE JUEGO VS. OTRA TARDE DE PANTALLAS",
+      "Nos escriben así",
+      "Pagas cuando lo recibes",
+      "Antes de pedirlo",
+      "¿Qué trae?",
+      "¿Para qué edad es?",
+      "¿Cómo se juega?",
+      "¿Pueden jugar varios?",
+      "¿Sirve de regalo?",
+      "¿Puedo pedir dos?",
+      "¿Cuánto demora en llegar?",
+      "¿Qué pasa si no me gusta?",
+      "Lo que dicen los que ya lo tienen"
+    ],
+    "title": "Juego de emociones con cubos y campana · Caritas para armar en familia – ViveOnline",
+    "url": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+    "blocked": false,
+    "print": "pagina-viveonlinenow.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

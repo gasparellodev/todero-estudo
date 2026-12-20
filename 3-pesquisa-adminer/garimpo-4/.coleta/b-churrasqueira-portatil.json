@@ -1,0 +1,680 @@
+{
+  "target": {
+    "slug": "churrasqueira-portatil",
+    "label": "Churrasqueira portátil",
+    "admin": "https://app.adminer.pro/users/me/products/6856985322cb90000195f709",
+    "sales": "https://csmcolombia.com/products/barbacoa",
+    "lastAd": "https://csmcolombia.com/products/barbacoa",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/04-Patio y jardín/Churrasqueira portátil/C01-suenos-de-parrilla-grandes.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6a986158f210ce7239a2e727",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Homem com espátula, churrasqueira metálica e efeitos gráficos de fogo. Destaca portabilidade, montagem, aço inoxidável e brindes de luvas e bolsa. Sem preço; endereço genérico TUWEB.COM. **Hipótese.** **G3:** ocasião de churrasco familiar. Substituir efeitos por demonstração real de montagem, transporte e uso seguro.",
+        "id": "C01",
+        "advertiser": "Fusion Digital",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/04-Patio y jardín/Churrasqueira portátil/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "20",
+    "creatives": "20",
+    "grid": [
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986158f210ce7239a2e727"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986158f210ce7239a2e721"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98614a074dd385f06d31a5"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986158ade74cbe03f746e4"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98614ae2fc179619e6f9e4"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986158ae1fde27123fee53"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157e2fc179619e6fb86"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98614a074dd385f06d319f"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157074dd385f06d32dd"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9861570fee2acd171c04cb"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98614a0fee2acd171c030a"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157f6ef756c4ddc8df2"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157e2fc179619e6fb7f"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9861652db56fed0f06332a"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98614af6ef756c4ddc8c91"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98614aae1fde27123fece0"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157f6ef756c4ddc8df6"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9861aa074dd385f06d3579"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "2 dias · Fusion Digital · csmcolombia.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157f6ef756c4ddc8dee"
+      },
+      {
+        "advertiser": "Fusion Digital",
+        "desc": "Fusion Digital · csmcolombia.com · ver mais ... · Csm store · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a986157ae1fde27123fee4b"
+      }
+    ],
+    "sales": "https://csmcolombia.com/products/barbacoa",
+    "seven": "0%",
+    "title": "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/churrasqueira-portatil-csmcolombia",
+  "url": "https://csmcolombia.com/products/barbacoa",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 0,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=713",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=1946",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=246",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=493",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=600",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=823",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=990",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=1206",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=1346",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=1426",
+          "https://csmcolombia.com/cdn/shop/files/INCLUYE_3.webp?v=1765335989&width=1646"
+        ],
+        "type": "candidate",
+        "y": 0
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "OFERTA SOLO POR HOY",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=3840",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=375",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=550",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=750",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=1500",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=1780",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=2000",
+          "https://csmcolombia.com/cdn/shop/files/banner-2928-optimized.webp?v=1765333974&width=3000"
+        ],
+        "type": "candidate",
+        "y": 1039
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "OFERTA SOLO POR HOY",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=3840",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=375",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=550",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=750",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=1500",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=1780",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=2000",
+          "https://csmcolombia.com/cdn/shop/files/banner-3042-optimized_1.webp?v=1765335100&width=3000"
+        ],
+        "type": "candidate",
+        "y": 1453
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "OFERTA SOLO POR HOY",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=3840",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=375",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=550",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=750",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=1500",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=1780",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=2000",
+          "https://csmcolombia.com/cdn/shop/files/banner-2950-optimized.webp?v=1765333974&width=3000"
+        ],
+        "type": "candidate",
+        "y": 1608
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "OFERTA SOLO POR HOY",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=3840",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=375",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=550",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=750",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=1500",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=1780",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=2000",
+          "https://csmcolombia.com/cdn/shop/files/banner-2969-optimized.webp?v=1765333974&width=3000"
+        ],
+        "type": "candidate",
+        "y": 2022
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "OFERTA SOLO POR HOY",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=3840",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=375",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=550",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=750",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=1500",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=1780",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=2000",
+          "https://csmcolombia.com/cdn/shop/files/banner-2934-optimized.webp?v=1765333974&width=3000"
+        ],
+        "type": "candidate",
+        "y": 2577
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "check_circle 🛠️ Fácil Armado",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=3840",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=375",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=550",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=750",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=1100",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=1500",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=1780",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=2000",
+          "https://csmcolombia.com/cdn/shop/files/banner-2963-optimized.webp?v=1765333974&width=3000"
+        ],
+        "type": "candidate",
+        "y": 3559
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Nuestros clientes nos prefieren!",
+        "shown": true,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_11_fead34d6-8358-432d-94fb-46e4f60b5071.webp?v=1750404073&width=1420",
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_11_fead34d6-8358-432d-94fb-46e4f60b5071.webp?v=1750404073&width=275",
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_11_fead34d6-8358-432d-94fb-46e4f60b5071.webp?v=1750404073&width=550",
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_11_fead34d6-8358-432d-94fb-46e4f60b5071.webp?v=1750404073&width=710"
+        ],
+        "type": "candidate",
+        "y": 4409
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Nuestros clientes nos prefieren!",
+        "shown": false,
+        "sources": [
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_10_a32d2037-145e-4010-a1ba-b4ca7f50f4e7.webp?v=1750404073&width=1420",
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_10_a32d2037-145e-4010-a1ba-b4ca7f50f4e7.webp?v=1750404073&width=275",
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_10_a32d2037-145e-4010-a1ba-b4ca7f50f4e7.webp?v=1750404073&width=550",
+          "https://csmcolombia.com/cdn/shop/files/PROCESAMIENTO_Copiar_10_a32d2037-145e-4010-a1ba-b4ca7f50f4e7.webp?v=1750404073&width=710"
+        ],
+        "type": "candidate",
+        "y": 4409
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨",
+        "y": 429
+      },
+      {
+        "tag": "H3",
+        "text": "OFERTA SOLO POR HOY",
+        "y": 582
+      },
+      {
+        "tag": "H3",
+        "text": "check_circle 🔥 Resistencia Total",
+        "y": 3001
+      },
+      {
+        "tag": "H3",
+        "text": "check_circle 🛡️ Estabilidad Robusta",
+        "y": 3064
+      },
+      {
+        "tag": "H3",
+        "text": "check_circle 🎉 Ideal para Eventos",
+        "y": 3127
+      },
+      {
+        "tag": "H3",
+        "text": "check_circle 🛠️ Fácil Armado",
+        "y": 3190
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas frecuentes",
+        "y": 3973
+      },
+      {
+        "tag": "H2",
+        "text": "¿Qué materiales tiene la Barbacoa 12?",
+        "y": 4038
+      },
+      {
+        "tag": "H2",
+        "text": "¿Soporta climas extremos?",
+        "y": 4102
+      },
+      {
+        "tag": "H2",
+        "text": "¿Viene armada o debo ensamblarla?",
+        "y": 4148
+      },
+      {
+        "tag": "H2",
+        "text": "¿Es cómoda para personas altas?",
+        "y": 4212
+      },
+      {
+        "tag": "H2",
+        "text": "¿Vienen con garantía?",
+        "y": 4257
+      },
+      {
+        "tag": "H2",
+        "text": "Nuestros clientes nos prefieren!",
+        "y": 4290
+      }
+    ],
+    "ctas": [],
+    "faq": [
+      "¿Qué materiales tiene la Barbacoa 12?",
+      "¿Soporta climas extremos?",
+      "¿Viene armada o debo ensamblarla?",
+      "¿Es cómoda para personas altas?",
+      "¿Vienen con garantía?"
+    ],
+    "fg": "rgba(46, 42, 57, 0.9)",
+    "h": 5083,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨",
+          "OFERTA SOLO POR HOY"
+        ],
+        "height": 949,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨",
+          "(Reseñas y calificación 4,7)",
+          "OFERTA SOLO POR HOY",
+          "💎Oferta Especial",
+          "Compra 1 unidad por",
+          "$119.990",
+          "$159.990",
+          "⭐Mas vendido!",
+          "Compra 2 con el 40%",
+          "Ahorras $151.980",
+          "$168.000",
+          "$319.980",
+          "COMPRAR OFERTA",
+          "🚚🆓ENVIO GRATIS🆓🚚"
+        ],
+        "role": "shopify-section-template--24916947403028__main",
+        "y": 0
+      },
+      {
+        "heading": [
+          "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨",
+          "OFERTA SOLO POR HOY"
+        ],
+        "height": 949,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨",
+          "(Reseñas y calificación 4,7)",
+          "OFERTA SOLO POR HOY",
+          "💎Oferta Especial",
+          "Compra 1 unidad por",
+          "$119.990",
+          "$159.990",
+          "⭐Mas vendido!",
+          "Compra 2 con el 40%",
+          "Ahorras $151.980",
+          "$168.000",
+          "$319.980",
+          "COMPRAR OFERTA",
+          "🚚🆓ENVIO GRATIS🆓🚚"
+        ],
+        "role": "MainProduct-template--24916947403028__main",
+        "y": 0
+      },
+      {
+        "heading": [],
+        "height": 90,
+        "lines": [
+          "¡Hazte con la tuya ahora y vive la magia de un diseño único que combina confort y sofisticación!"
+        ],
+        "role": "shopify-section-template--24916947403028__rich_text_iAWdHP",
+        "y": 949
+      },
+      {
+        "heading": [],
+        "height": 414,
+        "lines": [],
+        "role": "shopify-section-template--24916947403028__image_banner_cXWitq",
+        "y": 1039
+      },
+      {
+        "heading": [],
+        "height": 155,
+        "lines": [],
+        "role": "shopify-section-template--24916947403028__image_banner_rfDaWz",
+        "y": 1453
+      },
+      {
+        "heading": [],
+        "height": 414,
+        "lines": [],
+        "role": "shopify-section-template--24916947403028__image_banner_TC9GYA",
+        "y": 1608
+      },
+      {
+        "heading": [],
+        "height": 554,
+        "lines": [],
+        "role": "shopify-section-template--24916947403028__image_banner_bWcRL7",
+        "y": 2022
+      },
+      {
+        "heading": [],
+        "height": 414,
+        "lines": [],
+        "role": "shopify-section-template--24916947403028__image_banner_3H6PTD",
+        "y": 2577
+      },
+      {
+        "heading": [
+          "check_circle 🔥 Resistencia Total",
+          "check_circle 🛡️ Estabilidad Robusta",
+          "check_circle 🎉 Ideal para Eventos",
+          "check_circle 🛠️ Fácil Armado"
+        ],
+        "height": 295,
+        "lines": [
+          "check_circle",
+          "🔥 Resistencia Total",
+          "Acero inoxidable que aguanta sol, lluvia y más.",
+          "check_circle",
+          "🛡️ Estabilidad Robusta",
+          "Base antideslizante para seguridad total.",
+          "check_circle",
+          "🎉 Ideal para Eventos",
+          "Desde BBQ familiares hasta tardes de lectura.",
+          "check_circle",
+          "🛠️ Fácil Armado",
+          "Sin herramientas complicadas, ¡listo en 15 minutos!"
+        ],
+        "role": "shopify-section-template--24916947403028__8beb6911-28c6-482c-976a-e5421ad3e8df",
+        "y": 2991
+      },
+      {
+        "heading": [],
+        "height": 171,
+        "lines": [
+          "4,155",
+          "Pedidos entregados en los últimos 60 días de CSM STORE",
+          "Brindan excelente atencion y los productos son de calidad",
+          "Entrega sus productos a tiempo"
+        ],
+        "role": "shopify-section-template--24916947403028__sello-mercado-libre",
+        "y": 3285
+      },
+      {
+        "heading": [],
+        "height": 102,
+        "lines": [
+          "COMPRAR OFERTA",
+          "🚚🆓ENVIO GRATIS🆓🚚"
+        ],
+        "role": "shopify-section-template--24916947403028__boton_releasit_gradiante_aHT8Mc",
+        "y": 3457
+      },
+      {
+        "heading": [],
+        "height": 414,
+        "lines": [],
+        "role": "shopify-section-template--24916947403028__image_banner_y4RXTM",
+        "y": 3559
+      },
+      {
+        "heading": [
+          "Preguntas frecuentes",
+          "¿Qué materiales tiene la Barbacoa 12?",
+          "¿Soporta climas extremos?",
+          "¿Viene armada o debo ensamblarla?",
+          "¿Es cómoda para personas altas?"
+        ],
+        "height": 317,
+        "lines": [
+          "Preguntas frecuentes",
+          "¿Qué materiales tiene la Barbacoa 12?",
+          "Acero inoxidable grado 304 y textiles resistentes a UV.",
+          "¿Soporta climas extremos?",
+          "¡Sí! Resistente a lluvia, humedad y rayos UV.",
+          "¿Viene armada o debo ensamblarla?",
+          "Incluye instrucciones sencillas para armado rápido (15 min aprox).",
+          "¿Es cómoda para personas altas?",
+          "Diseño ergonómico adaptable a todas las estaturas.",
+          "¿Vienen con garantía?",
+          "¡Sí! Ofrecemos garantía contra defectos de fabricación."
+        ],
+        "role": "shopify-section-template--24916947403028__collapsible_content_kXWjye",
+        "y": 3973
+      },
+      {
+        "heading": [
+          "Nuestros clientes nos prefieren!"
+        ],
+        "height": 634,
+        "lines": [
+          "Nuestros clientes nos prefieren!",
+          "★★★★★",
+          "Compré estas fresas pa’ mi taller y son una chimba, cortan fino y no se desafilan rápido",
+          "- Juan S.",
+          "★★★★★",
+          "perfecta para mis reuniones los domingos, todos preguntan por ella",
+          "- Laura P."
+        ],
+        "role": "shopify-section-template--24916947403028__55bd100e-3bbd-426c-a5cf-eed7b2a3706f",
+        "y": 4290
+      },
+      {
+        "heading": [],
+        "height": 102,
+        "lines": [
+          "COMPRAR OFERTA",
+          "🚚🆓ENVIO GRATIS🆓🚚"
+        ],
+        "role": "shopify-section-template--24916947403028__boton_releasit_gradiante_BiPwhU",
+        "y": 4924
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "shopify-section-template--24916947403028__boton_releasit_gradiante_aHT8Mc",
+        "shopify-section",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "shopify-section-template--24916947403028__boton_releasit_gradiante_BiPwhU",
+        "shopify-section",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nBarbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨\n(Reseñas y calificación 4,7)\nOFERTA SOLO POR HOY\n💎Oferta Especial\nCompra 1 unidad por\n$119.990\n$159.990\n⭐Mas vendido!\nCompra 2 con el 40%\nAhorras $151.980\n$168.000\n$319.980\nCOMPRAR OFERTA\n🚚🆓ENVIO GRATIS🆓🚚\nadd_shopping_cart\n-\nRealizas tu compra\nlocal_shipping\n- - -\nRecoge transportadora\nredeem\nEntrega\n¡Hazte con la tuya ahora y vive la magia de un diseño único que combina confort y sofisticación!\ncheck_circle\n🔥 Resistencia Total\nAcero inoxidable que aguanta sol, lluvia y más.\n🛡️ Estabilidad Robusta\nBase antideslizante para seguridad total.\n🎉 Ideal para Eventos\nDesde BBQ familiares hasta tardes de lectura.\n🛠️ Fácil Armado\nSin herramientas complicadas, ¡listo en 15 minutos!\n4,155\nPedidos entregados en los últimos 60 días de CSM STORE\nBrindan excelente atencion y los productos son de calidad\nEntrega sus productos a tiempo\nPreguntas frecuentes\n¿Qué materiales tiene la Barbacoa 12?\nAcero inoxidable grado 304 y textiles resistentes a UV.\n¿Soporta climas extremos?\n¡Sí! Resistente a lluvia, humedad y rayos UV.\n¿Viene armada o debo ensamblarla?\nIncluye instrucciones sencillas para armado rápido (15 min aprox).\n¿Es cómoda para personas altas?\nDiseño ergonómico adaptable a todas las estaturas.\n¿Vienen con garantía?\n¡Sí! Ofrecemos garantía contra defectos de fabricación.\nNuestros clientes nos prefieren!\n★★★★★\nCompré estas fresas pa’ mi taller y son una chimba, cortan fino y no se desafilan rápido\n- Juan S.\nperfecta para mis reuniones los domingos, todos preguntan por ella\n- Laura P.\nstorefront\nENVIO GRATIS Y PAGO CONTRAENTREGA",
+    "title": "Barbacoa: Elegancia y Comodidad que Transforman tu Espacio ✨",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 5083,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 3644,
+    "ctas": []
+  }
+}

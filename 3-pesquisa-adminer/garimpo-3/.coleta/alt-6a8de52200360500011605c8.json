@@ -1,0 +1,24 @@
+{
+  "ads": "7",
+  "cards": [
+    {
+      "advertiser": "Beka SAS",
+      "days": 1,
+      "key": "https://adminer.b-cdn.net/videos-products/513305cfedee3bad403a41cf053cb5a3.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "25 Aug 2026",
+      "title": "Contraentrega en toda colombia",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a8de51d34930629fb50250b"
+    }
+  ],
+  "chart": [],
+  "creatives": "7",
+  "peak": "25/08/2026",
+  "photoSrc": "https://adminer.b-cdn.net/store-products/88c3c58df7c7a43bc82f1ce36846e74c.jpg",
+  "price": "CO$74,900.00",
+  "published": "12/08/2026",
+  "sales": "https://bekacol.com/products/juego-magnetico-ajedrez-1",
+  "seven": "0%",
+  "title": "JUEGO MAGNETICO AJEDREZ"
+}

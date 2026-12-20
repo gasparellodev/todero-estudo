@@ -1,0 +1,628 @@
+{
+  "target": {
+    "slug": "pedal-exercitador",
+    "label": "Pedal exercitador portátil",
+    "admin": "https://app.adminer.pro/users/me/products/663206b258802b00bd5e5ae1",
+    "sales": "https://importadoramaka.com/products/mini-bicicleta-estatica-ejercitador-a-pedal-portatil-original",
+    "lastAd": "https://importadoramaka.com/products/mini-bicicleta-estatica-ejercitador-a-pedal-portatil-original",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/07-Entreno en casa/Pedal exercitador portátil/C01-envio-pagas-en-casa-3015-clientes-satisfechos.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6a6252b66cc70920842c9db6",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Close parcial do painel digital e mecanismo do pedal. Legenda isolada, sem contexto suficiente. Sem oferta, preço ou CTA. **Hipótese.** **D1:** detalhe complementar de funcionamento. Como quadro zero independente, precisaria mostrar usuário e finalidade do equipamento.",
+        "id": "C01",
+        "advertiser": "Maka",
+        "reuse": 3,
+        "days": 1
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/07-Entreno en casa/Pedal exercitador portátil/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "13",
+    "creatives": "13",
+    "grid": [
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a65e8d33e1b579b92717ee5"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a84372e53238644b68"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 3,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252b66cc70920842c9db6"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a85ccab6dca4fe509a"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a8c10303ec7adca010"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a84372e53238644b6d"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a65e8ea6cc70920843c5e13"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 2,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252941aa815fd67a41cf8"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 2,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a84372e53238644b78"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a84372e53238644b74"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a81aa815fd67a41e02"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 3,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252946a18e551ae544573"
+      },
+      {
+        "advertiser": "Maka",
+        "desc": "Maka · importadoramaka.com · ver mais ... · ✚ 3015 clientes satisfechos · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6252a85ccab6dca4fe509f"
+      }
+    ],
+    "sales": "https://importadoramaka.com/products/mini-bicicleta-estatica-ejercitador-a-pedal-portatil-original",
+    "seven": "0%",
+    "title": "Mini Bicicleta Estatica Ejercitador A Pedal Portatil Original"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/pedal-exercitador-importadoramaka",
+  "url": "https://importadoramaka.com/products/mini-bicicleta-estatica-ejercitador-a-pedal-portatil-original",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "importadoramaka",
+        "index": 0,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://importadoramaka.com/cdn/shop/files/LOGO_02d0c40e-0f90-4167-a4a0-6701c526d537.png?v=1781619931&width=240",
+          "https://importadoramaka.com/cdn/shop/files/LOGO_02d0c40e-0f90-4167-a4a0-6701c526d537.png?v=1781619931&width=600",
+          "https://importadoramaka.com/cdn/shop/files/LOGO_02d0c40e-0f90-4167-a4a0-6701c526d537.png?v=1781619931&width=120",
+          "https://importadoramaka.com/cdn/shop/files/LOGO_02d0c40e-0f90-4167-a4a0-6701c526d537.png?v=1781619931&width=180"
+        ],
+        "type": "candidate",
+        "y": 4243
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=713",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=1946",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=246",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=493",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=600",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=823",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=990",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=1100",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=1206",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=1346",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=1426",
+          "https://importadoramaka.com/cdn/shop/files/143_54b9c868-abce-4447-b306-51f0a1121637.webp?v=1772047109&width=1646"
+        ],
+        "type": "candidate",
+        "y": 164
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=713",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=1946",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=246",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=493",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=600",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=823",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=990",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=1100",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=1206",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=1346",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=1426",
+          "https://importadoramaka.com/cdn/shop/files/30_1.png?v=1772047109&width=1646"
+        ],
+        "type": "candidate",
+        "y": 164
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=713",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=1946",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=246",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=493",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=600",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=823",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=990",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=1100",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=1206",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=1346",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=1426",
+          "https://importadoramaka.com/cdn/shop/files/140_e508fb53-9515-48a4-b2b4-cd7bbebcddcd.webp?v=1770847293&width=1646"
+        ],
+        "type": "candidate",
+        "y": 164
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=1946",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=246",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=493",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=600",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=713",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=823",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=990",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=1100",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=1206",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=1346",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=1426",
+          "https://importadoramaka.com/cdn/shop/files/142_bf785af1-c288-459d-800a-5db8ee8f8fe9.webp?v=1770847293&width=1646"
+        ],
+        "type": "candidate",
+        "y": 164
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=1946",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=246",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=493",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=600",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=713",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=823",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=990",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=1100",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=1206",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=1346",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=1426",
+          "https://importadoramaka.com/cdn/shop/files/171_b1062b86-4980-44db-91c9-00274ff10404.webp?v=1770847293&width=1646"
+        ],
+        "type": "candidate",
+        "y": 164
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/LANDINGS_X2_1_a23c3e1d-5d0a-4a74-a56e-ab44951532cf.png?v=1772293907"
+        ],
+        "type": "candidate",
+        "y": 1081
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0697/6412/0827/files/2_02b84165-2f83-465f-8305-ccf4c2182fa4.png?v=1770988960"
+        ],
+        "type": "candidate",
+        "y": 1387
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/1_9_1.webp?v=1769005938"
+        ],
+        "type": "candidate",
+        "y": 1665
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/3_9_1.webp?v=1769005938"
+        ],
+        "type": "candidate",
+        "y": 2649
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/2_9_f1100ead-3843-4846-b010-a238c964118f.webp?v=1768572300"
+        ],
+        "type": "candidate",
+        "y": 3356
+      },
+      {
+        "alt": "",
+        "index": 12,
+        "priority": 0,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/4_11_d18784cc-3c32-4ecd-9377-bb28d9be7760.png?v=1768572300"
+        ],
+        "type": "candidate",
+        "y": 3806
+      },
+      {
+        "alt": "",
+        "index": 13,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/Titulo_1.png?v=1772473045"
+        ],
+        "type": "candidate",
+        "y": 5368
+      },
+      {
+        "alt": "",
+        "index": 14,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/image.webp?v=1769006474"
+        ],
+        "type": "candidate",
+        "y": 5946
+      },
+      {
+        "alt": "0",
+        "index": 21,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": true,
+        "sources": [
+          "https://img.trustoo.io/pro/68429906201/2025/1/21/tdnzc3xmDT.png?x-oss-process=style/trustoo_card_small"
+        ],
+        "type": "candidate",
+        "y": 7165
+      },
+      {
+        "alt": "0",
+        "index": 22,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": true,
+        "sources": [
+          "https://img.trustoo.io/pro/68429906201/2025/1/21/KM8swbXn7a.png?x-oss-process=style/trustoo_card_small"
+        ],
+        "type": "candidate",
+        "y": 7163
+      },
+      {
+        "alt": "0",
+        "index": 23,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": true,
+        "sources": [
+          "https://img.trustoo.io/pro/68429906201/2025/1/21/CAR28chH4y.png?x-oss-process=style/trustoo_card_small"
+        ],
+        "type": "candidate",
+        "y": 7613
+      },
+      {
+        "alt": "0",
+        "index": 24,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": true,
+        "sources": [
+          "https://img.trustoo.io/pro/68429906201/2025/1/21/p6Pi2mJBCi.png?x-oss-process=style/trustoo_card_small"
+        ],
+        "type": "candidate",
+        "y": 7632
+      },
+      {
+        "alt": "0",
+        "index": 25,
+        "priority": 0,
+        "section": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "shown": false,
+        "sources": [
+          "https://img.trustoo.io/pro/68429906201/2025/1/21/xsa62iwmZK.png?x-oss-process=style/trustoo_card_small"
+        ],
+        "type": "candidate",
+        "y": 8111
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "y": 621
+      },
+      {
+        "tag": "H2",
+        "text": "🧩 Especificaciones del Producto",
+        "y": 4670
+      },
+      {
+        "tag": "H1",
+        "text": "⚠️Atención⚠️",
+        "y": 5217
+      },
+      {
+        "tag": "H3",
+        "text": "¡Este producto es de alta demanda!",
+        "y": 5282
+      },
+      {
+        "tag": "H3",
+        "text": "🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨",
+        "y": 5325
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito 1 1 artículo",
+        "y": 4251
+      },
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Agregar a el Carrito",
+        "y": 863
+      },
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "PAGA AL RECIBIR con envio gratis",
+        "y": 976
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(0, 0, 0, 0.75)",
+    "h": 8601,
+    "media": [
+      {
+        "alt": "",
+        "index": 7,
+        "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/49_1_b640e62b-16d9-41d8-a1ff-f01b50dad924.gif?v=1768572324"
+        ],
+        "type": "gif",
+        "y": 1236
+      }
+    ],
+    "sections": [
+      {
+        "heading": [
+          "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+          "🧩 Especificaciones del Producto",
+          "⚠️Atención⚠️",
+          "¡Este producto es de alta demanda!"
+        ],
+        "height": 6354,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Abrir elemento multimedia 1 en una ventana modal",
+          "Abrir elemento multimedia 2 en una ventana modal",
+          "Abrir elemento multimedia 3 en una ventana modal",
+          "Abrir elemento multimedia 4 en una ventana modal",
+          "Abrir elemento multimedia 5 en una ventana modal",
+          "1",
+          "/",
+          "de",
+          "5",
+          "IMPORTADORAMAKA",
+          "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+          "8 Reseñas",
+          "Precio habitual",
+          "$210,900 COP"
+        ],
+        "role": "shopify-section-template--27211967496473__main",
+        "y": 130
+      },
+      {
+        "heading": [
+          "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+          "🧩 Especificaciones del Producto",
+          "⚠️Atención⚠️",
+          "¡Este producto es de alta demanda!"
+        ],
+        "height": 5850,
+        "lines": [
+          "IMPORTADORAMAKA",
+          "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+          "8 Reseñas",
+          "Precio habitual",
+          "$210,900 COP",
+          "Precio de oferta",
+          "$129,000 COPOferta",
+          "Agregar a el Carrito",
+          "PAGA AL RECIBIR",
+          "con envio gratis",
+          "🧩 Especificaciones del Producto",
+          "📏 Dimensiones ideales para uso diario",
+          "• Ancho: 37 cm",
+          "• Alto: 25 cm",
+          "• Largo: 50 cm"
+        ],
+        "role": "ProductInfo-template--27211967496473__main",
+        "y": 607
+      },
+      {
+        "heading": [],
+        "height": 190,
+        "lines": [
+          "Agregar a el Carrito",
+          "PAGA AL RECIBIR",
+          "con envio gratis"
+        ],
+        "role": "template--27211967496473__main",
+        "y": 863
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nAbrir elemento multimedia 1 en una ventana modal\nAbrir elemento multimedia 2 en una ventana modal\nAbrir elemento multimedia 3 en una ventana modal\nAbrir elemento multimedia 4 en una ventana modal\nAbrir elemento multimedia 5 en una ventana modal\n1\n/\nde\n5\nIMPORTADORAMAKA\nMini Bicicleta Estática Ejercitador A Pedal Portátil Original\n8 Reseñas\nPrecio habitual\n$210,900 COP\nPrecio de oferta\n$129,000 COPOferta\nAgregar a el Carrito\nPAGA AL RECIBIR\ncon envio gratis\n🧩 Especificaciones del Producto\n📏 Dimensiones ideales para uso diario\n• Ancho: 37 cm\n• Alto: 25 cm\n• Largo: 50 cm\n⚖️ Ultraliviano y fácil de transportar\n• Peso: solo 2,2 kg, práctico para llevar y guardar sin esfuerzo\n💪 Alta resistencia y seguridad\n• Soporta hasta 110 kg\n• Correas ajustables, se adaptan cómodamente a diferentes tamaños de pie\n¡Transforma tu rutina hoy mismo con nuestra Mini Bicicleta Estática de Pedales!\n⚠️Atención⚠️\n¡Este producto es de alta demanda!\n🚨¡NO DEJES PASAR ESTA OPORTUNIDAD🚨\nShare\nComentarios de los clientes\n4.9\n8 reseñas\n5 estrella\n7\n4 estrella\n3 estrella\n0\n2 estrella\n1 estrella\nEscriba un comentario\nCG\nCarlos G.\nMe encanto La bicicleta es súper estable y la pantalla tiene varias funciones, como medir la distancia y las calorías. Fue fácil de armar. La uso todos los días y estoy feliz con mi compra.\nLF\nLuis F.\nEs perfecta para hacer ejercicio en casa. La pantalla es sencilla, pero suficiente para ver el tiempo y las calorías quemadas. Llegó rápido y bien embalada.\nDT\nDaniela T.\nMuy satisfecha con mi compra. La bicicleta es silenciosa y resistente. La pantalla es básica, pero útil. Ideal para entrenar mientras veo series\nMV\nMiguel V.\nMe pareció una exelente compra. Es estable y la pantalla ayuda a llevar un buen control del ejercicio. Fácil de armar y de usar. Vale cada peso\nPG\nPablo G.\nMuy buena, se la di a mi abuelo que mantiene en la casa y le encato\n2",
+    "title": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 8601,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Búsqueda",
+        "required": false,
+        "type": "search"
+      }
+    ],
+    "offers": [],
+    "sections": [],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 7,
+      "section": "Mini Bicicleta Estática Ejercitador A Pedal Portátil Original",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0684/2990/6201/files/49_1_b640e62b-16d9-41d8-a1ff-f01b50dad924.gif?v=1768572324"
+      ],
+      "type": "gif",
+      "y": 1236,
+      "file": "animacao-01.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 6049,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito",
+        "y": 2596
+      },
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Agregar a el Carrito",
+        "y": 509
+      },
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "PAGA AL RECIBIR con envio gratis",
+        "y": 575
+      }
+    ]
+  }
+}

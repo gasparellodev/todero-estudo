@@ -1,0 +1,918 @@
+{
+  "target": {
+    "slug": "papel-aluminio-adesivo",
+    "label": "Papel de proteção de cozinha",
+    "admin": "https://app.adminer.pro/users/me/products/6615dfb534052a0007839917",
+    "sales": "https://lasmegaofertas.com/products/promo-3x1-papel-aluminio-adhesivo-de-cocina-60cm-x-2-mt",
+    "lastAd": "https://lasmegaofertas.com/products/promo-3x1-papel-aluminio-adhesivo-de-cocina-60cm-x-2-mt",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Papel de proteção de cozinha/C01-criativo.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6a7156ff4deaf06c0db5e9da",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Rolo metalizado em primeiro plano e cozinha revestida ao fundo. Selo 3×1, frete grátis e pagamento ao receber. Sem preço numérico. **Hipótese.** **C2:** enfatizar quantidade e condições comerciais, demonstrando a área realmente coberta por cada rolo.",
+        "id": "C01",
+        "advertiser": "Mega Ofertas",
+        "reuse": 4,
+        "days": 44
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Papel de proteção de cozinha/C02-3-rollos-de-60-cm-x-2-m-esto-es-lo-que-le-faltab.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b237e07496384cd0acd94ca",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Promoção 3×1 dominante, mãos aplicando revestimento e comparação antes/depois de parede engordurada. Frete grátis e COD. Sem preço numérico. **Hipótese.** **G1:** sujeira cotidiana → transformação. Demonstrar aplicação e limpeza reais, verificando resistência térmica.",
+        "id": "C02",
+        "advertiser": "Mega Ofertas",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Papel de proteção de cozinha/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "21",
+    "creatives": "16",
+    "grid": [],
+    "sales": "https://lasmegaofertas.com/products/promo-3x1-papel-aluminio-adhesivo-de-cocina-60cm-x-2-mt",
+    "seven": "Aumentou 75%",
+    "title": "PROMO 3X1 PAPEL ALUMINIO ADHESIVO DE COCINA 60cm x 2 mt"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/papel-aluminio-adesivo-lasmegaofertas",
+  "url": "https://lasmegaofertas.com/products/promo-3x1-papel-aluminio-adhesivo-de-cocina-60cm-x-2-mt",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "index": 4,
+        "priority": 0,
+        "section": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "shown": true,
+        "sources": [
+          "https://lasmegaofertas.com/cdn/shop/files/new-papel-aluminio-adhesivo-cocina-megaofertas.webp?v=1716509665&width=1000",
+          "https://lasmegaofertas.com/cdn/shop/files/new-papel-aluminio-adhesivo-cocina-megaofertas.webp?v=1716509665&width=600",
+          "https://lasmegaofertas.com/cdn/shop/files/new-papel-aluminio-adhesivo-cocina-megaofertas.webp?v=1716509665&width=400",
+          "https://lasmegaofertas.com/cdn/shop/files/new-papel-aluminio-adhesivo-cocina-megaofertas.webp?v=1716509665&width=800"
+        ],
+        "type": "candidate",
+        "y": 264
+      },
+      {
+        "alt": "Papel aluminio adhesivo cocina - no más suciedad",
+        "index": 5,
+        "priority": 0,
+        "section": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "shown": false,
+        "sources": [
+          "https://lasmegaofertas.com/cdn/shop/files/papel-aluminio-02-hd_%7Bwidth%7Dx.webp?v=1783610205"
+        ],
+        "type": "candidate",
+        "y": 264
+      },
+      {
+        "alt": "Papel aluminio adhesivo - úsalo en cualquier lugar",
+        "index": 6,
+        "priority": 0,
+        "section": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "shown": false,
+        "sources": [
+          "https://lasmegaofertas.com/cdn/shop/files/papel-aluminio-03-hd_%7Bwidth%7Dx.webp?v=1783610205"
+        ],
+        "type": "candidate",
+        "y": 264
+      },
+      {
+        "alt": "Papel aluminio adhesivo - mantén el orden en la cocina",
+        "index": 7,
+        "priority": 0,
+        "section": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "shown": false,
+        "sources": [
+          "https://lasmegaofertas.com/cdn/shop/files/papel-aluminio-04-hd_%7Bwidth%7Dx.webp?v=1783610205"
+        ],
+        "type": "candidate",
+        "y": 264
+      },
+      {
+        "alt": "Papel aluminio adhesivo - autoadhesivo impermeable resistente al calor",
+        "index": 8,
+        "priority": 0,
+        "section": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "shown": false,
+        "sources": [
+          "https://lasmegaofertas.com/cdn/shop/files/papel-aluminio-06-hd_%7Bwidth%7Dx.webp?v=1783610205"
+        ],
+        "type": "candidate",
+        "y": 264
+      },
+      {
+        "alt": "Foto de Fanny Esperanza Molina",
+        "index": 17,
+        "priority": 0,
+        "section": "Tienda Líder Platinum",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/review-aluminio-antes-despues.webp?v=1789737395"
+        ],
+        "type": "candidate",
+        "y": 2550
+      },
+      {
+        "alt": "",
+        "index": 20,
+        "priority": 0,
+        "section": "La grasa de la estufa ya no se pega en la pared",
+        "shown": false,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/banner-1_5e595a3d-c361-45fd-9048-bcf360abee6a_480x480.png?v=1709906213"
+        ],
+        "type": "candidate",
+        "y": 3530
+      },
+      {
+        "alt": "",
+        "index": 21,
+        "priority": 0,
+        "section": "La grasa de la estufa ya no se pega en la pared",
+        "shown": false,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/banner-2_625a3c3d-8f86-44be-8bf2-e88ad4b1c657_480x480.png?v=1709906241"
+        ],
+        "type": "candidate",
+        "y": 3560
+      },
+      {
+        "alt": "",
+        "index": 25,
+        "priority": 0,
+        "section": "Mantén toda tu cocina protegida y limpia",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_cocina_megaofertas-05_480x480.png?v=1712609270"
+        ],
+        "type": "candidate",
+        "y": 4722
+      },
+      {
+        "alt": "",
+        "index": 26,
+        "priority": 0,
+        "section": "Mantén toda tu cocina protegida y limpia",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/paga-al-recibir_480x480.png?v=1709906316"
+        ],
+        "type": "candidate",
+        "y": 5118
+      },
+      {
+        "alt": "",
+        "index": 29,
+        "priority": 0,
+        "section": "De uso versátil",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_cocina_megaofertas-08.png?v=1712609270"
+        ],
+        "type": "candidate",
+        "y": 6529
+      },
+      {
+        "alt": "",
+        "index": 31,
+        "priority": 0,
+        "section": "Cocina sin proteger vs Con este papel",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_cocina_megaofertas-06.png?v=1712609337"
+        ],
+        "type": "candidate",
+        "y": 7911
+      },
+      {
+        "alt": "",
+        "index": 32,
+        "priority": 0,
+        "section": "Cocina sin proteger vs Con este papel",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/ultimas-unidades_480x480.png?v=1709906261"
+        ],
+        "type": "candidate",
+        "y": 8307
+      },
+      {
+        "alt": "",
+        "index": 34,
+        "priority": 0,
+        "section": "Se pega en 3 pasos",
+        "shown": true,
+        "sources": [
+          "https://img.funnelish.com/5017/62815/1676387767-facil%20d%20einstalar.png"
+        ],
+        "type": "candidate",
+        "y": 9198
+      },
+      {
+        "alt": "",
+        "index": 36,
+        "priority": 0,
+        "section": "¿Y para quitarlo?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/stock-limitado_480x480.png?v=1709906288"
+        ],
+        "type": "candidate",
+        "y": 9980
+      },
+      {
+        "alt": "",
+        "index": 39,
+        "priority": 0,
+        "section": "Protege tu cocina del calor y del desgaste",
+        "shown": true,
+        "sources": [
+          "https://img.funnelish.com/5017/62815/1676387780-beneficios.png"
+        ],
+        "type": "candidate",
+        "y": 11106
+      },
+      {
+        "alt": "",
+        "index": 41,
+        "priority": 0,
+        "section": "Protege tu cocina del calor y del desgaste",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_cocina_megaofertas-07.png?v=1712609270"
+        ],
+        "type": "candidate",
+        "y": 11660
+      },
+      {
+        "alt": "",
+        "index": 43,
+        "priority": 0,
+        "section": "Tu paquete incluye",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/banner-3_40a74954-9b65-48cb-90f2-9d48bc7cfc34.png?v=1709906378"
+        ],
+        "type": "candidate",
+        "y": 12417
+      },
+      {
+        "alt": "",
+        "index": 44,
+        "priority": 0,
+        "section": "Tu paquete incluye",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0593/0814/6858/files/banner-eight-bulevar-tienda_480x480.png?v=1699457264"
+        ],
+        "type": "candidate",
+        "y": 12561
+      },
+      {
+        "alt": "",
+        "index": 45,
+        "priority": 0,
+        "section": "Atención ️",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/banner-7_480x480.png?v=1709741966"
+        ],
+        "type": "candidate",
+        "y": 12855
+      },
+      {
+        "alt": "",
+        "index": 46,
+        "priority": 0,
+        "section": "Atención ️",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/review_papel_aluminio_adhesivo_cocina_megaofertas-22.png?v=1712609270"
+        ],
+        "type": "candidate",
+        "y": 12999
+      },
+      {
+        "alt": "",
+        "index": 47,
+        "priority": 0,
+        "section": "Atención ️",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/review_papel_aluminio_adhesivo_cocina_megaofertas-23.png?v=1712609270"
+        ],
+        "type": "candidate",
+        "y": 13379
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+        "y": 188
+      },
+      {
+        "tag": "H1",
+        "text": "Tienda Líder Platinum",
+        "y": 1408
+      },
+      {
+        "tag": "H2",
+        "text": "La grasa de la estufa ya no se pega en la pared",
+        "y": 3590
+      },
+      {
+        "tag": "H2",
+        "text": "¿Cansada de restregar la pared después de cada fritada?",
+        "y": 3817
+      },
+      {
+        "tag": "H2",
+        "text": "Mantén toda tu cocina protegida y limpia",
+        "y": 4278
+      },
+      {
+        "tag": "H2",
+        "text": "Limpiar nunca fue tan fácil",
+        "y": 5262
+      },
+      {
+        "tag": "H2",
+        "text": "De uso versátil",
+        "y": 6296
+      },
+      {
+        "tag": "H2",
+        "text": "Beneficios",
+        "y": 6925
+      },
+      {
+        "tag": "H2",
+        "text": "Cocina sin proteger vs Con este papel",
+        "y": 7872
+      },
+      {
+        "tag": "H2",
+        "text": "Se pega en 3 pasos",
+        "y": 8452
+      },
+      {
+        "tag": "H2",
+        "text": "¿Y para quitarlo?",
+        "y": 9461
+      },
+      {
+        "tag": "H2",
+        "text": "Protege tu cocina del calor y del desgaste",
+        "y": 10124
+      },
+      {
+        "tag": "H2",
+        "text": "Tu paquete incluye",
+        "y": 12056
+      },
+      {
+        "tag": "H2",
+        "text": "Atención ️",
+        "y": 12706
+      },
+      {
+        "tag": "H2",
+        "text": "Resolvemos tus dudas",
+        "y": 13775
+      },
+      {
+        "tag": "H2",
+        "text": "Envío gratis y pagas al recibir",
+        "y": 14333
+      },
+      {
+        "tag": "H2",
+        "text": "Comentarios de los clientes",
+        "y": 14505
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Añadir al carrito",
+        "y": 1819
+      }
+    ],
+    "faq": [
+      "📦 ¿Qué trae la promo 3x1? ▼",
+      "🔥 ¿Aguanta el calor? ▼",
+      "✂️ ¿Cómo se pega y se quita? ▼",
+      "🚚 ¿Cuándo me llega? ▼",
+      "💵 ¿Cómo pago? ▼",
+      "🛡️ ¿Y si llega con algún problema? ▼",
+      "📍 ¿Puedo reclamarlo en Interrapidísimo? ▼"
+    ],
+    "fg": "rgb(115, 123, 151)",
+    "h": 17946,
+    "media": [
+      {
+        "alt": "",
+        "index": 22,
+        "section": "¿Cansada de restregar la pared después de cada fritada?",
+        "shown": false,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_10.gif?v=1712610921"
+        ],
+        "type": "gif",
+        "y": 3787
+      },
+      {
+        "alt": "",
+        "index": 23,
+        "section": "¿Cansada de restregar la pared después de cada fritada?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_9.gif?v=1712610920"
+        ],
+        "type": "gif",
+        "y": 3882
+      },
+      {
+        "alt": "",
+        "index": 24,
+        "section": "Mantén toda tu cocina protegida y limpia",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_8.gif?v=1712610921"
+        ],
+        "type": "gif",
+        "y": 4342
+      },
+      {
+        "alt": "",
+        "index": 27,
+        "section": "Limpiar nunca fue tan fácil",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_7.gif?v=1712610919"
+        ],
+        "type": "gif",
+        "y": 5520
+      },
+      {
+        "alt": "",
+        "index": 28,
+        "section": "Limpiar nunca fue tan fácil",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_5.gif?v=1712610919"
+        ],
+        "type": "gif",
+        "y": 5900
+      },
+      {
+        "alt": "",
+        "index": 33,
+        "section": "Se pega en 3 pasos",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_6.gif?v=1712610919"
+        ],
+        "type": "gif",
+        "y": 8818
+      },
+      {
+        "alt": "",
+        "index": 35,
+        "section": "¿Y para quitarlo?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_3.gif?v=1712610916"
+        ],
+        "type": "gif",
+        "y": 9584
+      },
+      {
+        "alt": "",
+        "index": 37,
+        "section": "Protege tu cocina del calor y del desgaste",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_1.gif?v=1712610921"
+        ],
+        "type": "gif",
+        "y": 10346
+      },
+      {
+        "alt": "",
+        "index": 38,
+        "section": "Protege tu cocina del calor y del desgaste",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_2.gif?v=1712610917"
+        ],
+        "type": "gif",
+        "y": 10726
+      },
+      {
+        "alt": "",
+        "index": 40,
+        "section": "Protege tu cocina del calor y del desgaste",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_4.gif?v=1712610920"
+        ],
+        "type": "gif",
+        "y": 11280
+      },
+      {
+        "alt": "",
+        "index": 42,
+        "section": "Tu paquete incluye",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0531/8318/5054/files/SOLO-QUEDAN-POCAS-UNIDADES_480x480_c0f5f6e1-fa5e-4b19-8a62-6940d9f8ddaf_480x480.gif?v=1612335294"
+        ],
+        "type": "gif",
+        "y": 12170
+      }
+    ],
+    "sections": [
+      {
+        "heading": [
+          "La grasa de la estufa ya no se pega en la pared"
+        ],
+        "height": 197,
+        "lines": [
+          "La grasa de la estufa ya no se pega en la pared",
+          "Forra la pared, el mesón y los gabinetes con una lámina de aluminio autoadhesiva. Cuando salpica el aceite, pasas un trapito húmedo y queda como nueva. En esta promo te llevas tres rollos de 60 cm x 2 m."
+        ],
+        "role": "SECTION",
+        "y": 3590
+      },
+      {
+        "heading": [
+          "¿Cansada de restregar la pared después de cada fritada?"
+        ],
+        "height": 430,
+        "lines": [
+          "¿Cansada de restregar la pared después de cada fritada?"
+        ],
+        "role": "SECTION",
+        "y": 3817
+      },
+      {
+        "heading": [
+          "Mantén toda tu cocina protegida y limpia"
+        ],
+        "height": 810,
+        "lines": [
+          "Mantén toda tu cocina protegida y limpia"
+        ],
+        "role": "SECTION",
+        "y": 4278
+      },
+      {
+        "heading": [
+          "Limpiar nunca fue tan fácil"
+        ],
+        "height": 1003,
+        "lines": [
+          "Limpiar nunca fue tan fácil",
+          "Esta lámina protectora evita que el calor, la humedad, el polvo, la grasa o el aceite dañen o manchen tu cocina, gabinetes, artefactos, mostradores y paredes, para conservarlos en su mejor estado y alargar su vida útil.",
+          "Incluso con las manchas de salsa más persistentes, basta pasar un paño húmedo y un poco de jabón para dejar la superficie limpia y sin grasa."
+        ],
+        "role": "SECTION",
+        "y": 5262
+      },
+      {
+        "heading": [
+          "De uso versátil"
+        ],
+        "height": 599,
+        "lines": [
+          "De uso versátil",
+          "Gracias a su diseño flexible y su acabado plateado en relieve, lo pones donde lo necesites: gabinetes, puertas, encimeras, estantes, ventanas, paredes, áreas de almacenamiento, campanas extractoras, neveras, mesas y electrodomésticos.",
+          "Sirve en cocinas, baños, armarios, lavanderías, talleres, oficinas, proyectos escolares y muebles."
+        ],
+        "role": "SECTION",
+        "y": 6296
+      },
+      {
+        "heading": [
+          "Beneficios"
+        ],
+        "height": 700,
+        "lines": [
+          "Beneficios",
+          "Resistente al agua, la humedad y el moho: no se decolora con el tiempo.",
+          "Resistente al calor: soporta temperaturas de hasta 150 °C.",
+          "Resistente al aceite y a las manchas: evita que la grasa se esparza por toda la cocina.",
+          "Adiós al restregado: cuando salpica el aceite, pasas un solo trapito húmedo y la pared queda como nueva, sin desengrasante y sin tallar diez minutos.",
+          "Material de alta calidad, antibacteriano y no tóxico.",
+          "Autoadhesivo: no necesita pegamento."
+        ],
+        "role": "SECTION",
+        "y": 6925
+      },
+      {
+        "heading": [
+          "Cocina sin proteger vs Con este papel"
+        ],
+        "height": 405,
+        "lines": [
+          "Cocina sin proteger vs Con este papel"
+        ],
+        "role": "SECTION",
+        "y": 7872
+      },
+      {
+        "heading": [
+          "Se pega en 3 pasos"
+        ],
+        "height": 979,
+        "lines": [
+          "Se pega en 3 pasos",
+          "Limpia y seca la superficie con agua y jabón suave.",
+          "Mide y corta al tamaño que necesites. Por el reverso trae líneas guía que te sirven de regla.",
+          "Despega el revestimiento y pega empezando por una esquina. No sueltes todo el respaldo de una vez: ve despegando unos centímetros y alisando con una tarjeta o con un paño de cocina.",
+          "¿Nunca has pegado uno? Tranquila. Si queda una burbujita, la pinchas con una aguja y exprimes el aire con el paño. No necesitas maestro.",
+          "Importante: antes de pegar, la superficie debe estar plana y limpia. Sobre un tallado o un relieve no agarra bien."
+        ],
+        "role": "SECTION",
+        "y": 8452
+      },
+      {
+        "heading": [
+          "¿Y para quitarlo?"
+        ],
+        "height": 489,
+        "lines": [
+          "¿Y para quitarlo?",
+          "Solo despegas la lámina. No deja ningún residuo de papel ni de pegamento, así que sirve igual si vives en arriendo."
+        ],
+        "role": "SECTION",
+        "y": 9461
+      },
+      {
+        "heading": [
+          "Protege tu cocina del calor y del desgaste"
+        ],
+        "height": 1902,
+        "lines": [
+          "Protege tu cocina del calor y del desgaste",
+          "Cubre la pared de la estufa, las encimeras, los cajones, los gabinetes y los estantes con una barrera contra las salpicaduras de aceite, el polvo y la humedad. Su material es resistente y de larga duración: es lavable, fácil de limpiar y aguanta el calor del día a día."
+        ],
+        "role": "SECTION",
+        "y": 10124
+      },
+      {
+        "heading": [
+          "Atención ️"
+        ],
+        "height": 119,
+        "lines": [
+          "Atención ️",
+          "¡Este producto es de alta demanda! Quedan pocas unidades disponibles.",
+          "Promo 3x1 válida hasta agotar stock."
+        ],
+        "role": "SECTION",
+        "y": 12706
+      },
+      {
+        "heading": [],
+        "height": 746,
+        "lines": [],
+        "role": "SECTION",
+        "y": 12999
+      },
+      {
+        "heading": [
+          "Resolvemos tus dudas",
+          "Envío gratis y pagas al recibir"
+        ],
+        "height": 702,
+        "lines": [
+          "Resolvemos tus dudas",
+          "Lo que más nos preguntan sobre este papel aluminio adhesivo",
+          "📦",
+          "¿Qué trae la promo 3x1?",
+          "▼",
+          "Te llegan 3 rollos de 60 cm x 2 m cada uno.",
+          "🔥",
+          "¿Aguanta el calor?",
+          "▼",
+          "✂️",
+          "¿Cómo se pega y se quita?",
+          "▼",
+          "🚚",
+          "¿Cuándo me llega?",
+          "▼"
+        ],
+        "role": "SECTION",
+        "y": 13775
+      }
+    ],
+    "tags": [
+      [
+        "",
+        "es-popup-button es-popup-button-product",
+        true
+      ]
+    ],
+    "text": "¡Pídelo Ahora!\n¡Con Envío Gratis!\nA Valeria P. y a otras 273 personas les gusta este producto ❤️\nNuevo | 830 Vendidos\nPapel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1\nTamaño: 60cm x 2 mt\n60cm x 2 mt\n60cm x 5 mt\nPrecio:\nDE\nTranslation missing: es.product.general.regular_price\n$170,000\nTranslation missing: es.product.general.sale_price\n$94,900\n44%\n$75,100 de descuento\nElige cuántos llevas\n3 rollos\nPrecio normal\n⭐ Mejor valor\n6 rollos\nCocina completa\nTe sale a $20,562 c/u\n$189,800\n$123,370\nAhorras $66,430\n9 rollos\nTe dura todo el año\nTe sale a $17,398 c/u\n$284,700\n$156,585\nAhorras $128,115\nPagas al recibir en tu casa · Envío gratis\nTienda Líder Platinum\n¡Uno de los mejores del sitio!\n37320\nVentas en los últimos 60 días\nBrinda un buen servicio\nEntrega los productos a tiempo\nEnvío Gratis • Disponible\nPago Contraentrega Seguro de Envío\nSe entrega entre el: 21 dic. al 26 dic.\nCompra Garantizada. Satisfacción Garantizada o le devolvemos el dinero\nMás Vendido Entre los productos de esta categoría\nAñadir al carrito\n4,7\n★★★★★\n79 calificaciones\n5 ★\n62\n4 ★\n11\n3 ★\n4\n2 ★\n1\n1 ★\nLa grasa no se pega: Sí\n95%\nRelación precio-calidad: Buena\nSe pega bien: Sí\n88%\nEntrega contra entrega: Rápida\n93%\nTodas las valoraciones ▾\nse limpia de una pasada (27)\nprotege la pared (19)\nvienen tres rollos (13)\nentrega rápida (9)\ntal cual la descripción (6)\nOrdenar por más recientes\nFE\n📍Bogotá, Colombia\nLa pared detrás de la estufa era grasa vieja. Por más desengrasante que le echaba, la pared quedaba pegajosa y amarilla. Forré con el aluminio y ahora paso un paño y queda brillante. La diferencia se ve en la foto.\nLa pared antes y forrada\nFanny Esperanza Molina | 16 SEP. 2026\n👍\nTe ha ayudado (6)\n⋯\nÁH\n📍Medellín, Colombia\nTambién forré el mesón donde salpica. Usé un rollo para la pared y otro para el pedazo de mesón al lado de la estufa, que era donde más caía grasa. Se limpia en un segundo.\nEl mesón forrado\nÁlvaro Hernán Cardona | 12 SEP. 2026\nTe ha ayudado (22)\nDM\n📍Cali, Colombia\nVienen tres rollos y alcanzó para toda la cocina. Con los tres forré la pared de la estufa, el mesón y la parte de atrás del lavaplatos. Alcanzó sin quedar corta.\nLos tres rollos\nDiana Marcela Bustos | 7 SEP. 2026\nTe ha ayudado (20)\nVer las 20 opiniones con texto\nLa grasa de la estufa ya no se pega en la pared\nForra la pared, el mesón y los gabinetes con una lámina de aluminio autoadhesiva. Cuando salpica el aceite, pasas un trapito húmedo y queda como nueva. En esta promo te llevas tres rollos de 60 cm x 2 m.\n¿Cansada de restregar la pared después de cada fritada?\nMantén toda tu cocina protegida y limpia\nLimpiar nunca fue tan fácil\nEsta lámina protectora evita que el calor, la humedad, el polvo, la grasa o el aceite dañen o manchen tu cocina, gabinetes, artefactos, mostradores y paredes, para conservarlos en su mejor estado y alargar su vida útil.\nIncluso con las manchas de salsa más persistentes, basta pasar un paño húmedo y un poco de jabón para dejar la superficie limpia y sin grasa.\nDe uso versátil\nGracias a su diseño flexible y su acabado plateado en relieve, lo pones donde lo necesites: gabinetes, puertas, encimeras, estantes, ventanas, paredes, áreas de almacenamiento, campanas extractoras, neveras, mesas y electrodomésticos.\nSirve en cocinas, baños, armarios, lavanderías, talleres, oficinas, proyectos escolares y muebles.\nBeneficios\nResistente al agua, la humedad y el moho: no se decolora con el tiempo.\nResistente al calor: soporta temperaturas de hasta 150 °C.\nResistente al aceite y a las manchas: evita que la grasa se esparza por toda la cocina.\nAdiós al restregado: cuando salpica el aceite, pasas un solo trapito húmedo y la pared queda como nueva, sin desengrasante y sin tallar diez minutos.\nMaterial de alta calidad, antibacteriano y no tóxico.\nAutoadhesivo: no necesita pegamento.\nOFERTA DE HOY\n$170.000\n$94.900\n-44%\nAhorras $75.100\nEnvío gratis\nPagas al recibir\nCocina sin proteger vs Con este papel\nSe pega en 3 pasos\nLimpia y seca la superficie con agua y jabón suave.\nMide y corta al tamaño que necesites. Por el reverso trae líneas guía que te sirven de regla.\nDespega el revestimiento y pega empezando por una esquina. No sueltes todo el respaldo de una vez: ve despegando unos centímetros y alisando con una tarjeta o con un paño de cocina.\n¿Nunca has pegado uno? Tranquila. Si queda una burbujita, la pinchas con una aguja y exprimes el aire con el paño. No necesitas maestro.\nImportante: antes de pegar, la superficie debe estar plana y limpia. Sobre un tallado o un relieve no agarra bien.\n¿Y para quitarlo?\nSolo despegas la lámina. No deja ningún residuo de papel ni de pegamento, así que sirve igual si vives en arriendo.\nProtege tu cocina del calor y del desgaste\nCubre la pared de la estufa, las encimeras, los cajones, los gabinetes y los estantes con una barrera contra las salpicaduras de aceite, el polvo y la humedad. Su material es resistente y de larga duración: es lavable, fácil de limpiar y aguanta el calor del día a día.\nTu paquete incluye\n3 rollos de Papel Aluminio Adhesivo de Cocina de 60 cm x 2 m (Promo 3x1).\nLo que más valoramos es la satisfacción de nuestros clientes ofreciendo un servicio de garantía y confianza.\nAtención ️\n¡Este producto es de alta demanda! Quedan pocas unidades disponibles.\nPromo 3x1 válida hasta agotar stock.\nResolvemos tus dudas\nLo que más nos preguntan sobre este papel aluminio adhesivo\n📦\n¿Qué trae la promo 3x1?\n▼\nTe llegan 3 rollos de 60 cm x 2 m cada uno.\n🔥\n¿Aguanta el calor?\n✂️\n¿Cómo se pega y se quita?\n🚚\n¿Cuándo me llega?\n💵\n¿Cómo pago?\n🛡️\n¿Y si llega con algún problema?\n📍\n¿Puedo reclamarlo en Interrapidísimo?\nEnvío gratis y pagas al recibir\nEnvío gratis a todo Colombia. Tu pedido llega en 2 a 4 días hábiles, y apenas salga te enviamos por WhatsApp el número de guía para que lo sigas.\nPagas en efectivo cuando recibes tu pedido.\nComentarios de los clientes\n4,8\n16 reseñas\n5 estrella\n13\n4 estrella\n3\n3 estrella\n0\n2 estrella\n1 estrella\nFanny E.\n✔ Compra verificada\nForré la pared detrás de la estufa y ahora se limpia fácil con un paño.\nÁlvaro H.\nUsé los rollos para el mesón y la pared, queda muy fácil de limpiar.\nDiana M.\nLos tres rollos alcanzaron para forrar toda mi cocina sin problemas.\nCarmen F.\nSe acabó tener que restregar la pared de la estufa después de cocinar.\nYolanda P.\nLlego cansada del trabajo y con un trapito limpio rápido la cocina.\nÉlber I.\nEn mi puesto de comidas rápidas esta lámina mantiene las paredes limpias.\nÓscar I.\nLo puse justo detrás de los fogones y no se ha quemado ni despegado.\nSandra L.\nCorté el papel con tijera para que quedara perfecto en tiras.\nFabiana A.\nMi cocina parece nueva con el aluminio puesto en la pared y mesón.\nLuis M.\nLo usé para proteger la pared de la estufa y es muy fácil limpiarlo.\nMaría C.\nForré los gabinetes y ahora se ven como nuevos y sin manchas.\nJorge P.\nLa entrega fue rápida y el producto cumple con lo que promete.\nAna R.\nSirve para varias superficies, lo puse en la nevera y se ve bien.\n★★★★\nDaniel S.\nMe gustó pero tardó un día más la entrega de lo esperado.\nMaría L.\nLa lámina está bien pero me hubiera gustado que fuera un poco más ancha.\nCarlos T.\nEs buena calidad pero el color me pareció un poco más opaco de lo esperado.",
+    "title": "Papel Aluminio Adhesivo de Cocina – Pared de la Estufa Sin Grasa Pegada · 3x1",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-2.jpg",
+      "y": 4800,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-3.jpg",
+      "y": 9600,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-4.jpg",
+      "y": 14400,
+      "height": 3546,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "EasySell",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 22,
+      "section": "¿Cansada de restregar la pared después de cada fritada?",
+      "shown": false,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_10.gif?v=1712610921"
+      ],
+      "type": "gif",
+      "y": 3787,
+      "issue": "O arquivo entregue pela interface tem outro formato e ficou fora da contagem de mídia original."
+    },
+    {
+      "alt": "",
+      "index": 23,
+      "section": "¿Cansada de restregar la pared después de cada fritada?",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_9.gif?v=1712610920"
+      ],
+      "type": "gif",
+      "y": 3882,
+      "file": "animacao-02.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 24,
+      "section": "Mantén toda tu cocina protegida y limpia",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_8.gif?v=1712610921"
+      ],
+      "type": "gif",
+      "y": 4342,
+      "file": "animacao-03.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 27,
+      "section": "Limpiar nunca fue tan fácil",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_7.gif?v=1712610919"
+      ],
+      "type": "gif",
+      "y": 5520,
+      "file": "animacao-04.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 28,
+      "section": "Limpiar nunca fue tan fácil",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_5.gif?v=1712610919"
+      ],
+      "type": "gif",
+      "y": 5900,
+      "file": "animacao-05.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 33,
+      "section": "Se pega en 3 pasos",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_6.gif?v=1712610919"
+      ],
+      "type": "gif",
+      "y": 8818,
+      "file": "animacao-06.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 35,
+      "section": "¿Y para quitarlo?",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_3.gif?v=1712610916"
+      ],
+      "type": "gif",
+      "y": 9584,
+      "file": "animacao-07.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 37,
+      "section": "Protege tu cocina del calor y del desgaste",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_1.gif?v=1712610921"
+      ],
+      "type": "gif",
+      "y": 10346,
+      "file": "animacao-08.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 38,
+      "section": "Protege tu cocina del calor y del desgaste",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_2.gif?v=1712610917"
+      ],
+      "type": "gif",
+      "y": 10726,
+      "file": "animacao-09.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 40,
+      "section": "Protege tu cocina del calor y del desgaste",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0584/9903/9363/files/papel_aluminio_adhesivo_megaofertas_gif_4.gif?v=1712610920"
+      ],
+      "type": "gif",
+      "y": 11280,
+      "file": "animacao-10.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    },
+    {
+      "alt": "",
+      "index": 42,
+      "section": "Tu paquete incluye",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0531/8318/5054/files/SOLO-QUEDAN-POCAS-UNIDADES_480x480_c0f5f6e1-fa5e-4b19-8a62-6940d9f8ddaf_480x480.gif?v=1612335294"
+      ],
+      "type": "gif",
+      "y": 12170,
+      "file": "gif-11.gif"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 18797,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Añadir al carrito",
+        "y": 1099
+      }
+    ]
+  }
+}

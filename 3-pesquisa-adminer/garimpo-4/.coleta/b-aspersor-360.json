@@ -1,0 +1,809 @@
+{
+  "target": {
+    "slug": "aspersor-360",
+    "label": "Aspersor de precisão",
+    "admin": "https://app.adminer.pro/users/me/products/6a8ecbee735e1e0001878341",
+    "sales": "https://www.tendorix.store/products/rociador-regadera-de-jardin-360-grados",
+    "lastAd": "https://www.tendorix.store/products/rociador-regadera-de-jardin-360-grados",
+    "ads": [],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/04-Patio y jardín/Aspersor de precisão/ficha.md",
+    "backup": [
+      {
+        "admin": "https://app.adminer.pro/users/me/products/6b013d0d68a947000177db7c",
+        "sales": "https://forja.com.im/products/aspersor-giratorio-360-riega-todo-tu-jardin-solo-sin-estar-con-la-manguera",
+        "label": "Aspersor Giratorio 360° · Forja, referência comparável"
+      }
+    ]
+  },
+  "adminer": {
+    "ads": "4",
+    "creatives": "4",
+    "grid": [
+      {
+        "advertiser": "Tendoryx Store",
+        "desc": "1 dia · Tendoryx Store · tendorix.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8ecbb73bee4c86ec340596"
+      },
+      {
+        "advertiser": "Tendoryx Store",
+        "desc": "2 dias · Tendoryx Store · tendorix.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a901c7dc2cc9ea8f8efe17a"
+      },
+      {
+        "advertiser": "Tendoryx Store",
+        "desc": "2 dias · Tendoryx Store · tendorix.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a901c88dcb85b9a1b7d4a9c"
+      }
+    ],
+    "sales": "https://www.tendorix.store/products/rociador-regadera-de-jardin-360-grados",
+    "seven": "0%",
+    "title": "Rociador Aspersor de riego de precisión con cobertura de 360° para jardín"
+  },
+  "alternate": {
+    "admin": "https://app.adminer.pro/users/me/products/6b013d0d68a947000177db7c",
+    "sales": "https://forja.com.im/products/aspersor-giratorio-360-riega-todo-tu-jardin-solo-sin-estar-con-la-manguera",
+    "label": "Aspersor Giratorio 360° · Forja, referência comparável",
+    "adminer": {
+      "ads": "9",
+      "creatives": "9",
+      "grid": [],
+      "sales": "https://forja.com.im/products/aspersor-giratorio-360-riega-todo-tu-jardin-solo-sin-estar-con-la-manguera",
+      "seven": "0%",
+      "title": "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera"
+    }
+  },
+  "firstBlock": {
+    "url": "https://www.tendorix.store/products/rociador-regadera-de-jardin-360-grados",
+    "title": "Rociador Aspersor de riego de precisión con cobertura de 360° para jar – Tienda Col🇨🇴",
+    "text": "Esta tienda solo está disponible desde celular 📱\nÁbrela desde tu teléfono para continuar."
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/aspersor-360-forja",
+  "url": "https://forja.com.im/products/aspersor-giratorio-360-riega-todo-tu-jardin-solo-sin-estar-con-la-manguera",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=713",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=1946",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=246",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=493",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=600",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=823",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=990",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=1100",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=1206",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=1346",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=1426",
+          "https://forja.com.im/cdn/shop/files/Anunciodeaspersor360_eneljardin.png?v=1794606518&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=713",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=1946",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=246",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=493",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=600",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=823",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=990",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=1100",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=1206",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=1346",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=1426",
+          "https://forja.com.im/cdn/shop/files/Antesydespuesdelriegoautomatico.png?v=1794606518&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=713",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=1946",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=246",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=493",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=600",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=823",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=990",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=1100",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=1206",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=1346",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=1426",
+          "https://forja.com.im/cdn/shop/files/Riego_360_para_jardines_felices.png?v=1794606554&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=1946",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=246",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=493",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=600",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=713",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=823",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=990",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=1100",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=1206",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=1346",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=1426",
+          "https://forja.com.im/cdn/shop/files/Comparativa_de_aspersores_360.png?v=1794606553&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=1946",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=246",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=493",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=600",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=713",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=823",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=990",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=1100",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=1206",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=1346",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=1426",
+          "https://forja.com.im/cdn/shop/files/Infografia__como_usar_el_aspersor_360.png?v=1794606554&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=1946",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=246",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=493",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=600",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=713",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=823",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=990",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=1100",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=1206",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=1346",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=1426",
+          "https://forja.com.im/cdn/shop/files/Aspersorgiratorio_disenopracticoyfuncional.png?v=1794606518&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=1946",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=246",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=493",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=600",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=713",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=823",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=990",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=1100",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=1206",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=1346",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=1426",
+          "https://forja.com.im/cdn/shop/files/Especificaciones_del_aspersor_giratorio_360.png?v=1794606554&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=1946",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=246",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=493",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=600",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=713",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=823",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=990",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=1100",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=1206",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=1346",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=1426",
+          "https://forja.com.im/cdn/shop/files/Aspersordejardinconbeneficiosdestacados.png?v=1794606518&width=1646"
+        ],
+        "type": "candidate",
+        "y": 139
+      },
+      {
+        "alt": "Aspersor Giratorio 360° regando el jardín mientras su dueño se relaja",
+        "index": 18,
+        "priority": 0,
+        "section": "¿Sigues regando el jardín con la manguera en la mano?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Riego_relajante_en_el_jardin.png?v=1794615646&width=900",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Riego_relajante_en_el_jardin.png?v=1794615646&width=600",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Riego_relajante_en_el_jardin.png?v=1794615646&width=1200"
+        ],
+        "type": "candidate",
+        "y": 1121
+      },
+      {
+        "alt": "Riega solo",
+        "index": 19,
+        "priority": 0,
+        "section": "Riega solo",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_en_Jardin_Soleado_1.png?v=1794615646&width=400",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_en_Jardin_Soleado_1.png?v=1794615646&width=600",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_en_Jardin_Soleado_1.png?v=1794615646&width=900"
+        ],
+        "type": "candidate",
+        "y": 2267
+      },
+      {
+        "alt": "Agua en todas direcciones",
+        "index": 20,
+        "priority": 0,
+        "section": "Agua en todas direcciones",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_en_Jardin_Soleado_2.png?v=1794615646&width=400",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_en_Jardin_Soleado_2.png?v=1794615646&width=600",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_en_Jardin_Soleado_2.png?v=1794615646&width=900"
+        ],
+        "type": "candidate",
+        "y": 2422
+      },
+      {
+        "alt": "Se conecta en segundos",
+        "index": 21,
+        "priority": 0,
+        "section": "Se conecta en segundos",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Conectando_el_aspersor_de_jardin.png?v=1794615645&width=400",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Conectando_el_aspersor_de_jardin.png?v=1794615645&width=600",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Conectando_el_aspersor_de_jardin.png?v=1794615645&width=900"
+        ],
+        "type": "candidate",
+        "y": 2576
+      },
+      {
+        "alt": "Diversión en días de calor",
+        "index": 22,
+        "priority": 0,
+        "section": "Diversión en días de calor",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Diversion_bajo_el_aspersor_en_el_jardin.png?v=1794615646&width=400",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Diversion_bajo_el_aspersor_en_el_jardin.png?v=1794615646&width=600",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Diversion_bajo_el_aspersor_en_el_jardin.png?v=1794615646&width=900"
+        ],
+        "type": "candidate",
+        "y": 2730
+      },
+      {
+        "alt": "Persona regando el jardín a mano con la manguera",
+        "index": 23,
+        "priority": 0,
+        "section": "Regar el jardín, antes y después",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Riego_manual_en_el_jardin.png?v=1794615646&width=1200",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Riego_manual_en_el_jardin.png?v=1794615646&width=800",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Riego_manual_en_el_jardin.png?v=1794615646&width=500"
+        ],
+        "type": "candidate",
+        "y": 3182
+      },
+      {
+        "alt": "Aspersor Giratorio 360° regando el césped en una tarde tranquila",
+        "index": 24,
+        "priority": 0,
+        "section": "Regar el jardín, antes y después",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_y_Tarde_Serena.png?v=1794615646&width=800",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_y_Tarde_Serena.png?v=1794615646&width=500",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_Turquesa_y_Tarde_Serena.png?v=1794615646&width=1200"
+        ],
+        "type": "candidate",
+        "y": 3898
+      },
+      {
+        "alt": "Aspersor Giratorio 360° turquesa con su conector para manguera",
+        "index": 25,
+        "priority": 0,
+        "section": "Todo lo que necesitas saber",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_giratorio_turquesa_con_conectores.png?v=1794615643&width=900",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_giratorio_turquesa_con_conectores.png?v=1794615643&width=600",
+          "https://cdn.shopify.com/s/files/1/0758/0005/1967/files/Aspersor_giratorio_turquesa_con_conectores.png?v=1794615643&width=1200"
+        ],
+        "type": "candidate",
+        "y": 6155
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera",
+        "y": 568
+      },
+      {
+        "tag": "H2",
+        "text": "¿Sigues regando el jardín con la manguera en la mano?",
+        "y": 894
+      },
+      {
+        "tag": "H3",
+        "text": "Con el Aspersor Giratorio 360°, tu jardín se riega solo",
+        "y": 1519
+      },
+      {
+        "tag": "H2",
+        "text": "Un jardín bien regado sin que estés pendiente",
+        "y": 2182
+      },
+      {
+        "tag": "H3",
+        "text": "Riega solo",
+        "y": 2294
+      },
+      {
+        "tag": "H3",
+        "text": "Agua en todas direcciones",
+        "y": 2437
+      },
+      {
+        "tag": "H3",
+        "text": "Se conecta en segundos",
+        "y": 2602
+      },
+      {
+        "tag": "H3",
+        "text": "Diversión en días de calor",
+        "y": 2745
+      },
+      {
+        "tag": "H2",
+        "text": "Regar el jardín, antes y después",
+        "y": 3042
+      },
+      {
+        "tag": "H2",
+        "text": "Aspersor Giratorio 360° vs. regar a mano",
+        "y": 4765
+      },
+      {
+        "tag": "H2",
+        "text": "Jardines regados, sin estar parado con la manguera",
+        "y": 5552
+      },
+      {
+        "tag": "H2",
+        "text": "Todo lo que necesitas saber",
+        "y": 6101
+      },
+      {
+        "tag": "H3",
+        "text": "En la caja",
+        "y": 6569
+      },
+      {
+        "tag": "H3",
+        "text": "Ficha técnica",
+        "y": 6704
+      },
+      {
+        "tag": "H2",
+        "text": "Compra sin riesgo con la garantía de 30 días de Forja",
+        "y": 7388
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas frecuentes",
+        "y": 7757
+      },
+      {
+        "tag": "H3",
+        "text": "¿Tienes otra duda? Escríbenos",
+        "y": 8654
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito 1 1 artículo",
+        "y": 1256
+      },
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "REALIZAR PEDIDO Pagas al recibir",
+        "y": 724
+      },
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "Comprar · Pago contra entrega",
+        "y": 5325
+      },
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "Comprar · Pago contra entrega",
+        "y": 8569
+      }
+    ],
+    "faq": [
+      "¿Necesita electricidad o pilas?",
+      "¿Funciona con la presión de agua de mi casa?",
+      "¿Cómo se conecta?",
+      "¿Y si gotea en la conexión?",
+      "¿Se mueve o se voltea cuando gira?",
+      "¿Puedo cambiar hacia dónde sale el agua?",
+      "¿Cómo lo cuido?",
+      "¿Cómo pago?",
+      "¿Cuánto tarda en llegar?",
+      "¿Qué pasa si llega dañado o deja de girar?"
+    ],
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "h": 9191,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera"
+        ],
+        "height": 679,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "★★★★★",
+          "★★★★★",
+          "(1.300)",
+          "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera",
+          "Precio habitual",
+          "$79.900",
+          "Precio de oferta",
+          "$159.800",
+          "AHORRA 50%",
+          "REALIZAR PEDIDO",
+          "Pagas al recibir"
+        ],
+        "role": "shopify-section-template--24541464756479__main",
+        "y": 119
+      },
+      {
+        "heading": [
+          "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera"
+        ],
+        "height": 679,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "★★★★★",
+          "★★★★★",
+          "(1.300)",
+          "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera",
+          "Precio habitual",
+          "$79.900",
+          "Precio de oferta",
+          "$159.800",
+          "AHORRA 50%",
+          "REALIZAR PEDIDO",
+          "Pagas al recibir"
+        ],
+        "role": "MainProduct-template--24541464756479__main",
+        "y": 119
+      },
+      {
+        "heading": [
+          "¿Sigues regando el jardín con la manguera en la mano?",
+          "Con el Aspersor Giratorio 360°, tu jardín se riega solo"
+        ],
+        "height": 1288,
+        "lines": [
+          "¿TE PASA?",
+          "¿Sigues regando el jardín con la manguera en la mano?",
+          "Te quedas parado moviendo el brazo de un lado a otro, terminas con los pies mojados y al final igual queda una parte seca. Es un rato que podrías usar en otra cosa.",
+          "Con el Aspersor Giratorio 360°, tu jardín se riega solo",
+          "Lo conectas a tu manguera, abres la llave y sus 3 brazos giran con la misma fuerza del agua, repartiéndola en círculo a su alrededor. No usa electricidad ni pilas, y tú quedas libre mientras riega.",
+          "¿Para quién es?",
+          "Jardines y antejardines",
+          "Patios y huertas pequeñas",
+          "Casas con presión de agua normal",
+          "Para los niños en días de calor"
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_rXQ7mL",
+        "y": 798
+      },
+      {
+        "heading": [
+          "Un jardín bien regado sin que estés pendiente",
+          "Riega solo",
+          "Agua en todas direcciones",
+          "Se conecta en segundos",
+          "Diversión en días de calor"
+        ],
+        "height": 861,
+        "lines": [
+          "LO QUE GANAS",
+          "Un jardín bien regado sin que estés pendiente",
+          "Riega solo",
+          "Lo dejas girando y aprovechas para recoger hojas, cocinar o descansar.",
+          "Agua en todas direcciones",
+          "Sus 3 brazos ajustables reparten el agua en círculo, alrededor del aspersor.",
+          "Se conecta en segundos",
+          "Trae su conector para manguera: lo pones, abres la llave y empieza a girar.",
+          "Diversión en días de calor",
+          "Mientras riegas, los niños juegan con el agua, siempre con un adulto cerca."
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_aeLbF6",
+        "y": 2086
+      },
+      {
+        "heading": [
+          "Regar el jardín, antes y después"
+        ],
+        "height": 1722,
+        "lines": [
+          "LA DIFERENCIA",
+          "Regar el jardín, antes y después",
+          "Lo que cambia cuando el aspersor hace el trabajo por ti.",
+          "Con la manguera en la mano",
+          "✕",
+          "Pasas un buen rato parado con la manguera en la mano.",
+          "✕",
+          "Terminas con el brazo cansado y los pies mojados.",
+          "✕",
+          "Siempre queda una esquina seca que se pone amarilla.",
+          "✕",
+          "Regar te quita el rato que querías para otra cosa.",
+          "Con el Aspersor Giratorio 360°",
+          "✓",
+          "Lo conectas, abres la llave y te vas a hacer otra cosa."
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_gAfqw4",
+        "y": 2947
+      },
+      {
+        "heading": [
+          "Aspersor Giratorio 360° vs. regar a mano"
+        ],
+        "height": 788,
+        "lines": [
+          "COMPARA",
+          "Aspersor Giratorio 360° vs. regar a mano",
+          "La misma manguera, pero sin que tengas que sostenerla.",
+          "COMPARA",
+          "RECOMENDADO",
+          "Aspersor 360°",
+          "Regar a mano",
+          "Riega solo mientras haces otra cosa",
+          "✓",
+          "✕",
+          "Reparte el agua en círculo, alrededor",
+          "✓",
+          "✕",
+          "Manos libres y pies secos",
+          "✓"
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_FUHagH",
+        "y": 4669
+      },
+      {
+        "heading": [
+          "Jardines regados, sin estar parado con la manguera"
+        ],
+        "height": 549,
+        "lines": [
+          "LO QUE DICEN NUESTROS CLIENTES",
+          "Jardines regados, sin estar parado con la manguera",
+          "★★★★★",
+          "★★★★★",
+          "4,8 de 5",
+          "· 1.300 reseñas",
+          "★★★★★",
+          "Lo pongo en el centro del jardín y el agua sale hacia todos lados. Me queda más cómodo que regar con la manguera en la mano.",
+          "A",
+          "Andrea M.",
+          "★★★★★",
+          "Lo conecté a mi manguera, abrí la llave y empezó a girar. Me gustó lo sencillo que fue ponerlo a funcionar.",
+          "C",
+          "Carlos M.",
+          "★★★★★"
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_CafaV9",
+        "y": 5457
+      },
+      {
+        "heading": [
+          "Todo lo que necesitas saber",
+          "En la caja",
+          "Ficha técnica"
+        ],
+        "height": 1297,
+        "lines": [
+          "DETALLES",
+          "Todo lo que necesitas saber",
+          "En la caja",
+          "1 Aspersor Giratorio 360°",
+          "1 conector para manguera",
+          "Ficha técnica",
+          "Riego",
+          "Giratorio 360°, con 3 brazos ajustables",
+          "Alcance",
+          "Hasta 10 a 15 m de diámetro con presión alta; con la presión normal de casa, menos",
+          "Funcionamiento",
+          "Solo con la presión del agua; no usa electricidad ni pilas",
+          "Material",
+          "Plástico ABS resistente",
+          "Peso"
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_rXyXQq",
+        "y": 6006
+      },
+      {
+        "heading": [
+          "Compra sin riesgo con la garantía de 30 días de Forja",
+          "Preguntas frecuentes",
+          "¿Tienes otra duda? Escríbenos"
+        ],
+        "height": 1604,
+        "lines": [
+          "30",
+          "días",
+          "Compra sin riesgo con la garantía de 30 días de Forja",
+          "Si algo no está bien con tu aspersor, escríbenos dentro de los 30 días después de recibirlo y lo resolvemos contigo.",
+          "Pago contra entrega",
+          "Pagas al recibir en tu casa",
+          "Envío gratis",
+          "A toda Colombia",
+          "Entrega rápida",
+          "En 2 a 5 días hábiles",
+          "RESOLVEMOS TUS DUDAS",
+          "Preguntas frecuentes",
+          "¿Necesita electricidad o pilas?",
+          "¿Funciona con la presión de agua de mi casa?",
+          "¿Cómo se conecta?"
+        ],
+        "role": "shopify-section-template--24541464756479__custom_liquid_WgPjLU",
+        "y": 7302
+      }
+    ],
+    "tags": [
+      [
+        "shopify-block-AdHQ2cmhKWmhzaHRMa__releasit_cod_form_button_app_block_BLVecE",
+        "shopify-block shopify-app-block rsi-app-block-container",
+        true
+      ],
+      [
+        "rsi-button-hook",
+        "_rsi-buy-now-button-app-block-hook _rsi-buy-now-button-app-block-hook-force",
+        false
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\n★★★★★\n(1.300)\nAspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera\nPrecio habitual\n$79.900\nPrecio de oferta\n$159.800\nAHORRA 50%\nREALIZAR PEDIDO\nPagas al recibir\n¿TE PASA?\n¿Sigues regando el jardín con la manguera en la mano?\nTe quedas parado moviendo el brazo de un lado a otro, terminas con los pies mojados y al final igual queda una parte seca. Es un rato que podrías usar en otra cosa.\nCon el Aspersor Giratorio 360°, tu jardín se riega solo\nLo conectas a tu manguera, abres la llave y sus 3 brazos giran con la misma fuerza del agua, repartiéndola en círculo a su alrededor. No usa electricidad ni pilas, y tú quedas libre mientras riega.\n¿Para quién es?\nJardines y antejardines\nPatios y huertas pequeñas\nCasas con presión de agua normal\nPara los niños en días de calor\nLO QUE GANAS\nUn jardín bien regado sin que estés pendiente\nRiega solo\nLo dejas girando y aprovechas para recoger hojas, cocinar o descansar.\nAgua en todas direcciones\nSus 3 brazos ajustables reparten el agua en círculo, alrededor del aspersor.\nSe conecta en segundos\nTrae su conector para manguera: lo pones, abres la llave y empieza a girar.\nDiversión en días de calor\nMientras riegas, los niños juegan con el agua, siempre con un adulto cerca.\nLA DIFERENCIA\nRegar el jardín, antes y después\nLo que cambia cuando el aspersor hace el trabajo por ti.\nCon la manguera en la mano\n✕\nPasas un buen rato parado con la manguera en la mano.\nTerminas con el brazo cansado y los pies mojados.\nSiempre queda una esquina seca que se pone amarilla.\nRegar te quita el rato que querías para otra cosa.\nCon el Aspersor Giratorio 360°\n✓\nLo conectas, abres la llave y te vas a hacer otra cosa.\nEl agua sale hacia todos lados mientras gira.\nSi falta una zona, lo mueves de lugar y listo.\nTu jardín más parejo, sin estar pendiente de la manguera.\nCOMPARA\nAspersor Giratorio 360° vs. regar a mano\nLa misma manguera, pero sin que tengas que sostenerla.\nRECOMENDADO\nAspersor 360°\nRegar a mano\nRiega solo mientras haces otra cosa\nReparte el agua en círculo, alrededor\nManos libres y pies secos\nFunciona sin electricidad ni pilas\nTu tiempo\nLo conectas y te vas\nParado con la manguera\nComprar · Pago contra entrega\nLO QUE DICEN NUESTROS CLIENTES\nJardines regados, sin estar parado con la manguera\n4,8 de 5\n· 1.300 reseñas\nLo pongo en el centro del jardín y el agua sale hacia todos lados. Me queda más cómodo que regar con la manguera en la mano.\nA\nAndrea M.\nLo conecté a mi manguera, abrí la llave y empezó a girar. Me gustó lo sencillo que fue ponerlo a funcionar.\nC\nCarlos M.\nMi jardín es pequeño y el aspersor me viene muy bien. Lo pongo un rato en el césped y luego lo paso cerca de las flores.\nG\nGabriela L.\nAntes regaba rápido y siempre se me quedaba alguna parte seca. Con el aspersor veo hasta dónde llega el agua y lo acomodo según lo que quiero regar.\nL\nLuis H.\nTengo las plantas en dos extremos del patio. Me gusta que puedo mover el aspersor de un lado al otro sin complicarme.\nD\nDaniela C.\nPensé que la base se iba a mover cuando empezara a girar, pero quedó firme sobre el césped de mi patio.\nJ\nJorge R.\nSe lo compré a mi papá para su jardín. Lo estrenó esa misma tarde y me dijo que ahora puede regar sin quedarse parado con la manguera.\nP\nPaola G.\nMe sorprendió cómo se abren los chorros al girar. Lo probé en la parte de enfrente de la casa y me gustó cómo repartió el agua.\nM\nMario A.\nLo uso por las tardes mientras recojo las hojas del otro lado del patio. Me sirve para adelantar las dos cosas a la vez.\nLucía V.\nLo compré para el pedacito de grama que tengo al frente. Lo muevo un poco para dirigir el riego y con eso me funciona bien.\nS\nSergio P.\nMe gustó que es compacto. Cuando termino de regar lo desconecto y lo guardo junto a la manguera.\nMariana R.\nLo uso en el patio de atrás. Lo que más me gusta es que riega alrededor mientras gira, así puedo dejar la manguera en un solo sitio.\nÓ\nÓscar M.\nDETALLES\nTodo lo que necesitas saber\nEn la caja\n1 Aspersor Giratorio 360°\n1 conector para manguera\nFicha técnica\nRiego\nGiratorio 360°, con 3 brazos ajustables\nAlcance\nHasta 10 a 15 m de diámetro con presión alta; con la presión normal de casa, menos\nFuncionamiento\nSolo con la presión del agua; no usa electricidad ni pilas\nMaterial\nPlástico ABS resistente\nPeso\nAprox. 100 g\nConexión\nConector para manguera incluido\nCuidados\nDesconéctalo y guárdalo a la sombra cuando no lo uses\n30\ndías\nCompra sin riesgo con la garantía de 30 días de Forja\nSi algo no está bien con tu aspersor, escríbenos dentro de los 30 días después de recibirlo y lo resolvemos contigo.\nPago contra entrega\nPagas al recibir en tu casa\nEnvío gratis\nA toda Colombia\nEntrega rápida\nEn 2 a 5 días hábiles\nRESOLVEMOS TUS DUDAS\nPreguntas frecuentes\n¿Necesita electricidad o pilas?\n¿Funciona con la presión de agua de mi casa?\n¿Cómo se conecta?\n¿Y si gotea en la conexión?\n¿Se mueve o se voltea cuando gira?\n¿Puedo cambiar hacia dónde sale el agua?\n¿Cómo lo cuido?\n¿Cómo pago?\n¿Cuánto tarda en llegar?\n¿Qué pasa si llega dañado o deja de girar?\n$159.800$79.900\n¿Tienes otra duda? Escríbenos\nAtención al cliente de Forja\nWhatsApp 321 368 6042",
+    "title": "Aspersor Giratorio 360° – Riega todo tu jardín solo, sin estar con la manguera",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 9191,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Búsqueda",
+        "required": false,
+        "type": "search"
+      }
+    ],
+    "offers": [],
+    "sections": [],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 7864,
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "Carrito",
+        "y": 63
+      },
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "REALIZAR PEDIDO Pagas al recibir",
+        "y": 396
+      },
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "Comprar · Pago contra entrega",
+        "y": 4380
+      },
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "Comprar · Pago contra entrega",
+        "y": 7261
+      }
+    ]
+  }
+}

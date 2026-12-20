@@ -1,0 +1,229 @@
+{
+  "target": {
+    "slug": "removedor-de-pelos",
+    "label": "Removedor de pelos pet",
+    "admin": "https://app.adminer.pro/users/me/products/6a95bc1a90966100015ee078",
+    "sales": "https://domistile.co/products/atrapapelos-pet",
+    "lastAd": "https://domistile.co/products/atrapapelos-pet",
+    "ads": [],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/05-Mascotas/Removedor de pelos pet/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "5",
+    "creatives": "5",
+    "grid": [
+      {
+        "advertiser": "Domi Stile",
+        "desc": "3 dias · Domi Stile · domistile.co · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9861ca0fee2acd171c08a8"
+      },
+      {
+        "advertiser": "Domi Stile",
+        "desc": "1 dia · Domi Stile · domistile.co · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9588089548e5ea41569387"
+      },
+      {
+        "advertiser": "Domi Stile",
+        "desc": "1 dia · Domi Stile · domistile.co · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9588089548e5ea4156938b"
+      }
+    ],
+    "sales": "https://domistile.co/products/atrapapelos-pet",
+    "seven": "0%",
+    "title": "AtrapaPelos Pet"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/removedor-de-pelos-domistile",
+  "url": "https://domistile.co/products/atrapapelos-pet",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "AtrapaPelos Pet",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=832",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=3840",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=240",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=352",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=1200",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=1600",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=1920",
+          "https://domistile.co/cdn/shop/files/ChatGPTImage29ago2026_06_57_03p.m..webp?v=1788048002&width=2560"
+        ],
+        "type": "candidate",
+        "y": 35
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "AtrapaPelos Pet",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0712/1053/2952/files/ChatGPT_Image_29_ago_2026_06_57_29_p.m..webp?v=1788048019"
+        ],
+        "type": "candidate",
+        "y": 873
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "AtrapaPelos Pet",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0712/1053/2952/files/ChatGPT_Image_29_ago_2026_06_57_36_p.m..webp?v=1788048019"
+        ],
+        "type": "candidate",
+        "y": 1460
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "AtrapaPelos Pet",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0712/1053/2952/files/ChatGPT_Image_29_ago_2026_06_57_41_p.m..webp?v=1788048019"
+        ],
+        "type": "candidate",
+        "y": 2139
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "AtrapaPelos Pet",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0712/1053/2952/files/ChatGPT_Image_29_ago_2026_06_57_43_p.m..webp?v=1788048019"
+        ],
+        "type": "candidate",
+        "y": 2726
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "AtrapaPelos Pet",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0712/1053/2952/files/ChatGPT_Image_29_ago_2026_06_57_45_p.m..webp?v=1788048019"
+        ],
+        "type": "candidate",
+        "y": 3405
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "AtrapaPelos Pet",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0712/1053/2952/files/ChatGPT_Image_29_ago_2026_07_06_48_p.m..webp?v=1788048453"
+        ],
+        "type": "candidate",
+        "y": 3992
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H3",
+        "text": "AtrapaPelos Pet",
+        "y": 693
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "PIDE Y PAGA AL RECIBIR",
+        "y": 802
+      },
+      {
+        "fixed": true,
+        "kind": "CTA",
+        "label": "PIDE Y PAGA AL RECIBIR",
+        "y": 2054
+      },
+      {
+        "fixed": true,
+        "kind": "CTA",
+        "label": "PIDE Y PAGA AL RECIBIR",
+        "y": 3320
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(0, 0, 0, 0.81)",
+    "h": 4619,
+    "media": [],
+    "sections": [
+      {
+        "heading": [],
+        "height": 94,
+        "lines": [
+          "PIDE Y PAGA AL RECIBIR"
+        ],
+        "role": "template--20913445961816__main",
+        "y": 780
+      }
+    ],
+    "tags": [
+      [
+        "",
+        "_rsi-buy-now-button-app-block-hook",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\n⭐⭐⭐⭐\nAtrapaPelos Pet\nPrecio de oferta\n$59,900\nPrecio habitual\n$85,000\nPIDE Y PAGA AL RECIBIR",
+    "title": "AtrapaPelos Pet – domi stile",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 4619,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 3987,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "PIDE Y PAGA AL RECIBIR",
+        "y": 213
+      },
+      {
+        "fixed": true,
+        "kind": "CTA",
+        "label": "PIDE Y PAGA AL RECIBIR",
+        "y": 1447
+      },
+      {
+        "fixed": true,
+        "kind": "CTA",
+        "label": "PIDE Y PAGA AL RECIBIR",
+        "y": 2695
+      }
+    ]
+  }
+}

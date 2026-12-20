@@ -1,0 +1,167 @@
+{
+  "key": "Estante-Lavadora",
+  "id": "6b26225a3258fc00017edc8e",
+  "head": "- text: Detalhes do Produto\n- generic: Estante organizador para Lavadora\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 19° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: 0%\n- paragraph: Publicado em\n- paragraph: 18/12/2026\n- paragraph: Vendido Por\n- paragraph: CO$99,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 19/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"8\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"8\"\n- link \"Página de Vendas\":\n  - /url: https://www.bodegaderemates.shop/products/estante-organizador-para-lavadora\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- paragraph: Gráfico momentaneamente indisponível. Estamos capturando a escala deste produto.\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://www.bodegaderemates.shop/products/estante-organizador-para-lavadora",
+  "chart": [],
+  "cardCount": 4,
+  "advertisers": [
+    "Comercol"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b26223abb2a10fadc8dc34a",
+      "advertiser": "Comercol",
+      "date": "18 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b26223abb2a10fadc8dc34a",
+      "copy": "PAGO CONTRA ENTREGA 📦",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "Comercol",
+        "www.bodegaderemates.shop",
+        "PAGO CONTRA ENTREGA 📦",
+        "Biblioteca",
+        "Página Venda",
+        "ENVIOS GRATIS 🚚",
+        "🧺✨ ¡DILE ADIÓS AL DESORDEN EN ...",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=1513986601792674&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "ENVIOS GRATIS 🚚",
+        "🧺✨ ¡DILE ADIÓS AL DESORDEN EN ..."
+      ],
+      "sales": "https://www.bodegaderemates.shop/products/estante-organizador-para-lavadora",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b26223a04bebb123651e2c6",
+      "advertiser": "Comercol",
+      "date": "18 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "imagem",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b26223a04bebb123651e2c6",
+      "copy": "PAGO CONTRA ENTREGA 📦",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "Comercol",
+        "bodegaderemates.shop",
+        "PAGO CONTRA ENTREGA 📦",
+        "Biblioteca",
+        "Página Venda",
+        "ENVIOS GRATIS 🚚",
+        "🧺✨ ¡DILE ADIÓS AL DESORDEN EN ...",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=1513986601792674&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "ENVIOS GRATIS 🚚",
+        "🧺✨ ¡DILE ADIÓS AL DESORDEN EN ..."
+      ],
+      "sales": "https://www.bodegaderemates.shop/products/estante-organizador-para-lavadora",
+      "truncated": false,
+      "file": "C02-imagem.jpg",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b26223a5ca063b6da209ab5",
+      "advertiser": "Comercol",
+      "date": "17 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b26223a5ca063b6da209ab5",
+      "copy": "PAGO CONTRA ENTREGA 📦",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "Comercol",
+        "www.bodegaderemates.shop",
+        "PAGO CONTRA ENTREGA 📦",
+        "Biblioteca",
+        "Página Venda",
+        "ENVIOS GRATIS 🚚",
+        "🧺✨ ¡DILE ADIÓS AL DESORDEN EN ...",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=1513986601792674&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "ENVIOS GRATIS 🚚",
+        "🧺✨ ¡DILE ADIÓS AL DESORDEN EN ..."
+      ],
+      "sales": "https://www.bodegaderemates.shop/products/estante-organizador-para-lavadora",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [],
+    "body": "Promoción Remate 50%, 1 hora, 36 minutos,\nPromoción Remate 50% \n0\n0\n0\n0\n1\n1\n1\n1\nHours\n3\n3\n3\n3\n6\n6\n6\n6\nMinutes\n5\n5\n5\n5\n4\n4\n5\n5\nSeconds\nIr directamente al contenido\nInicio\nContacto\nProdutos\nIniciar sesión\nCarrito\nIr directamente a la información del producto\nEstante organizador para Lavadora\nPrecio habitual\n$99.900,00 \nPrecio de oferta\n$209.900,00\n 4.9/5 +1523 Valoraciones\nPagar Contra Entrega\nPrimer Envío Gratuito\n \n \nQuick links\nBúsqueda Politicas de privacidad\nFormas de pago\n© 2026, REMATE BODEGA Powered by Shrine",
+    "checkoutTags": [
+      [
+        "shopify-block-AdzhFcVA4cWdBOVV0K__releasit_cod_form_button_app_block_e9bF6r",
+        "shopify-block shopify-app-block rsi-app-block-container"
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description"
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle"
+      ],
+      [
+        "",
+        "_rsi-button-icon _rsi-button-icon-left"
+      ]
+    ],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgba(18, 18, 18, 0.9)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(18, 18, 18)"
+      }
+    },
+    "headings": [
+      "Estante organizador para Lavadora"
+    ],
+    "title": "Estante organizador para Lavadora – REMATE BODEGA",
+    "url": "https://www.bodegaderemates.shop/products/estante-organizador-para-lavadora",
+    "blocked": false,
+    "print": "pagina-bodegaderemates.jpg"
+  },
+  "photo": "foto-produto.png"
+}

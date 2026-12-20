@@ -1,0 +1,37 @@
+{
+  "ads": "4",
+  "cards": [
+    {
+      "advertiser": "Ferrox",
+      "days": 3,
+      "key": "https://adminer.b-cdn.net/videos-products/5544f18b6b7c84c0eb8bd7c603e8dedc.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "25 Nov 2026",
+      "title": "Pídelo ya: envío gratis y pago",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0921edd2f39517c414d9b1"
+    },
+    {
+      "advertiser": "Ferrox",
+      "days": 4,
+      "key": "https://adminer.b-cdn.net/videos-products/08be5c27d75855703baeaa3ce0226573.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "25 Nov 2026",
+      "title": "Pídelo ya: envío gratis y pago",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6b0a70d7bb994e698f625882"
+    }
+  ],
+  "chart": [
+    "16/1216/12",
+    "17/1217/12"
+  ],
+  "creatives": "4",
+  "peak": "28/11/2026",
+  "photoSrc": "https://adminer.b-cdn.net/store-products/5e7e7ae562e08c46933917832c87eeba.jpg",
+  "price": "CO$89,900.00",
+  "published": "25/11/2026",
+  "sales": "https://www.ferrox.website/products/imanduelo-el-ajedrez-magnetico-de-estrategia",
+  "seven": "0%",
+  "title": "ImanDuelo, el ajedrez magnético de estrategia"
+}

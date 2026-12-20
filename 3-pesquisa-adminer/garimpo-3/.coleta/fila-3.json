@@ -1,0 +1,145 @@
+[
+  {
+    "c": "01-Cocina",
+    "n": "Escorredor com dispensador",
+    "id": "6b222e5d4abce200012ba158",
+    "es": "¿Los platos mojados ocupan todo el mesón? Déjalos escurrir en una estación con sitio para el jabón.",
+    "terms": [
+      "escurridor platos con dispensador jabón combo",
+      "escurridor cocina accesorios drenaje"
+    ],
+    "doubts": "Medidas, peças incluídas e bandeja de água?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6b222e5d4abce200012ba158"
+  },
+  {
+    "c": "01-Cocina",
+    "n": "Placa fria de sorvete",
+    "id": "6b0138681250470001cc70c7",
+    "es": "¿Quieres hacer helado en rollitos en casa? Congela la placa y enrolla la mezcla con la espátula.",
+    "terms": [
+      "plancha helado rollos manual placa congeladora",
+      "tabla fría helados rollo dos espátulas"
+    ],
+    "doubts": "Quanto tempo a placa precisa congelar? Qual material e modo de limpeza?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b0138681250470001cc70c7"
+  },
+  {
+    "c": "01-Cocina",
+    "n": "Desfiador manual",
+    "id": "6aa53f0a07035400011a9682",
+    "es": "¿Te demoras desmechando el pollo con tenedores? Ponlo en el desmechador y gira hasta que quede suelto.",
+    "terms": [
+      "desmechador pollo manual giratorio",
+      "triturador pollo a mano tapa transparente"
+    ],
+    "doubts": "Qual alimentos suporta, capacidade, trava e material em contato com alimentos?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6aa53f0a07035400011a9682"
+  },
+  {
+    "c": "03-Lavandería y orden",
+    "n": "Varal de parede dobrável",
+    "id": "6aa315badf2e6e00013b202e",
+    "es": "¿El tendedero siempre estorba? Despliega el de pared para secar y ciérralo al terminar.",
+    "terms": [
+      "tendedero plegable pared 60 cm",
+      "tendedero mural retráctil acero ropa"
+    ],
+    "doubts": "Dimensão aberta, tipo de fixação, carga e peso embalado?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6aa315badf2e6e00013b202e"
+  },
+  {
+    "c": "03-Lavandería y orden",
+    "n": "Sapateira modular",
+    "id": "6b237f7625a4280001a72eed",
+    "es": "¿Se amontonan los zapatos en la entrada? Sepáralos por nivel y libérate del reguero.",
+    "terms": [
+      "zapatero organizador 5 niveles modular",
+      "estante zapatos 5 repisas desmontable"
+    ],
+    "doubts": "Pares por nível, estabilidade e medidas da caixa?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b237f7625a4280001a72eed"
+  },
+  {
+    "c": "04-Patio y jardín",
+    "n": "Gotejadores de jardim",
+    "id": "689720e7b6954f0001f94eb1",
+    "es": "¿Se seca la tierra de las materas cuando no estás? Ajusta el goteo a la planta y prueba cuánto tarda.",
+    "terms": [
+      "goteros riego materas ajustable",
+      "riego por goteo jardin kit picos"
+    ],
+    "doubts": "Quantidade, reservatório, vazão e tempo medido de irrigação?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/689720e7b6954f0001f94eb1"
+  },
+  {
+    "c": "04-Patio y jardín",
+    "n": "Aspersor de precisão",
+    "id": "6a8ecbee735e1e0001878341",
+    "es": "¿La manguera moja más el andén que el jardín? Ajusta el patrón del rociador a la zona que necesitas.",
+    "terms": [
+      "aspersor riego precisión jardín ajustable",
+      "rociador jardín patrón regulable manguera"
+    ],
+    "doubts": "Pressão recomendada, conexões e cobertura real?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6a8ecbee735e1e0001878341"
+  },
+  {
+    "c": "05-Mascotas",
+    "n": "Portão de tela para pets",
+    "id": "6b01380c1250470001cc6fb1",
+    "es": "¿Tu perro se pasa a la cocina mientras preparas la comida? Pon una barrera de malla en el paso compatible.",
+    "terms": [
+      "puerta malla perros barrera mascota ajustable",
+      "red seguridad mascotas acceso sin taladro"
+    ],
+    "doubts": "Medidas, fixação e porte admitido? Não é barreira para crianças.",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b01380c1250470001cc6fb1"
+  },
+  {
+    "c": "05-Mascotas",
+    "n": "Capa de banco para pets",
+    "id": "6b222e0b4abce200012b9f3f",
+    "es": "¿El asiento del carro queda lleno de barro cuando tu perro pasea? Pon una funda lavable antes de salir.",
+    "terms": [
+      "funda impermeable asiento carro perro",
+      "protector asiento trasero mascotas lavable"
+    ],
+    "doubts": "Quais medidas, encaixe, proteção e lavagem? A capa não substitui o sistema de retenção.",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b222e0b4abce200012b9f3f"
+  },
+  {
+    "c": "06-Carro y viaje",
+    "n": "Organizadores de mala",
+    "id": "68fd2ea06b991b000133119d",
+    "es": "¿Abres la maleta y se te revuelve todo? Separa la ropa por bolsas y encuentra lo que buscas.",
+    "terms": [
+      "organizador de maleta packing cubes set",
+      "bolsas organizadoras equipaje PCS"
+    ],
+    "doubts": "Quantidade e tamanhos, tecido e durabilidade do zíper?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/68fd2ea06b991b000133119d"
+  },
+  {
+    "c": "08-Noche de juego y sala",
+    "n": "Bola que vira disco",
+    "id": "6b24d13525a4280001a7aa21",
+    "es": "¿Quieren jugar un rato sin pantallas? Aplasta la pelota para lanzarla como disco en un espacio despejado.",
+    "terms": [
+      "pelota plastica transformable platillo disco",
+      "pelota disco mecánica juego familiar exterior"
+    ],
+    "doubts": "Como funciona o travamento? Material, idade e ambiente indicados?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b24d13525a4280001a7aa21"
+  }
+]

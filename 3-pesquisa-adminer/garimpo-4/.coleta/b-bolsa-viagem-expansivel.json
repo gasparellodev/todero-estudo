@@ -1,0 +1,535 @@
+{
+  "target": {
+    "slug": "bolsa-viagem-expansivel",
+    "label": "Bolsa expansível de viagem",
+    "admin": "https://app.adminer.pro/users/me/products/6b24d1303258fc00017e6791",
+    "sales": "https://variadomundoco.shop/products/bolso-de-viaje-expandible",
+    "lastAd": "https://variadomundoco.shop/products/bolso-de-viaje-expandible",
+    "ads": [],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/06-Carro y viaje/Bolsa expansível de viagem/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "7",
+    "creatives": "7",
+    "grid": [
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "2 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b26225d539355d7823701a7"
+      },
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "3 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d1299144667ba8963992"
+      },
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "3 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d12e5a4cbbb95bee8898"
+      },
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "3 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d12ef99e3685749fb9b1"
+      }
+    ],
+    "sales": "https://variadomundoco.shop/products/bolso-de-viaje-expandible",
+    "seven": "Aumentou 75%",
+    "title": "Bolso De Viaje Expandible"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/bolsa-viagem-expansivel-variadomundoco",
+  "url": "https://variadomundoco.shop/products/bolso-de-viaje-expandible",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/02-bolso-viaje-expandible-uso-colores_large.webp?v=1795123266"
+        ],
+        "type": "candidate",
+        "y": 84
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/03-bolso-viaje-expandible-lila-frente_large.webp?v=1795123266"
+        ],
+        "type": "candidate",
+        "y": 84
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/04-bolso-viaje-expandible-rosa-frente_large.webp?v=1795123266"
+        ],
+        "type": "candidate",
+        "y": 267
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "¡Duplica tu Espacio de Equipaje en Segundos y Viaja sin Dejar Nada Atrás!",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/gif2_480x480_1.webp?v=1793302609"
+        ],
+        "type": "candidate",
+        "y": 1841
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "¿Cansado de quedarte sin espacio en tu maleta a última hora?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/Captura_de_ecra_2026-10-29_as_16.38.45.png?v=1793302793"
+        ],
+        "type": "candidate",
+        "y": 2778
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "🎒 4. Organización Total al Alcance de tu Mano",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/Captura_de_ecra_2026-10-29_as_16.00.30.png?v=1793302786"
+        ],
+        "type": "candidate",
+        "y": 4436
+      },
+      {
+        "alt": "",
+        "index": 12,
+        "priority": 0,
+        "section": "Un Solo Bolso que se Adapta a Todos tus Planes",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/Captura_de_ecra_2026-10-29_as_16.39.17.png?v=1793302796"
+        ],
+        "type": "candidate",
+        "y": 5446
+      },
+      {
+        "alt": "",
+        "index": 13,
+        "priority": 0,
+        "section": "Preguntas Frecuentes y Garantía",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0626/7541/9178/files/Gemini_Generated_Image_5q7tir5q7tir5q7t.png?v=1762607376"
+        ],
+        "type": "candidate",
+        "y": 7255
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Bolso De Viaje Expandible",
+        "y": 459
+      },
+      {
+        "tag": "H1",
+        "text": "¡Duplica tu Espacio de Equipaje en Segundos y Viaja sin Dejar Nada Atrás!",
+        "y": 1028
+      },
+      {
+        "tag": "H2",
+        "text": "¿Cansado de quedarte sin espacio en tu maleta a última hora?",
+        "y": 2247
+      },
+      {
+        "tag": "H4",
+        "text": "📦 1. De Bolso Compacto a Gran Capacidad (3 en 1)",
+        "y": 3194
+      },
+      {
+        "tag": "H4",
+        "text": "🌧️ 2. Protección Impermeable y Separación Húmedo/Seco",
+        "y": 3529
+      },
+      {
+        "tag": "H4",
+        "text": "✈️ 3. El Compañero Perfecto para Aeropuertos y Viajes",
+        "y": 3839
+      },
+      {
+        "tag": "H4",
+        "text": "🎒 4. Organización Total al Alcance de tu Mano",
+        "y": 4150
+      },
+      {
+        "tag": "H2",
+        "text": "Un Solo Bolso que se Adapta a Todos tus Planes",
+        "y": 4917
+      },
+      {
+        "tag": "H2",
+        "text": "Especificaciones Técnicas y Materiales",
+        "y": 5856
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas Frecuentes y Garantía",
+        "y": 6786
+      },
+      {
+        "tag": "H4",
+        "text": "En Variado Mundo, queremos que quede completamente satisfecho con su compra. Por eso, ofrecemos una garantía de devolución de 30 días a partir de la fecha de entrega.",
+        "y": 7637
+      },
+      {
+        "tag": "H4",
+        "text": "Si por cualquier motivo no queda satisfecho, puede ponerse en contacto con nuestro equipo de atención al cliente y le reembolsaremos el importe pagado.",
+        "y": 7825
+      },
+      {
+        "tag": "H4",
+        "text": "Esta política aplica a todos los productos adquiridos en nuestro sitio web y se encuentra detallada en nuestra Política de Devoluciones.",
+        "y": 8013
+      },
+      {
+        "tag": "H4",
+        "text": "Nuestro compromiso es ofrecerle productos de alta calidad y una experiencia de compra segura y sin riesgos.",
+        "y": 8170
+      },
+      {
+        "tag": "H2",
+        "text": "¿Cómo funciona el Pago Contra Entrega?",
+        "y": 8451
+      },
+      {
+        "tag": "H3",
+        "text": "Pide sin tarjeta",
+        "y": 8552
+      },
+      {
+        "tag": "H3",
+        "text": "Envío gratis a todo el país",
+        "y": 8664
+      },
+      {
+        "tag": "H3",
+        "text": "Pagas en efectivo al recibir",
+        "y": 8776
+      },
+      {
+        "tag": "H3",
+        "text": "Garantía de Compra Segura (30 Días)",
+        "y": 8900
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas frecuentes",
+        "y": 9188
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Comprar ahora! Paga al recibir",
+        "y": 804
+      }
+    ],
+    "faq": [],
+    "fg": "rgb(0, 0, 0)",
+    "h": 10945,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Bolso De Viaje Expandible",
+          "¡Duplica tu Espacio de Equipaje en Segundos y Viaja sin Dejar Nada Atrás!",
+          "¿Cansado de quedarte sin espacio en tu maleta a última hora?",
+          "📦 1. De Bolso Compacto a Gran Capacidad (3 en 1)",
+          "🌧️ 2. Protección Impermeable y Separación Húmedo/Seco"
+        ],
+        "height": 8370,
+        "lines": [
+          "Bolso De Viaje Expandible",
+          "COP $129.999",
+          "COLOR:",
+          "AZUL",
+          "GRIS",
+          "NEGRO",
+          "LILA",
+          "ROSADO",
+          "Cantidad:",
+          "Comprar ahora!",
+          "Paga al recibir",
+          "Sin tarjeta",
+          "Efectivo al recibir",
+          "Envío Gratis",
+          "2 a 5 días hábiles"
+        ],
+        "role": "shopify-section-template--18319001059513__template",
+        "y": 44
+      },
+      {
+        "heading": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Pide sin tarjeta",
+          "Envío gratis a todo el país",
+          "Pagas en efectivo al recibir",
+          "Garantía de Compra Segura (30 Días)"
+        ],
+        "height": 673,
+        "lines": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Haz tu pedido hoy sin riesgo y recibe directamente en tu domicilio.",
+          "1",
+          "Pide sin tarjeta",
+          "Completa tus datos de envío en menos de 1 minuto. No necesitas tarjeta de crédito ni pagos anticipados.",
+          "2",
+          "Envío gratis a todo el país",
+          "Despachamos tu pedido con guía de seguimiento. Tiempo estimado de entrega: 2 a 5 días hábiles.",
+          "3",
+          "Pagas en efectivo al recibir",
+          "Solo pagas directamente al repartidor en el momento en que recibes tu paquete en tus manos.",
+          "Garantía de Compra Segura (30 Días)",
+          "Cuentas con 30 días a partir de la fecha de entrega para solicitar la devolución y el reembolso del importe pagado si por cualquier motivo no quedas satisfecho, o si tu producto llega dañado o con defectos de fabricación. Escríbenos a contato@variadomundoco.shop para gestionarlo según nuestra Política de devoluciones y reembolsos."
+        ],
+        "role": "shopify-section-template--18319001059513__17951179475b4d5dc7",
+        "y": 8432
+      },
+      {
+        "heading": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Pide sin tarjeta",
+          "Envío gratis a todo el país",
+          "Pagas en efectivo al recibir",
+          "Garantía de Compra Segura (30 Días)"
+        ],
+        "height": 673,
+        "lines": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Haz tu pedido hoy sin riesgo y recibe directamente en tu domicilio.",
+          "1",
+          "Pide sin tarjeta",
+          "Completa tus datos de envío en menos de 1 minuto. No necesitas tarjeta de crédito ni pagos anticipados.",
+          "2",
+          "Envío gratis a todo el país",
+          "Despachamos tu pedido con guía de seguimiento. Tiempo estimado de entrega: 2 a 5 días hábiles.",
+          "3",
+          "Pagas en efectivo al recibir",
+          "Solo pagas directamente al repartidor en el momento en que recibes tu paquete en tus manos.",
+          "Garantía de Compra Segura (30 Días)",
+          "Cuentas con 30 días a partir de la fecha de entrega para solicitar la devolución y el reembolso del importe pagado si por cualquier motivo no quedas satisfecho, o si tu producto llega dañado o con defectos de fabricación. Escríbenos a contato@variadomundoco.shop para gestionarlo según nuestra Política de devoluciones y reembolsos."
+        ],
+        "role": "SECTION",
+        "y": 8432
+      },
+      {
+        "heading": [
+          "Preguntas frecuentes"
+        ],
+        "height": 996,
+        "lines": [
+          "Preguntas frecuentes",
+          "¿Qué métodos de pago aceptan?",
+          "Solo aceptamos pago en efectivo al momento de recibir tu pedido.",
+          "¿Puedo pagar con tarjeta de crédito o débito?",
+          "Lamentablemente por el momento no contamos con esos método de pago, pero pronto tendremos más actualizaciones para ti.",
+          "¿Hay algún costo adicional por el servicio de contra entrega?",
+          "No existe ningún costo adicional, el envió es completamente gratis.",
+          "¿Qué debo hacer si no estoy en casa cuando se entrega el producto?",
+          "No se preocupe, el día en que se realizará la entrega, recibirá una llamada o mensaje por parte del repartidor que llevará a cabo la entrega. Si no puede recibir ese día, se realizará otro intento.",
+          "¿Todos los productos vienen con garantía?",
+          "Sí. Todos los productos adquiridos en nuestro sitio web cuentan con una garantía de devolución de 30 días a partir de la fecha de entrega.",
+          "Si no estoy satisfecho con mi compra, ¿puedo devolverla?",
+          "Sí. Si por cualquier motivo no quedas satisfecho con tu compra, tienes hasta 30 días desde la fecha de entrega para escribirnos a contato@variadomundoco.shop y solicitar la devolución y el reembolso del importe pagado, según nuestra Política de reembolso.",
+          "¿Cuánto tiempo tarda generalmente la entrega?",
+          "El tiempo de entrega promedio es de 2 a 5 días útiles, dependiendo de la ciudad de la que nos haces tu pedido."
+        ],
+        "role": "shopify-section-template--18319001059513__c308ccd9-2113-4b81-a8bc-cfb028673566",
+        "y": 9124
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Bolso De Viaje Expandible\nCOP $129.999\nCOLOR:\nAZUL\nGRIS\nNEGRO\nLILA\nROSADO\nCantidad:\nComprar ahora!\nPaga al recibir\nSin tarjeta\nEfectivo al recibir\nEnvío Gratis\n2 a 5 días hábiles\nGarantía 30 días\nDevolución y reembolso\n¡Duplica tu Espacio de Equipaje en Segundos y Viaja sin Dejar Nada Atrás!\nEl Bolso De Viaje Expandible combina la capacidad de una maleta con la ligereza de un bolso de mano. Plegable, impermeable y diseñado para adaptarse a cualquier viaje, gimnasio o rutina diaria.\n✅ Diseño Expandible Inteligente: Abre su cremallera inferior para ganar espacio extra al instante cuando más lo necesitas.\n✅ Compartimento Seco y Húmedo: Separa tu ropa limpia de toallas húmedas o artículos de aseo sin preocupaciones.\n✅ Impermeable y Anti-rasgaduras: Confeccionado en Tela Oxford Premium que protege tus pertenencias de la lluvia y el desgaste.\n✅ Ideal para el Avión: Se acopla fácilmente al bastón de tu maleta de ruedas y cabe perfectamente como equipaje de mano.\n¿Cansado de quedarte sin espacio en tu maleta a última hora?\nA todos nos ha pasado: estás empacando para un viaje corto o regresando a casa con compras nuevas y tu bolso simplemente no cierra.\nLlevar una maleta grande y pesada para solo 2 o 3 días es incómodo, y pagar cargos extra en el aeropuerto por exceso de equipaje no es una opción.\nLa solución práctica, elegante y todo-en-uno: Con el Bolso De Viaje Expandible, tú decides el tamaño. Úsalo en su modo compacto para el día a día o abre su cremallera expansible para transformar tu bolso en una maleta de gran capacidad en cuestión de segundos.\n📦 1. De Bolso Compacto a Gran Capacidad (3 en 1)\n¿Llevas pocas cosas hoy? Úsalo con la base reducida como un bolso moderno y ligero. ¿Necesitas guardar ropa extra, zapatos o regalos de última hora?\nAbre su cierre inferior y amplía su capacidad de forma inmediata. Además, puedes doblarlo por completo hasta dejarlo del tamaño de un neceser para guardarlo sin ocupar espacio en casa.\n🌧️ 2. Protección Impermeable y Separación Húmedo/Seco\nFabricado en Tela Oxford de alta resistencia con forro interior en nylon fácil de limpiar.\nCuenta con un bolsillo interno especial revestido e impermeable, diseñado para guardar ropa sudada del gimnasio, trajes de baño húmedos o artículos de tocador sin mojar el resto de tu equipaje ni tu laptop.\n✈️ 3. El Compañero Perfecto para Aeropuertos y Viajes\nOlvídate de cargar peso innecesario en tus hombros.\nSu banda trasera integrada se desliza sobre el asa extensible de tu maleta de ruedas, manteniéndolo firme y seguro mientras caminas por la terminal. Sus dimensiones son ideales para llevarlo en cabina.\n🎒 4. Organización Total al Alcance de tu Mano\nNo pierdas tiempo buscando tus llaves, pasaporte o celular en el fondo del bolso. Dispone de múltiples compartimentos internos y bolsillos con cremalleras reforzadas para mantener tu laptop (hasta 15”), tablet, documentos, ropa para 2-3 días y accesorios siempre en su lugar.\nUn Solo Bolso que se Adapta a Todos tus Planes\n✈️ Viajes y Escapadas de Fin de Semana: Empaca ropa de 2 a 3 días con total comodidad y sin facturar maleta.\n🏋️ Gimnasio y Deporte: Lleva tu ropa de entrenamiento, botella de agua y guarda tu toalla húmeda en su bolsillo aislado.\n💻 Trabajo y Rutina Diaria: Estilo moderno y formal para llevar tu laptop, agendas y artículos personales con elegancia.\n🏕️ Paseos, Playa o Camping: Material resistente a salpicaduras y fácil de limpiar para actividades al aire libre.\nEspecificaciones Técnicas y Materiales\nNombre del Producto: Bolso De Viaje Expandible\nMaterial Exterior: Tela Oxford Premium de alta densidad (impermeable y resistente a rasgaduras).\nMaterial Interior: Forro en nylon resistente con bolsillo separador húmedo/seco.\nCierres: Cremalleras metálicas reforzadas de deslizamiento suave.\nDimensiones: 50 cm de alto x 32 cm de ancho x 24 cm\nPeso: Ultraligero (aprox. 390g), fácil de transportar y almacenar.\nCapacidad para Dispositivos: Espacio compatible con laptops de hasta 15 pulgadas, tablets y revistas.\nBolsillos: 1 compartimento principal de gran apertura, 1 bolsillo interno impermeable para prendas húmedas, bolsillos organizadores internos, 1 bolsillo frontal de acceso rápido y 1 bolsillo en la banda trasera para maleta.\nContenido del Paquete: 1x Bolso De Viaje Expandible.\nPreguntas Frecuentes y Garantía\n1. ¿El material es realmente resistente al agua? Sí. Está fabricado en Tela Oxford impermeable de alta densidad que repele el agua y protege tus pertenencias de la lluvia o derrames accidentales, además de contar con un compartimento interno especial para objetos húmedos.\n2. ¿Sirve para llevar en el avión? ¡Totalmente! Sus medidas están pensadas para cumplir con los estándares habituales de bolso de mano o equipaje de cabina, y su cinta trasera permite fijarlo sobre tu maleta de ruedas con total comodidad.\nEn Variado Mundo, queremos que quede completamente satisfecho con su compra. Por eso, ofrecemos una garantía de devolución de 30 días a partir de la fecha de entrega.\nSi por cualquier motivo no queda satisfecho, puede ponerse en contacto con nuestro equipo de atención al cliente y le reembolsaremos el importe pagado.\nEsta política aplica a todos los productos adquiridos en nuestro sitio web y se encuentra detallada en nuestra Política de Devoluciones.\nNuestro compromiso es ofrecerle productos de alta calidad y una experiencia de compra segura y sin riesgos.\n¿Cómo funciona el Pago Contra Entrega?\nHaz tu pedido hoy sin riesgo y recibe directamente en tu domicilio.\n1\nPide sin tarjeta\nCompleta tus datos de envío en menos de 1 minuto. No necesitas tarjeta de crédito ni pagos anticipados.\n2\nEnvío gratis a todo el país\nDespachamos tu pedido con guía de seguimiento. Tiempo estimado de entrega: 2 a 5 días hábiles.\n3\nPagas en efectivo al recibir\nSolo pagas directamente al repartidor en el momento en que recibes tu paquete en tus manos.\nGarantía de Compra Segura (30 Días)\nPreguntas frecuentes\n¿Qué métodos de pago aceptan?\nSolo aceptamos pago en efectivo al momento de recibir tu pedido.\n¿Puedo pagar con tarjeta de crédito o débito?\nLamentablemente por el momento no contamos con esos método de pago, pero pronto tendremos más actualizaciones para ti.\n¿Hay algún costo adicional por el servicio de contra entrega?\nNo existe ningún costo adicional, el envió es completamente gratis.\n¿Qué debo hacer si no estoy en casa cuando se entrega el producto?\nNo se preocupe, el día en que se realizará la entrega, recibirá una llamada o mensaje por parte del repartidor que llevará a cabo la entrega. Si no puede recibir ese día, se realizará otro intento.\n¿Todos los productos vienen con garantía?\nSí. Todos los productos adquiridos en nuestro sitio web cuentan con una garantía de devolución de 30 días a partir de la fecha de entrega.\nSi no estoy satisfecho con mi compra, ¿puedo devolverla?\n¿Cuánto tiempo tarda generalmente la entrega?\nEl tiempo de entrega promedio es de 2 a 5 días útiles, dependiendo de la ciudad de la que nos haces tu pedido.\n¿Puedo rastrear mi pedido en tiempo real?\nSi, enviaremos un código de seguimiento de tu pedido al correo una vez enviado tu pedido.\n¿Qué pasa si mi pedido llega fuera del plazo estipulado?\nPuede escribirnos a nuestro E-mail y te ayudaremos a gestionar tu pedido.",
+    "title": "Variado Mundo CO",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-2.jpg",
+      "y": 4800,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-3.jpg",
+      "y": 9600,
+      "height": 1345,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "SELECT",
+        "required": false,
+        "type": "select-one"
+      },
+      {
+        "name": "Nombre y Apellido",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Ej: 3124009912",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Departamento",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ej: Bogotá",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Ej: Calle 20 #7N-15",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Ej: al lado de pastelpan",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "offers": [
+      "Compra 1 unidad",
+      "COP $129,999",
+      "¡Compra 2 unidades con un 25% de descuento!",
+      "COP $259,998",
+      "COP $194,999",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "método de envío 🇨🇴",
+      "Envío gratis",
+      "COMPLETA TU COMPRA - COP $129,999"
+    ],
+    "sections": [
+      "PEDIR HOY! PAGAR AL RECIBIR",
+      "Compra 1 unidad",
+      "Ahorra 0%",
+      "COP $129,999",
+      "1.",
+      "NEGRO",
+      "LILA",
+      "ROSADO",
+      "¡Compra 2 unidades con un 25% de descuento!",
+      "Ahorra 25%",
+      "COP $259,998",
+      "COP $194,999",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "método de envío 🇨🇴",
+      "Envío gratis",
+      "¡Tu pedido está reservado durante los próximos 10 minutos!",
+      "👉Ingrese su dirección de entrega👈",
+      "Nombre y Apellido*",
+      "Whatsapp Principal*",
+      "Departamento*",
+      "Departamento",
+      "Bogotá",
+      "Amazonas",
+      "Antioquia"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 4,
+      "priority": 0,
+      "section": "¡Duplica tu Espacio de Equipaje en Segundos y Viaja sin Dejar Nada Atrás!",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/gif2_480x480_1.webp?v=1793302609"
+      ],
+      "type": "animacao",
+      "y": 1841,
+      "file": "animacao-01.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/gif2_480x480_1.webp?v=1793302609"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 9430,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Comprar ahora! Paga al recibir",
+        "y": 371
+      }
+    ]
+  }
+}

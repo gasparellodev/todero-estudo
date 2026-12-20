@@ -1,0 +1,70 @@
+GARIMPO DE ANÚNCIOS — REPASSE PARA CLAUDE E GPT WORK
+Consulta em 19/12/2026 • Adminer, perfil Leonardo • pesquisa para discussão
+
+RESUMO
+Foram baixadas as nove peças selecionadas: sete vídeos MP4 e duas imagens JPG. Nenhuma falha de download nesta amostra. As imagens J1 e J2 são peças estáticas, sem vídeo correspondente na ficha. Todos os vídeos têm 720 × 1280 (9:16). As durações vêm do player. A leitura abaixo é visual, com pontos distribuídos do início a trechos avançados. A trilha, a fala completa e o encerramento exato ficam para a revisão dos MP4. A chamada “Saiba mais”, títulos, preço e outras mensagens apontadas como texto do anúncio estão no cartão da Adminer; podem não aparecer no MP4.
+
+CENÁRIO E CASA LUMI
+FATOS — A Casa Lumi foi estruturada para Colômbia, em espanhol colombiano, com Shopify, catálogo Dropi/Drop Latam, importação Dropify, formulário Releasit e pagamento na entrega. O projeto original usou o contexto dos alumbrados, família e bairro. A página seguia galeria com produto e oferta por quantidade, transformação antes/depois, usos, ficha, como pedir e FAQ. O plano trabalhava com estoque real, um fornecedor por pedido, promessas sustentadas pela ficha e simulações de devolução de 25% e 40%. Na documentação de 10/12, havia 11 produtos ativos, plano de tráfego e matriz de criativos. Os arquivos consultados não trazem resultados reconciliados de campanha, CPA ou margem realizada. A operação também documenta atendimento por número +55, explicando ao comprador que o despacho sai da Colômbia, para reduzir estranheza na confirmação.
+FATOS — Na Colômbia, as novenas vão de 16 a 24/12. O recorte está a cinco dias da Nochebuena. A pesquisa de Natal da Fenalco de 2026 indica dezembro como período preferido e 25% dos entrevistados planejando viajar para outro destino na Colômbia no fim do ano. Isso é contexto da pesquisa, não conversão do SKU. A vigência do prazo de entrega até 24/12 não foi confirmada para os candidatos. A Dropi informa que o frete com recaudo depende do peso faturável, da origem, do destino e da transportadora. Fonte pública de produto, tráfego e campanha não substitui a cotação por SKU e rota.
+HIPÓTESES — Casa Lumi oferece infraestrutura e repertório de demonstração aproveitáveis. A sazonalidade do Natal e o motivo de compra decorativo precisam ser separados do uso no resto do ano. Viagens e janela de entrega podem afetar a confirmação e o recebimento COD, mas é preciso verificar isso nos dados da operação. “Casa mais iluminada da rua” é um ângulo natalino; “enxergar o caminho de casa à noite” é proposta de uso recorrente a verificar. Preparo de alimentos tem rotina clara o ano todo. A intenção de presentear pode ajudar o pijama, mas a versão de Mês das Crianças não mede demanda colombiana em dezembro.
+FONTES — Prefeitura de Bogotá: https://bogota.gov.co/que-hacer/cultura/2026-12/navidad-en-bogota-con-novena-en-suba-18-de-diciembre
+Fenalco: https://www.fenalco.com.co/blog/noticias-10/resultados-encuesta-de-navidad-de-2026-9312
+Dropi: https://dropi.co/funcionalidades/envios-contraentrega
+Contexto interno neste Mac: /Users/gasparellodev/Projects/gasplab-base/gasplab/80-clientes/ (casa-lumi.md, casa-lumi-marca-e-regras.md, casa-lumi-loja-e-tema.md, casa-lumi-catalogo-e-precos.md e casa-lumi-atendimento-whatsapp.md). Plano de anúncios: /Users/gasparellodev/Projects/loja-natal-latam/squads/trafego/matriz-criativos.csv.
+
+PEÇAS BAIXADAS — CAMINHOS RELATIVOS À PASTA ANUNCIOS-ADMINER
+Reuso = número de anúncios que a Adminer associou à mesma peça. Dias = atividade mostrada pela Adminer na consulta. Esses sinais ajudam a montar a amostra; não comprovam vendas, investimento, viralização ou lucro.
+
+PELAFÁCIL — Colômbia, preparo de alimentos. Produto: 480 anúncios ativos, 91 criativos, +39% em 7 dias. A página concorrente confirma COP 79.900 pelo par, além de degraus para quatro e seis unidades. Em preço, o par concorre com modelos genéricos baratos. O SKU exato e o frete na Dropi continuam por verificar.
+Produto: https://app.adminer.pro/users/me/products/6b0921821250470001ccd655
+Oferta: https://zonat.online/products/pelafacil-pro
+Atacadista local com modelo comparável no combo: https://inversionesmazugi.com/kit-pelador-verduras-pinzas-cocina-cuchara-arrocera-esponjas
+P1 | Pelafacil/P1-Unboxing-e-demonstracao-15s.mp4 | 15,2 s · 16 anúncios · 7 dias
+VÍDEO: abre com duas peças na embalagem e mãos em close (0 s). Em ~3 s as duas peças são exibidas sobre a mesa. Em ~8 s aparece a cenoura e a fita de casca. Em ~12 s a peça é lavada sob a torneira. Legendas grandes em espanhol, verde e branco, destacam palavras. CARTÃO: dor de perder tempo descascando, oferta de duas unidades e “Saiba mais”.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b21ef064e9fa935ee2b99c0
+P2 | Pelafacil/P2-Demonstracao-longa-95s.mp4 | 95,1 s · 1 anúncio · 14 dias
+VÍDEO: embalagem junto à bancada na abertura, lavagem ~23 s, descascando abóbora ~51 s, melão ~77 s. Montagem longa de diferentes aplicações, com trechos legendados em inglês. CARTÃO: texto em espanhol sobre desperdício de batata. A duração e o intervalo de atividade, sozinhos, não validam essa versão longa.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b25f790c352efe9ab50c79f
+P3 | Pelafacil/P3-Demo-curta-12s.mp4 | 11,8 s · 2 anúncios · 10 dias
+VÍDEO: uma peça sai da embalagem (0 s); close no cabeçote (~3 s); corte em vegetal comprido (~6 s); mãos exibem a tira/casca (~10 s). Legendas em espanhol. CARTÃO: casca fina, frete grátis e pagamento ao receber. Validar desempenho físico antes de usar alegações de qualidade.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b21f12a7e90286768772586
+LEITURA — A mecânica mais fácil de produzir com material próprio é mãos + uma passagem + close no resultado. O anúncio mais reutilizado da amostra mostra o kit na abertura; o curto dá mais espaço à prova do corte. Para discutir depois, comparar as duas aberturas com a mesma oferta e destino. Uso frequente e filmagem simples ajudam a gerar versões, mas o desconto exigido para competir pode inviabilizar COD.
+
+SOLARMAX — Colômbia, iluminação externa. 202 anúncios ativos, 61 criativos, +39% em 7 dias. COP 89.900 pelo par na oferta rastreada. O formato visual é balizador solar de estaca para jardim/caminho. Não tratar como o pendente SFERA do Brasil.
+Produto: https://app.adminer.pro/users/me/products/6b222ec6d93b600001534510
+Oferta: https://zonat.online/products/lampara-luz-solar-solarmax
+S1 | Solarmax/S1-Produto-painel-e-jardim-22s.mp4 | 22,2 s · 10 anúncios · 9 dias
+VÍDEO: balizador entre plantas (0 s); luz aparece já nos primeiros instantes; detalhe de mão no painel (~5 s); produto segurado de dia (~12 s); vários pontos de luz e reflexos no jardim (~18 s). Texto branco grande, em cortes curtos. CARTÃO: entrada escura, energia solar, frete e pagamento na entrega. O texto “movimiento” visto no quadro não valida sensor nesse SKU.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b25f86bd4ce55b08f5530ca
+S2 | Solarmax/S2-Luminaria-personificada-31s.mp4 | 30,6 s · 3 anúncios · 12 dias
+VÍDEO: luminária personificada, com rosto, braços e pernas, sobre um caminho de jardim. Nos quadros de 0, 7, 16 e 25 s, a cena continua, com gestos e legendas palavra a palavra em branco e amarelo. A animação é um recurso de atenção. A peça não fornece, por si, prova física do alcance da luz. CARTÃO: energia solar sem consumo da rede.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b25f8979b6a8b26678e544e
+S3 | Solarmax/S3-Instalacao-e-efeito-noturno-31s.mp4 | 31,0 s · 3 anúncios · 12 dias
+VÍDEO: produto na mão do lado de fora (0 s); estacas em solo com folhas (~7 e 17 s); pontos acesos e reflexos coloridos perto de vasos (~25 s). Legendas amarelas associam jardim e envio. Há marca d’água de terceiros em trechos. CARTÃO: frete grátis e pagamento ao receber.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b25f86b1c9f8918294d0773
+LEITURA — É a ponte mais direta com Casa Lumi. A versão replicável é mostrar a mesma entrada antes/depois, mantendo enquadramento e exposição, com instalação e luz real. A animação é uma hipótese de gancho separada, a combinar com prova física. Conferir cor, potência, autonomia, painel, resistência externa, sensor se houver, embalagem, estoque e prazo do modelo exato. As cenas da concorrência não estabelecem o desempenho da nossa futura amostra.
+
+PIJAMA DE COLORIR — Brasil, atividade em família e presente. 126 anúncios ativos, 101 criativos, −8% em 7 dias. R$ 99,90 na oferta observada. Usar como comparação de formato e oportunidade brasileira; ainda faltam evidências locais e fornecimento para a Colômbia.
+Produto: https://app.adminer.pro/users/me/products/6a8dd103003605000115e984
+Oferta: https://www.puroconforto.com.br/products/pijama-de-colorir-infantil-adulto-12-canetinhas-de-brinde
+J1 | Pijama-de-Colorir/J1-Estatica-mes-das-criancas.jpg | imagem vertical 338 × 600 · 4 anúncios · 14 dias
+A criança veste o produto; o artefato exibe ocasião de Mês das Crianças, preço, desconto e canetinhas. Oferta e uso cabem no mesmo quadro. É uma peça sazonal explicitamente brasileira.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b21ec80560a5b46e56b01c9
+J2 | Pijama-de-Colorir/J2-Estatica-atividade-e-presente.jpg | imagem vertical 338 × 600 · 1 anúncio · 15 dias
+Mãos colorindo tecido, chamada emocional, usos como atividade e presente, kit de 12 canetinhas e preço. Ângulo familiar reaproveitável em outras datas, com números e claims do anunciante sujeitos a comprovação própria.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b222c5293a1ea944e79e4be
+J3 | Pijama-de-Colorir/J3-UGC-familia-e-atividade-55s.mp4 | 55,0 s · 1 anúncio · 14 dias
+VÍDEO: adulta e criança na abertura (0 s), criança desenhando no pijama (~13 s), close do traço (~30 s) e mais de uma mão pintando (~45 s). Legendas cinéticas em português, com palavras destacadas em azul, mencionam atividade longe das telas e promoção. CARTÃO: promoção e estrelas anunciadas pelo vendedor. O recorte visual não confirma lavabilidade nem segurança dos marcadores.
+Origem: https://app.adminer.pro/users/me/ads_premium/6b222c5649e6a4018d936c5d
+LEITURA — A prova é a cor aparecendo e o uso em família. O apelo de presente tem mais material que a hipótese de uso diário. Há atrito de grade, trocas, qualidade da estampa e marcadores. O vídeo é referência de narrativa; a versão brasileira não comprova transferência de demanda para a Colômbia.
+
+É POSSÍVEL ESCALAR?
+Leitura de pesquisa: pelas evidências disponíveis, nenhum dos três tem escala comercial comprovada para nossa operação. Em Colômbia, o descascador é a hipótese mais direta de uso cotidiano; a Solarmax é a mais próxima da logística e da demonstração da Casa Lumi. O pijama abre um mercado e um tipo de compra diferentes. O sinal atual mais útil é a capacidade de produzir variações que mostrem benefício em segundos e continuem vendáveis fora de datas especiais.
+Critérios para discutir: confirmar o SKU com amostra e disponibilidade, cotar frete de ida/recaudo e retorno por cidade, verificar data de entrega, comprovar a função em vídeo próprio e comparar concorrência de preço. Medir retenção e cliques para o criativo, e aprovação, despacho, entrega paga, recusas e contribuição após mídia para a operação. Comparar a mesma coorte com o mesmo prazo de maturação. CPA entregue = gasto de mídia dividido por pedidos entregues e pagos. Margem da coorte = receita efetivamente recebida menos produto, frete, recaudo, perdas/devoluções, embalagem e mídia. Simular retorno alto e frete caro antes de discutir aumento de orçamento. Estoque, CPA e taxa de entrega por candidato ainda não foram validados.
+Ponto sazonal: evitar abrir a hipótese com promessa de entrega natalina sem SLA. A comparação que elimina a dúvida é a mesma oferta e mecânica criativa em período normal, com entregas reconciliadas. Para a Solarmax, comparar a utilidade de caminho/jardim com os sinais de decoração natalina. Para o descascador, verificar se a oferta se mantém sem argumento de presente. Para o pijama, medir narrativa de atividade x ocasião, sem misturar resultados de países.
+
+O QUE PEDIR AO GPT WORK E AO CLAUDE
+GPT Work: anexar os sete MP4 pelas subpastas. Para cada arquivo, registrar timestamp e frase de abertura, formato, mudanças de plano, áudio/voz, legenda, demonstração, prova, oferta dentro do vídeo, CTA, presença de cortes reaproveitados ou aparentes imagens sintéticas e tempo até o produto/benefício. Reconciliar texto falado com o que aparece e separar o vídeo do texto externo do anúncio. Comparar as duas imagens como formatos independentes.
+Claude: cruzar a leitura de vídeo com as fichas da Adminer, cotação real do SKU e referência Casa Lumi acima. Entregar quadro de evidências, hipóteses e lacunas, ordenado por adequação ao cotidiano, capacidade de gerar criativo próprio, repetibilidade fora de datas especiais, preço e economia de COD. Preservar os links e indicar que os arquivos baixados são referências para análise. A seleção de produto, marca, mídia e loja fica em discussão.
+Dúvida prioritária para a discussão: para o próximo ciclo, o que pesa mais — reaproveitar o nicho e o modelo da Casa Lumi na Colômbia, ou buscar uma rotina de uso frequente em um nicho novo? Isso muda o peso de Solarmax e Pelafácil. Antes de orçamento, qual contribuição mínima por pedido entregue e qual capacidade de produção própria de vídeos fazem sentido para a operação?

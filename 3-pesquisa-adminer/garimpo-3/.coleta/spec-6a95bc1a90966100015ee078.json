@@ -1,0 +1,60 @@
+{
+  "c": "05-Mascotas",
+  "n": "Removedor de pelos pet",
+  "id": "6a95bc1a90966100015ee078",
+  "es": "¿Ves pelos de tu perro en el sofá? Pasa el removedor y junta los pelos en una sola pasada.",
+  "terms": [
+    "quitapelos mascotas reutilizable sofá",
+    "rodillo recolector pelos mascota mueble"
+  ],
+  "doubts": "Funciona em quais tecidos? Como esvazia e limpa?",
+  "score": 5,
+  "url": "https://app.adminer.pro/users/me/products/6a95bc1a90966100015ee078",
+  "ads": "5",
+  "cards": [
+    {
+      "advertiser": "Domi Stile",
+      "days": 3,
+      "key": "https://adminer.b-cdn.net/videos-products/c90367a1dceed76c7fabc723f7dbe3b8.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "31 Aug 2026",
+      "title": "ver mais ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a9861ca0fee2acd171c08a8"
+    },
+    {
+      "advertiser": "Domi Stile",
+      "days": 1,
+      "key": "https://adminer.b-cdn.net/videos-products/dffb70c400e1501abc4a822a2bb069ca.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "31 Aug 2026",
+      "title": "ver mais ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a9588089548e5ea41569387"
+    },
+    {
+      "advertiser": "Domi Stile",
+      "days": 1,
+      "key": "https://adminer.b-cdn.net/videos-products/dce58784007e0f1fe7234a67b1ec5dc3.mp4",
+      "kind": "VIDEO",
+      "reuse": 1,
+      "time": "31 Aug 2026",
+      "title": "ver mais ...",
+      "url": "https://app.adminer.pro/users/me/ads_premium/6a9588089548e5ea4156938b"
+    }
+  ],
+  "chart": [
+    "16/1216/12",
+    "17/1217/12",
+    "18/1218/12",
+    "19/1219/12"
+  ],
+  "creatives": "5",
+  "peak": "08/09/2026",
+  "photoSrc": "https://adminer.b-cdn.net/store-products/88ae15b97e77ce25b02984aa9668d130.jpg",
+  "price": "CO$59,900.00",
+  "published": "29/08/2026",
+  "sales": "https://domistile.co/products/atrapapelos-pet",
+  "seven": "0%",
+  "title": "AtrapaPelos Pet"
+}

@@ -1,0 +1,462 @@
+{
+  "target": {
+    "slug": "tampao-filtro-pia",
+    "label": "Tampão filtro de pia",
+    "admin": "https://app.adminer.pro/users/me/products/66e42dda7849a20007993d38",
+    "sales": "https://mipaquete.online/products/kit-x2-tapon-filtro-de-acero-inoxidable-duoblock-steel",
+    "lastAd": "https://mipaquete.online/products/kit-x2-tapon-filtro-de-acero-inoxidable-duoblock-steel",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Tampão filtro de pia/C01-paga-al-recibir-envio-gratis.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0920b279452494eaa63935",
+        "kind": ".jpg",
+        "obs": "**Evidência.** **Estático.** Produto cromado em destaque, mão demonstrando encaixe no ralo e filtro coletor visível. Oferta de kit com duas unidades e 43% de desconto. Sem preço ou CTA explícito. **Hipótese.** Combinar quantidade, mecanismo e contexto de instalação numa única imagem. Informar diâmetro compatível.",
+        "id": "C01",
+        "advertiser": "Mi Paquete Online",
+        "reuse": 3,
+        "days": 54
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Tampão filtro de pia/C02-evita-que-caigan-objetos-y-residuos-en-el-drenaj.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0920b2a42319a0d5314f12",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **16,7 s.** 0s: mãos mostram o produto. 2–4s: instalação e acionamento. 8s: pagamento na entrega. 12s: água e cabelos próximos ao ralo. 15s: desmontagem e oferta. Kits de 2, 4 e 6, frete grátis e CTA de compra. Sem preço numérico identificado. **Hipótese.** **G2:** começar pelo funcionamento. D1: encaixar, pressionar, escoar água e retirar resíduos. Manter quantidade do kit coerente com a página.",
+        "id": "C02",
+        "advertiser": "Mi Paquete Online",
+        "reuse": 1,
+        "days": 4
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Tampão filtro de pia/C03-paga-al-recibir-envio-gratis.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6a502847db7f2343c529bb97",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **40,4 s.** 0s: apresentador junto à pia. 5s: acionamento do tampão. 10s: demonstração do filtro. 20s: retirada do tampão antigo. 30–35s: instalação e funcionamento. 40s: apresentação final com CTA de pedido. Sem preço identificado. **Hipótese.** **G3:** demonstração conduzida por uma pessoa, com instalação em pia real e comprovação da retenção de cabelos.",
+        "id": "C03",
+        "advertiser": "Mi Paquete Online",
+        "reuse": 1,
+        "days": 6
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Tampão filtro de pia/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "19",
+    "creatives": "16",
+    "grid": [
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚚 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222d26924e992bf22a8f6a"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Bloquea los malos olores 😷, · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b2a42319a0d5314f12"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Bloquea los malos olores 😷, · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222d296029fcfa3f6b2894"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Bloquea los malos olores 😷, · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b296950bf163c4a928"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚚 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0e14144dd518df935a35d5"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚚 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b296950bf163c4a92a"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚚 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b23717117b266b18af"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222d26cdaf9a948c779882"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b22393aaf00c5bc244"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 3,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b279452494eaa63935"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b22ae6324082535ace"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b220ebfccb23b454b1"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b279452494eaa63931"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b273cf4a989bc12a9a"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920b293cf0e7c3d983c50"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a502847db7f2343c529bb97"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5028470ca633c9cb1c0d6e"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5028422b03809dc1652138"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5028425d5f657b23e24786"
+      },
+      {
+        "advertiser": "Mi Paquete Online",
+        "desc": "Mi Paquete Online · mipaquete.online · ver mais ... · Envío grátis🚛 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a502847818ade29df0fd249"
+      }
+    ],
+    "sales": "https://mipaquete.online/products/kit-x2-tapon-filtro-de-acero-inoxidable-duoblock-steel",
+    "seven": "0%",
+    "title": "Kit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/tampao-filtro-pia-mipaquete",
+  "url": "https://mipaquete.online/products/kit-x2-tapon-filtro-de-acero-inoxidable-duoblock-steel",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "Mi Paquete Online",
+        "index": 0,
+        "priority": 0,
+        "section": "Cualquiera puede instalarlo porque tiene una estructura simple y no requiere ninguna herramienta. Simplemente retire el tapón viejo e inserte el DuoBlock Steel®",
+        "shown": true,
+        "sources": [
+          "https://mipaquete.online/cdn/shop/files/MPO_LOGO_ACOSTADO_13.229_x_1.3_cm_15_x_1.3_cm_17_x_1.3_cm.png?v=1720539356&width=450",
+          "https://mipaquete.online/cdn/shop/files/MPO_LOGO_ACOSTADO_13.229_x_1.3_cm_15_x_1.3_cm_17_x_1.3_cm.png?v=1720539356&width=600",
+          "https://mipaquete.online/cdn/shop/files/MPO_LOGO_ACOSTADO_13.229_x_1.3_cm_15_x_1.3_cm_17_x_1.3_cm.png?v=1720539356&width=300"
+        ],
+        "type": "candidate",
+        "y": 2941
+      },
+      {
+        "alt": "",
+        "index": 13,
+        "priority": 0,
+        "section": "Kit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0761/7046/1457/files/COMPRA_GARANTIZADA_6_cc51a12b-6599-4b48-b63e-c195eb76217c.png?v=1725999695"
+        ],
+        "type": "candidate",
+        "y": 822
+      },
+      {
+        "alt": "",
+        "index": 14,
+        "priority": 1,
+        "section": "No entrarán joyas, anillos, suciedad u otros objetos en la tubería de tu drenaje.",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0761/7046/1457/files/ezgif.com-optiwebp_5ffe5189-30f7-407b-bd50-6d58dbf0ad65.webp?v=1726000783"
+        ],
+        "type": "candidate",
+        "y": 1190
+      },
+      {
+        "alt": "",
+        "index": 19,
+        "priority": 0,
+        "section": "Ordénalos ahora y descubre los descuentos adicionales el día de hoy!",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0761/7046/1457/files/Recurso38_480x480_85c50781-9670-41ff-8436-acc9ea23a812.webp?v=1726001829"
+        ],
+        "type": "candidate",
+        "y": 3972
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Kit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®",
+        "y": 595
+      },
+      {
+        "tag": "H2",
+        "text": "¿LOS SIFONES DE TU CASA SE TAPAN CON COMIDA, PELOS, OBJETOS O MUGRE?",
+        "y": 977
+      },
+      {
+        "tag": "H3",
+        "text": "Nuestro tapón retráctil tiene una cesta anti obstrucción que recoge la suciedad y residuos evitando que la tubería se obstruya.",
+        "y": 1046
+      },
+      {
+        "tag": "H3",
+        "text": "No entrarán joyas, anillos, suciedad u otros objetos en la tubería de tu drenaje.",
+        "y": 1129
+      },
+      {
+        "tag": "H2",
+        "text": "FUNCIONALIDAD:",
+        "y": 1591
+      },
+      {
+        "tag": "H3",
+        "text": "El diseño de nuestro Tapón de drenaje puede cambiar entre los dos modos simplemente presionando ligeramente la tapa superior.",
+        "y": 1634
+      },
+      {
+        "tag": "H2",
+        "text": "COMPATIBILIDAD PERFECTA:",
+        "y": 2118
+      },
+      {
+        "tag": "H3",
+        "text": "Se adapta a los orificios de drenaje con un adaptador interior incluido, ampliamente utilizado para Lavamanos, Lavaplatos, Lavaderos y tuberías de bañera de ducha.",
+        "y": 2161
+      },
+      {
+        "tag": "H2",
+        "text": "FÁCIL DE INSTALAR:",
+        "y": 2667
+      },
+      {
+        "tag": "H3",
+        "text": "Cualquiera puede instalarlo porque tiene una estructura simple y no requiere ninguna herramienta. Simplemente retire el tapón viejo e inserte el DuoBlock Steel®",
+        "y": 2710
+      },
+      {
+        "tag": "H2",
+        "text": "ESPECIFICACIÓNES: Material: Acero inoxidable Color: Como se muestra en la Imagen Tamaño adaptable: 34-40 mm",
+        "y": 3216
+      },
+      {
+        "tag": "H2",
+        "text": "EL KIT INCLUYE: 2 Tapones Filtro en Acero Inoxidable DuoBlock Steel®",
+        "y": 3737
+      },
+      {
+        "tag": "H1",
+        "text": "Ordénalos ahora y descubre los descuentos adicionales el día de hoy!",
+        "y": 3835
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito 1 1 artículo",
+        "y": 2929
+      },
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Realizar Pedido Envío Gratis Pago Contraentrega",
+        "y": 729
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(18, 18, 18, 0.75)",
+    "h": 6310,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Kit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®",
+          "¿LOS SIFONES DE TU CASA SE TAPAN CON COMIDA, PELOS, OBJETOS O MUGRE?",
+          "Nuestro tapón retráctil tiene una cesta anti obstrucción que recoge la suciedad y residuos evitando que la tubería se obstruya.",
+          "No entrarán joyas, anillos, suciedad u otros objetos en la tubería de tu drenaje.",
+          "FUNCIONALIDAD:"
+        ],
+        "height": 4080,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Abrir elemento multimedia 1 en una ventana modal",
+          "Abrir elemento multimedia 2 en una ventana modal",
+          "Abrir elemento multimedia 3 en una ventana modal",
+          "Abrir elemento multimedia 4 en una ventana modal",
+          "Abrir elemento multimedia 5 en una ventana modal",
+          "Abrir elemento multimedia 6 en una ventana modal",
+          "Abrir elemento multimedia 7 en una ventana modal",
+          "Abrir elemento multimedia 8 en una ventana modal",
+          "Abrir elemento multimedia 9 en una ventana modal",
+          "Abrir elemento multimedia 10 en una ventana modal",
+          "Abrir elemento multimedia 11 en una ventana modal",
+          "Abrir elemento multimedia 12 en una ventana modal",
+          "1",
+          "/"
+        ],
+        "role": "shopify-section-template--18987529502993__main",
+        "y": 102
+      },
+      {
+        "heading": [
+          "Kit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®",
+          "¿LOS SIFONES DE TU CASA SE TAPAN CON COMIDA, PELOS, OBJETOS O MUGRE?",
+          "Nuestro tapón retráctil tiene una cesta anti obstrucción que recoge la suciedad y residuos evitando que la tubería se obstruya.",
+          "No entrarán joyas, anillos, suciedad u otros objetos en la tubería de tu drenaje.",
+          "FUNCIONALIDAD:"
+        ],
+        "height": 4080,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Abrir elemento multimedia 1 en una ventana modal",
+          "Abrir elemento multimedia 2 en una ventana modal",
+          "Abrir elemento multimedia 3 en una ventana modal",
+          "Abrir elemento multimedia 4 en una ventana modal",
+          "Abrir elemento multimedia 5 en una ventana modal",
+          "Abrir elemento multimedia 6 en una ventana modal",
+          "Abrir elemento multimedia 7 en una ventana modal",
+          "Abrir elemento multimedia 8 en una ventana modal",
+          "Abrir elemento multimedia 9 en una ventana modal",
+          "Abrir elemento multimedia 10 en una ventana modal",
+          "Abrir elemento multimedia 11 en una ventana modal",
+          "Abrir elemento multimedia 12 en una ventana modal",
+          "1",
+          "/"
+        ],
+        "role": "MainProduct-template--18987529502993__main",
+        "y": 102
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nAbrir elemento multimedia 1 en una ventana modal\nAbrir elemento multimedia 2 en una ventana modal\nAbrir elemento multimedia 3 en una ventana modal\nAbrir elemento multimedia 4 en una ventana modal\nAbrir elemento multimedia 5 en una ventana modal\nAbrir elemento multimedia 6 en una ventana modal\nAbrir elemento multimedia 7 en una ventana modal\nAbrir elemento multimedia 8 en una ventana modal\nAbrir elemento multimedia 9 en una ventana modal\nAbrir elemento multimedia 10 en una ventana modal\nAbrir elemento multimedia 11 en una ventana modal\nAbrir elemento multimedia 12 en una ventana modal\n1\n/\nde\n12\nMI PAQUETE ONLINE\nKit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®\nPrecio habitual\n$159.900,00\nPrecio de oferta\n$89.900,00Oferta\nRealizar Pedido\nEnvío Gratis Pago Contraentrega\n¿LOS SIFONES DE TU CASA SE TAPAN CON COMIDA, PELOS, OBJETOS O MUGRE?\nNuestro tapón retráctil tiene una cesta anti obstrucción que recoge la suciedad y residuos evitando que la tubería se obstruya.\nNo entrarán joyas, anillos, suciedad u otros objetos en la tubería de tu drenaje.\nFUNCIONALIDAD:\nEl diseño de nuestro Tapón de drenaje puede cambiar entre los dos modos simplemente presionando ligeramente la tapa superior.\nCOMPATIBILIDAD PERFECTA:\nSe adapta a los orificios de drenaje con un adaptador interior incluido, ampliamente utilizado para Lavamanos, Lavaplatos, Lavaderos y tuberías de bañera de ducha.\nFÁCIL DE INSTALAR:\nCualquiera puede instalarlo porque tiene una estructura simple y no requiere ninguna herramienta. Simplemente retire el tapón viejo e inserte el DuoBlock Steel®\nESPECIFICACIÓNES:\nMaterial: Acero inoxidable\nColor: Como se muestra en la Imagen\nTamaño adaptable: 34-40 mm\nEL KIT INCLUYE:\n2 Tapones Filtro en Acero Inoxidable DuoBlock Steel®\nOrdénalos ahora y descubre los descuentos adicionales el día de hoy!\nCompartir\nComentarios de los clientes\n4.8\n6 reseñas\n5 estrella\n5\n4 estrella\n3 estrella\n0\n2 estrella\n1 estrella\nEscriba un comentario\nAlain Alzate Camacho\nQue maravilla de producto sinceramente, muy bien\nHernando Salazar T\nMe gustó el diseño, cambié varios en casa y funcionan bien.\nFelipe Ovalle\nFacil de usar, funciona perfecto\nAdriana R. Pineda\nMe encantó, recogen toda la comida y los pelitos, muchas gracias\nMaria Leonor Valdes\nLlegaron rápido, estoy muy satisfecha y recomiendo este producto. Los puse en el baño y en el lavaplatos yo misma....🥰\nAbelardo Gómez T\nMuy fácil de usar, práctico e higiénico. ¡Gracias!",
+    "title": "Kit x2 - Tapón Filtro Acero Inoxidable DuoBlock Steel®",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 6310,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Búsqueda",
+        "required": false,
+        "type": "search"
+      }
+    ],
+    "offers": [],
+    "sections": [],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 14,
+      "priority": 1,
+      "section": "No entrarán joyas, anillos, suciedad u otros objetos en la tubería de tu drenaje.",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0761/7046/1457/files/ezgif.com-optiwebp_5ffe5189-30f7-407b-bd50-6d58dbf0ad65.webp?v=1726000783"
+      ],
+      "type": "animacao",
+      "y": 1190,
+      "file": "animacao-01.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0761/7046/1457/files/ezgif.com-optiwebp_5ffe5189-30f7-407b-bd50-6d58dbf0ad65.webp?v=1726000783"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 5884,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito",
+        "y": 2543
+      },
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Realizar Pedido Envío Gratis Pago Contraentrega",
+        "y": 438
+      }
+    ]
+  }
+}

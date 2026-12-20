@@ -1,0 +1,581 @@
+{
+  "target": {
+    "slug": "protetor-sofa",
+    "label": "Protetor para sofá",
+    "admin": "https://app.adminer.pro/users/me/products/67f9131e8567ce0001dc737c",
+    "sales": "https://novishop.co/products/protectores-de-sofa-luxury-exclusive",
+    "lastAd": "https://novishop.co/products/protectores-de-sofa-luxury-exclusive",
+    "ads": [],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/08-Noche de juego y sala/Protetor para sofá/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "21",
+    "creatives": "21",
+    "grid": [
+      {
+        "advertiser": "Novi Store",
+        "desc": "Novi Store · novishop.co · ver mais ... · Transforma tu sala en un · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b237f40496384cd0acda224"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "2 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e1a9810b8f934c5def7"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "2 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e195a4cbbb95bd7d893"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "2 dias · Novi Store · novishop.co · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e1993a1ea944e7a0ab1"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "2 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e1ac8f48fad2bfa989b"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "2 dias · Novi Store · novishop.co · ver mais ... · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e19c3daa9eae230d31a"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "13 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e19dacad4e7487c801d"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "Novi Store · novishop.co · ver mais ... · Transforma tu sala en un · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e193e795210639d1951"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "3 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214dc239198504a5826d"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "3 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214de7ad396e74f0998e"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "3 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d20ebfccb23b45a02"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "4 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d413846dac77ff753"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "4 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d79452494eaa63e83"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "31 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222e1949e6a4018d93914b"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "12 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d62003d7a86eed07f"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "12 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d20ebfccb23b45a00"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "12 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214dfc32f4c1a6b824c9"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "24 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d935d47ebf9900c20"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "24 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09214d2393aaf00c5bc765"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "3 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a713eb7c1a5dbe419602c4f"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "3 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a713eb74d23c889a30bc65f"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "3 dias · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a713eb75030371c50960265"
+      },
+      {
+        "advertiser": "Novi Store",
+        "desc": "1 dia · Novi Store · novishop.co · ver mais ... · Pedir Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a63a6363e1b579b9269be57"
+      }
+    ],
+    "sales": "https://novishop.co/products/protectores-de-sofa-luxury-exclusive",
+    "seven": "Aumentou 5%",
+    "title": "Protectores de sofá luxury exclusive + ENVÍO GRATIS"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/protetor-sofa-novishop",
+  "url": "https://novishop.co/products/protectores-de-sofa-luxury-exclusive",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+        "shown": true,
+        "sources": [
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=750",
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=1500",
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=165",
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=360",
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=535",
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=1070",
+          "https://novishop.co/cdn/shop/files/Pagos-y-envios.png?v=1740716525&width=1250"
+        ],
+        "type": "candidate",
+        "y": 612
+      },
+      {
+        "alt": "",
+        "index": 22,
+        "priority": 0,
+        "section": "Un protector para sofá de 1, 2 o 3 puestos, según el que elijas",
+        "shown": true,
+        "sources": [
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=1500",
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=165",
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=360",
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=535",
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=750",
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=1070",
+          "https://novishop.co/cdn/shop/files/duo_c_entrega-5_600x600_0e53929c-a991-4014-91cf-8ee3adc9b6d9.png?v=1740695362&width=1250"
+        ],
+        "type": "candidate",
+        "y": 9544
+      },
+      {
+        "alt": "",
+        "index": 28,
+        "priority": 0,
+        "section": "Un protector para sofá de 1, 2 o 3 puestos, según el que elijas",
+        "shown": true,
+        "sources": [
+          "https://novishop.co/cdn/shop/files/NoviShop-slider.png?v=1740448442&width=760",
+          "https://novishop.co/cdn/shop/files/NoviShop-slider.png?v=1740448442&width=150",
+          "https://novishop.co/cdn/shop/files/NoviShop-slider.png?v=1740448442&width=300"
+        ],
+        "type": "candidate",
+        "y": 12211
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+        "y": 484
+      },
+      {
+        "tag": "H4",
+        "text": "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+        "y": 1296
+      },
+      {
+        "tag": "H2",
+        "text": "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+        "y": 858
+      },
+      {
+        "tag": "H3",
+        "text": "CONFECCIONADOS CON CHENILLA DE ALTA CALIDAD",
+        "y": 2387
+      },
+      {
+        "tag": "H1",
+        "text": "DISEÑOS DISPONIBLES",
+        "y": 3046
+      },
+      {
+        "tag": "H2",
+        "text": "BENEFICIOS Y CARACTERISTICAS DE LA CHENILLA:",
+        "y": 5476
+      },
+      {
+        "tag": "H3",
+        "text": "MEDIDAS DISPONIBLES",
+        "y": 6587
+      },
+      {
+        "tag": "H1",
+        "text": "CONTENIDO DE TU COMPRA",
+        "y": 8466
+      },
+      {
+        "tag": "H3",
+        "text": "Un protector para sofá de 1, 2 o 3 puestos, según el que elijas",
+        "y": 8516
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "COMPRA AHORA Paga en casa",
+        "y": 759
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(32, 32, 32, 0.9)",
+    "h": 13156,
+    "media": [
+      {
+        "alt": "",
+        "index": 7,
+        "section": "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+        "shown": true,
+        "sources": [
+          "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGU4c295cGs3bmMzN2wzajBremtiaHBnNmEzOXFyY3FlZHQ4aHZjYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HhpV4xiXaycGhUj4bz/giphy.gif"
+        ],
+        "type": "gif",
+        "y": 1964
+      },
+      {
+        "alt": "",
+        "index": 15,
+        "section": "BENEFICIOS Y CARACTERISTICAS DE LA CHENILLA:",
+        "shown": true,
+        "sources": [
+          "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW94bGxoeWVyczVuMXozc3podWh1b3YzMDUxNjkwbThvMDJ2aHVzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xQQTb6nW0b7fMdzfYO/giphy.gif"
+        ],
+        "type": "gif",
+        "y": 6184
+      }
+    ],
+    "sections": [
+      {
+        "heading": [
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+          "CONFECCIONADOS CON CHENILLA DE ALTA CALIDAD",
+          "DISEÑOS DISPONIBLES"
+        ],
+        "height": 9561,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "52 reviews",
+          "COMPRA AHORA",
+          "Paga en casa",
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "Precio habitual",
+          "$99,900",
+          "Precio de oferta",
+          "$159,900",
+          "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+          "Diseñados para adaptarse a diversas formas y tamaños, estos protectores no solo embellecen tus muebles, sino que también los protegen, prolongando su vida útil.",
+          "CONFECCIONADOS CON CHENILLA DE ALTA CALIDAD",
+          "Elaborados al 100% con chenilla elástica , nuestros protectores ofrecen una combinación perfecta de suavidad y resistencia, asegurando una experiencia táctil lujosa y una durabilidad excepcional.",
+          "DISEÑOS DISPONIBLES"
+        ],
+        "role": "shopify-section-template--19260795781337__main",
+        "y": 85
+      },
+      {
+        "heading": [
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+          "CONFECCIONADOS CON CHENILLA DE ALTA CALIDAD",
+          "DISEÑOS DISPONIBLES"
+        ],
+        "height": 9561,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "52 reviews",
+          "COMPRA AHORA",
+          "Paga en casa",
+          "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+          "Precio habitual",
+          "$99,900",
+          "Precio de oferta",
+          "$159,900",
+          "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+          "Diseñados para adaptarse a diversas formas y tamaños, estos protectores no solo embellecen tus muebles, sino que también los protegen, prolongando su vida útil.",
+          "CONFECCIONADOS CON CHENILLA DE ALTA CALIDAD",
+          "Elaborados al 100% con chenilla elástica , nuestros protectores ofrecen una combinación perfecta de suavidad y resistencia, asegurando una experiencia táctil lujosa y una durabilidad excepcional.",
+          "DISEÑOS DISPONIBLES"
+        ],
+        "role": "MainProduct-template--19260795781337__main",
+        "y": 85
+      },
+      {
+        "heading": [],
+        "height": 2501,
+        "lines": [
+          "5 Reseñas",
+          "Comentarios de los clientes",
+          "5.0",
+          "5 reseñas",
+          "5 estrella",
+          "5",
+          "4 estrella",
+          "0",
+          "3 estrella",
+          "0",
+          "2 estrella",
+          "0",
+          "1 estrella",
+          "0",
+          "Escriba un comentario"
+        ],
+        "role": "shopify-section-template--19260795781337__1740454436bb7abe58",
+        "y": 9656
+      }
+    ],
+    "tags": [
+      [
+        "shopify-block-ARThYZnhGNlBrL2o1N__releasit_cod_form_button_app_block_XUREnE",
+        "shopify-block shopify-app-block rsi-app-block-container",
+        true
+      ],
+      [
+        "rsi-button-hook",
+        "_rsi-buy-now-button-app-block-hook _rsi-buy-now-button-app-block-hook-force",
+        false
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nProtectores de sofá luxury exclusive + ENVÍO GRATIS\n52 reviews\nCOMPRA AHORA\nPaga en casa\nPrecio habitual\n$99,900\nPrecio de oferta\n$159,900\nTRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.\nDiseñados para adaptarse a diversas formas y tamaños, estos protectores no solo embellecen tus muebles, sino que también los protegen, prolongando su vida útil.\nCONFECCIONADOS CON CHENILLA DE ALTA CALIDAD\nElaborados al 100% con chenilla elástica , nuestros protectores ofrecen una combinación perfecta de suavidad y resistencia, asegurando una experiencia táctil lujosa y una durabilidad excepcional.\nDISEÑOS DISPONIBLES\nBENEFICIOS Y CARACTERISTICAS DE LA CHENILLA:\n🛋️ Suavidad Inigualable : la chenilla brinda una textura aterciopelada que aporta calidez y comodidad a tus muebles.\n💪 Alta Durabilidad : tejido con fibras resistentes, soporta el uso diario y mantiene su integridad con el paso del tiempo.\n🎨 Colores Vibrantes : absorbe y retiene los tintes de manera eficaz, ofreciendo tonos intensos que permanecen brillantes.\n✨ Resistencia a las Arrugas : mantiene una apariencia impecable sin necesidad de planchado constante.\n🧼 Fácil Mantenimiento : lavable a máquina, facilitando su limpieza y conservación.\n🔄 Elasticidad Adaptable: se ajusta cómodamente a diferentes tamaños de sofás, evitando deslizamiento y arrugas\nMEDIDAS DISPONIBLES\n• 1 puesto: 85 (Alto) x 82 (Profundo) x 90 cm (Ancho)\n• 2 puestos: 85 (Alto) x 82 (Profundo) x 140 cm (Ancho)\n• 3 puestos: 85 (Alto) x 82 (Profundo) x 180 cm (Ancho)\nCONTENIDO DE TU COMPRA\nUn protector para sofá de 1, 2 o 3 puestos, según el que elijas\n*Las fundas para los cojines no vienen incluidas.\n*Las fundas no son lisas, son en tela Chenilla elástica\n5 Reseñas\nComentarios de los clientes\n5.0\n5 reseñas\n5 estrella\n5\n4 estrella\n0\n3 estrella\n2 estrella\n1 estrella\nEscriba un comentario\n5 ★★★★★ valoraciones verificadas de clientes | 5 con reseñas detalladas\nAE\nAnabel E.\nHola Estoy interesada en comprar protector de sillas para esta sala por favor me orientas. Son dos sillas pequeñas y la grande.\nNoviShop\nHola Anabel, te voy a compartir nuestro WhatsApp de servicio al cliente http://wa.link/6z5x5y para que puedan solucionar cualquier duda que tengas.\n¿Útil? 3 0\nYS\nYazmin S.\nComo lo adquiero\nUsa nuestro botón \"compra ahora\" para realizar tu pedido.\n¿Útil? 1 0\nA\nAdriana\nBusco atención personalizada para realizar una compra\nSi deseas ver más información, agrega nuestro contacto 317 6629342 para brindarte un servicio al cliente vía WhatsApp y responder tus dudas.\n¿Útil? 4 1\nE\nElena\nCompra verificada\nHola para saber si les aparece mi pedido, quiero confirmar, es que se me apagó el celular pero le alcance a dar comprar\nHola Elena, si deseas ver el trayecto de tu destino, agrega nuestro número 317 6629342 a WhatsApp, y te brindaremos el seguimiento.\n¿Útil? 1 1\nCL\nClaudia L.\nHola Cómo estás Me cuentas cómo tomó La medida de mi sofa Mi contacto 3122295774\nHola Claudia, por favor, agréganos a WhatsApp con nuestro número 317 6629342 para poder responder tus inquietudes.\n¿Útil? 0 1",
+    "title": "Protectores de sofá luxury exclusive + ENVÍO GRATIS",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-2.jpg",
+      "y": 4800,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-3.jpg",
+      "y": 9600,
+      "height": 3556,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "SELECT",
+        "required": false,
+        "type": "select-one"
+      },
+      {
+        "name": "SELECT",
+        "required": false,
+        "type": "select-one"
+      },
+      {
+        "name": "Nombre",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Apellido",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Numero celular",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Departamento",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ciudad",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Dirección",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Nombre de barrio",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Correo electrónico",
+        "required": false,
+        "type": "email"
+      }
+    ],
+    "offers": [
+      "ENVÍO GRATIS",
+      "$99.900",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "Método de envío",
+      "Envío gratis",
+      "Envío prioritario",
+      "$5.000",
+      "Ingrese su dirección de envío",
+      "ATENCIÓN: ingresa tu dirección de envío lo mas completa posibles para garantizar la entrega de tu pedido.",
+      "Suscríbete para recibir notificaciones de nuevos productos y ofertas",
+      "COMPLETA TU COMPRA - $99.900"
+    ],
+    "sections": [
+      "PAGO CONTRA ENTREGA",
+      "Escoge el número de puestos y el color de los protectores 👉",
+      "ENVÍO GRATIS",
+      "$99.900",
+      "1.",
+      "Medida",
+      "1 puesto",
+      "2 de 1 puesto",
+      "1 de 2 puestos",
+      "1 de tres puestos",
+      "Juego (2 de 1 P + 1 de 2 P)",
+      "Juego (2 de 1 P + 1 de 3 P)",
+      "Color",
+      "Caramelo",
+      "Beige",
+      "Blanco leche",
+      "Gris claro",
+      "Gris Oscuro",
+      "Terracota",
+      "Subtotal",
+      "Envío",
+      "Gratis",
+      "Total",
+      "Método de envío",
+      "Envío gratis",
+      "Envío prioritario"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 7,
+      "section": "TRANSFORMA TU SALA EN UN ESPACIO DE ELEGANCIA Y CONFORT CON NUESTROS EXCLUSIVOS PROTECTORES DE SOFÁ.",
+      "shown": true,
+      "sources": [
+        "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGU4c295cGs3bmMzN2wzajBremtiaHBnNmEzOXFyY3FlZHQ4aHZjYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HhpV4xiXaycGhUj4bz/giphy.gif"
+      ],
+      "type": "gif",
+      "y": 1964,
+      "file": "gif-01.gif"
+    },
+    {
+      "alt": "",
+      "index": 15,
+      "section": "BENEFICIOS Y CARACTERISTICAS DE LA CHENILLA:",
+      "shown": true,
+      "sources": [
+        "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW94bGxoeWVyczVuMXozc3podWh1b3YzMDUxNjkwbThvMDJ2aHVzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xQQTb6nW0b7fMdzfYO/giphy.gif"
+      ],
+      "type": "gif",
+      "y": 6184,
+      "file": "gif-02.gif"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 11691,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "COMPRA AHORA Paga en casa",
+        "y": 474
+      }
+    ]
+  }
+}

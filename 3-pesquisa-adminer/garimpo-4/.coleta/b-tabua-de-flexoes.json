@@ -1,0 +1,691 @@
+{
+  "target": {
+    "slug": "tabua-de-flexoes",
+    "label": "Tabla TitanPush™ con 2 Bandas Elásticas + Accesorios + Ebook GRATIS 🎁:",
+    "admin": "https://app.adminer.pro/users/me/products/6b09f2e91bcc590001cb2480",
+    "sales": "https://bonarellis.com/products/titanpush-fb",
+    "lastAd": "https://bonarellis.com/products/titanpush-fb",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Tabla-Flexiones/C01-Prancha-ebook-e-preco.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b09f2a76251c40550ef48e7",
+        "kind": ".jpg",
+        "obs": "**Observação.** Fundo escuro, efeitos laranja e headline **EBOOK GRATIS**. Tabuleiro, alças, faixas e acessórios em composição central. Preço anunciado de $189.900 por **$109.900**. Ícones de estabilidade, portabilidade e treinamento. Sem CTA explícito. **Hipótese de adaptação.** **Oferta de kit completo:** demonstrar componentes e funcionalidades, evitando promessas de transformação corporal não comprovadas.",
+        "id": "C01",
+        "advertiser": "Bonarellis",
+        "reuse": 1,
+        "days": 25
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Tabla-Flexiones/C02-Componentes-ebook-e-preco.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0bc297dc4cbc195ddf84e8",
+        "kind": ".jpg",
+        "obs": "**Observação.** Mesma estrutura de kit e oferta, em fundo branco e tratamento verde. Produto, ebook, componentes e preço de **$109.900** legíveis. Sem CTA imperativo identificado. **Hipótese de adaptação.** **Variação de apresentação visual:** avaliar clareza e hierarquia, mantendo a mesma oferta e os mesmos componentes.",
+        "id": "C02",
+        "advertiser": "Bonarellis",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Tabla-Flexiones/C03-Esquete-unboxing-e-flexao.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0bc2973def7f7b334471af",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** homem musculoso e mulher em corredor/elevador. **5s:** diálogo representado nas legendas. **16s:** tabuleiro no chão com acessórios. **26s:** encaixe das alças, texto de 50% de desconto e envio grátis. **Final:** card genérico de ofertas limitadas, envio grátis e pagamento em casa. **Hipótese de adaptação.** **Gancho de curiosidade narrativa.** A revelação do produto demora; a aparência do ator não prova resultado físico. A oferta de 50% também precisa ser reconciliada com os preços dos estáticos.",
+        "id": "C03",
+        "advertiser": "Bonarellis",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Tabla-Flexiones/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "20",
+    "creatives": "20",
+    "grid": [
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc297dc4cbc195ddf84e8"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · ⭐⭐⭐⭐⭐ 4.9/5 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2973def7f7b334471af"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · 🎁 hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2971e77a8a1ab8e75b8"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc297ad66123230948131"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · ⭐⭐⭐⭐⭐ 4.9/5 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc297a42319a0d5359a6f"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc297e03f9725dbbc658d"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · 🎁 hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc29701d6ea42f6816110"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc297715a846eb1ed77d0"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09f2a76251c40550ef48e7"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09f2a7b0cc05e63218997d"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09f2a7a42319a0d53360fb"
+      },
+      {
+        "advertiser": "Bonarellis",
+        "desc": "Bonarellis · bonarellis.com · ver mais ... · Hoy e-book gratis · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09f2a7b74e18c815fda95d"
+      }
+    ],
+    "sales": "https://bonarellis.com/products/titanpush-fb",
+    "seven": "Aumentou 400%",
+    "title": "Tabla TitanPush™ con 2 Bandas Elásticas + Accesorios + Ebook GRATIS 🎁: “Alimentación para lograr definición muscular visible”"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/tabua-de-flexoes-bonarellis",
+  "url": "https://bonarellis.com/products/titanpush-fb",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "Bonarellis",
+        "index": 1,
+        "priority": 0,
+        "section": "💪 Una tabla, todo el cuerpo",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=500",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=50",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=100",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=150",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=200",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=250",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=300",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titre_109.png?v=1783250213&width=400"
+        ],
+        "type": "candidate",
+        "y": 2740
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=713",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=1946",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=246",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=493",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=600",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=823",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=990",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=1100",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=1206",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=1346",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=1426",
+          "https://bonarellis.com/cdn/shop/files/9998207326119093-6e8a2c5c-251a-43d8-a91e-892188bf6cc6-image_task_01M5HV16TAHJ7YGEJV3P062K9S_0.webp?v=1792673908&width=1646"
+        ],
+        "type": "candidate",
+        "y": 157
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=713",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=1946",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=246",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=493",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=600",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=823",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=990",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=1100",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=1206",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=1346",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=1426",
+          "https://bonarellis.com/cdn/shop/files/9998207326191516-7a939415-5a4b-4657-8388-9f572b9a609c-image_task_01M5HTZ033GSDY9D1770EDAYCQ_0.webp?v=1792673908&width=1646"
+        ],
+        "type": "candidate",
+        "y": 157
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=713",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=1946",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=246",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=493",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=600",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=823",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=990",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=1100",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=1206",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=1346",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=1426",
+          "https://bonarellis.com/cdn/shop/files/9998207326226653-1d2c3047-076f-48ad-adb1-4e7184c0f568-image_task_01M5HTXXS25VMJV9FD218R463H_0.webp?v=1792673908&width=1646"
+        ],
+        "type": "candidate",
+        "y": 157
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=1946",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=246",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=493",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=600",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=713",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=823",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=990",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=1100",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=1206",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=1346",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=1426",
+          "https://bonarellis.com/cdn/shop/files/9998207326323921-6673c334-9162-405f-a0ee-13decb9d741a-image_task_01M5HTTYSE6C5R9DZ43G11HW1S_0-1.webp?v=1792673908&width=1646"
+        ],
+        "type": "candidate",
+        "y": 157
+      },
+      {
+        "alt": "",
+        "index": 26,
+        "priority": 0,
+        "section": "Después",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207325832465-e9aa75ec-de92-4cf5-8952-e8c49d5be1b9-image_task_01M5HV9YN8QYASS34FZEC3HVHR_0.webp?v=1792674216&width=832",
+          "https://bonarellis.com/cdn/shop/files/9998207325832465-e9aa75ec-de92-4cf5-8952-e8c49d5be1b9-image_task_01M5HV9YN8QYASS34FZEC3HVHR_0.webp?v=1792674216&width=1000",
+          "https://bonarellis.com/cdn/shop/files/9998207325832465-e9aa75ec-de92-4cf5-8952-e8c49d5be1b9-image_task_01M5HV9YN8QYASS34FZEC3HVHR_0.webp?v=1792674216&width=352",
+          "https://bonarellis.com/cdn/shop/files/9998207325832465-e9aa75ec-de92-4cf5-8952-e8c49d5be1b9-image_task_01M5HV9YN8QYASS34FZEC3HVHR_0.webp?v=1792674216&width=450"
+        ],
+        "type": "candidate",
+        "y": 1970
+      },
+      {
+        "alt": "",
+        "index": 27,
+        "priority": 0,
+        "section": "Después",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=832",
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=1000",
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=352",
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=450"
+        ],
+        "type": "candidate",
+        "y": 1970
+      },
+      {
+        "alt": "",
+        "index": 28,
+        "priority": 0,
+        "section": "Después",
+        "shown": false,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=832",
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=1000",
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=352",
+          "https://bonarellis.com/cdn/shop/files/9998207325845430-ae158e3d-ba4e-4be2-822a-63a628b459e1-image_task_01M5HV9HZXEM3MCSMRQ288XYTN_0.webp?v=1792674216&width=450"
+        ],
+        "type": "candidate",
+        "y": 1970
+      },
+      {
+        "alt": "",
+        "index": 29,
+        "priority": 0,
+        "section": "Después",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207245142438-a3def798-0e40-47b6-9ea5-5a3208e6cc25-image_task_01M5M88DGDMWK7R2E2ZWZCD2M6_0.webp?v=1792754895&width=535",
+          "https://bonarellis.com/cdn/shop/files/9998207245142438-a3def798-0e40-47b6-9ea5-5a3208e6cc25-image_task_01M5M88DGDMWK7R2E2ZWZCD2M6_0.webp?v=1792754895&width=1500",
+          "https://bonarellis.com/cdn/shop/files/9998207245142438-a3def798-0e40-47b6-9ea5-5a3208e6cc25-image_task_01M5M88DGDMWK7R2E2ZWZCD2M6_0.webp?v=1792754895&width=165",
+          "https://bonarellis.com/cdn/shop/files/9998207245142438-a3def798-0e40-47b6-9ea5-5a3208e6cc25-image_task_01M5M88DGDMWK7R2E2ZWZCD2M6_0.webp?v=1792754895&width=360",
+          "https://bonarellis.com/cdn/shop/files/9998207245142438-a3def798-0e40-47b6-9ea5-5a3208e6cc25-image_task_01M5M88DGDMWK7R2E2ZWZCD2M6_0.webp?v=1792754895&width=750",
+          "https://bonarellis.com/cdn/shop/files/9998207245142438-a3def798-0e40-47b6-9ea5-5a3208e6cc25-image_task_01M5M88DGDMWK7R2E2ZWZCD2M6_0.webp?v=1792754895&width=1070"
+        ],
+        "type": "candidate",
+        "y": 2398
+      },
+      {
+        "alt": "",
+        "index": 30,
+        "priority": 0,
+        "section": "💪 Una tabla, todo el cuerpo",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/9998207325786089-4457840c-fb2f-4a06-95a1-2914a2d27312-image_task_01M5HVBC0Q963K4XGF0QHY2Q63_0.webp?v=1792674270&width=535",
+          "https://bonarellis.com/cdn/shop/files/9998207325786089-4457840c-fb2f-4a06-95a1-2914a2d27312-image_task_01M5HVBC0Q963K4XGF0QHY2Q63_0.webp?v=1792674270&width=1500",
+          "https://bonarellis.com/cdn/shop/files/9998207325786089-4457840c-fb2f-4a06-95a1-2914a2d27312-image_task_01M5HVBC0Q963K4XGF0QHY2Q63_0.webp?v=1792674270&width=165",
+          "https://bonarellis.com/cdn/shop/files/9998207325786089-4457840c-fb2f-4a06-95a1-2914a2d27312-image_task_01M5HVBC0Q963K4XGF0QHY2Q63_0.webp?v=1792674270&width=360",
+          "https://bonarellis.com/cdn/shop/files/9998207325786089-4457840c-fb2f-4a06-95a1-2914a2d27312-image_task_01M5HVBC0Q963K4XGF0QHY2Q63_0.webp?v=1792674270&width=750",
+          "https://bonarellis.com/cdn/shop/files/9998207325786089-4457840c-fb2f-4a06-95a1-2914a2d27312-image_task_01M5HVBC0Q963K4XGF0QHY2Q63_0.webp?v=1792674270&width=1070"
+        ],
+        "type": "candidate",
+        "y": 3181
+      },
+      {
+        "alt": "",
+        "index": 32,
+        "priority": 0,
+        "section": "Testimonios",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_214909.png?v=1791921303&width=1420",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_214909.png?v=1791921303&width=275",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_214909.png?v=1791921303&width=550",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_214909.png?v=1791921303&width=710"
+        ],
+        "type": "candidate",
+        "y": 4802
+      },
+      {
+        "alt": "",
+        "index": 34,
+        "priority": 0,
+        "section": "Testimonios",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_215437.png?v=1791921303&width=1420",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_215437.png?v=1791921303&width=275",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_215437.png?v=1791921303&width=550",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_215437.png?v=1791921303&width=710"
+        ],
+        "type": "candidate",
+        "y": 4802
+      },
+      {
+        "alt": "",
+        "index": 36,
+        "priority": 0,
+        "section": "Testimonios",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_220830.png?v=1791922149&width=1420",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_220830.png?v=1791922149&width=275",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_220830.png?v=1791922149&width=550",
+          "https://bonarellis.com/cdn/shop/files/Capture_d_ecran_2026-10-13_220830.png?v=1791922149&width=710"
+        ],
+        "type": "candidate",
+        "y": 4802
+      },
+      {
+        "alt": "",
+        "index": 38,
+        "priority": 0,
+        "section": "Manuel Rodríguez",
+        "shown": true,
+        "sources": [
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titdre_109.png?v=1783250342&width=240",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titdre_109.png?v=1783250342&width=760",
+          "https://bonarellis.com/cdn/shop/files/Design_sans_titdre_109.png?v=1783250342&width=120"
+        ],
+        "type": "candidate",
+        "y": 5628
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "TitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.",
+        "y": 647
+      },
+      {
+        "tag": "H2",
+        "text": "Compra hoy, recíbelo en 2 a 5 días",
+        "y": 1279
+      },
+      {
+        "tag": "H2",
+        "text": "Garantía total de satisfacción",
+        "y": 1330
+      },
+      {
+        "tag": "H2",
+        "text": "\"De cero a músculo visible \"🔥",
+        "y": 1668
+      },
+      {
+        "tag": "H3",
+        "text": "Antes",
+        "y": 1970
+      },
+      {
+        "tag": "H3",
+        "text": "Después",
+        "y": 1970
+      },
+      {
+        "tag": "H2",
+        "text": "💪 Una tabla, todo el cuerpo",
+        "y": 2817
+      },
+      {
+        "tag": "H2",
+        "text": "🎨 Tu color, tu músculo",
+        "y": 3599
+      },
+      {
+        "tag": "H2",
+        "text": "¿Por qué TitanPush™ es la Mejor Opción?",
+        "y": 3997
+      },
+      {
+        "tag": "H3",
+        "text": "Mejor precio",
+        "y": 4434
+      },
+      {
+        "tag": "H3",
+        "text": "Fácil de guardar",
+        "y": 4479
+      },
+      {
+        "tag": "H3",
+        "text": "Cuerpo completo",
+        "y": 4546
+      },
+      {
+        "tag": "H3",
+        "text": "Ebook incluido",
+        "y": 4614
+      },
+      {
+        "tag": "H2",
+        "text": "Testimonios",
+        "y": 4733
+      },
+      {
+        "tag": "H3",
+        "text": "Daniela Torres",
+        "y": 5221
+      },
+      {
+        "tag": "H3",
+        "text": "José Castillo",
+        "y": 5221
+      },
+      {
+        "tag": "H3",
+        "text": "Manuel Rodríguez",
+        "y": 5221
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "¡COMPRA Y PAGA AL RECIBIR! ENVÍO GRATIS",
+        "y": 938
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(0, 38, 39, 0.9)",
+    "h": 6424,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "TitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.",
+          "Compra hoy, recíbelo en 2 a 5 días",
+          "Garantía total de satisfacción"
+        ],
+        "height": 1411,
+        "lines": [
+          "Skip to product information",
+          "4.9 (721 reseñas)",
+          "TitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.",
+          "$184,900",
+          "$109,900",
+          "AHORRAS 40%",
+          "6 personas están mirando esto.",
+          "Adiós mensualidad del gym.",
+          "Llévalo a todas partes.",
+          "Despierta tu músculo dormido.",
+          "E-book Premium GRATIS (Solo Diciembre.)",
+          "¡COMPRA Y PAGA AL RECIBIR!",
+          "ENVÍO GRATIS",
+          "Garantía de 90 días",
+          "Pago 100% Seguro"
+        ],
+        "role": "shopify-section-template--26709166162207__main",
+        "y": 144
+      },
+      {
+        "heading": [
+          "TitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.",
+          "Compra hoy, recíbelo en 2 a 5 días",
+          "Garantía total de satisfacción"
+        ],
+        "height": 1411,
+        "lines": [
+          "Skip to product information",
+          "4.9 (721 reseñas)",
+          "TitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.",
+          "$184,900",
+          "$109,900",
+          "AHORRAS 40%",
+          "6 personas están mirando esto.",
+          "Adiós mensualidad del gym.",
+          "Llévalo a todas partes.",
+          "Despierta tu músculo dormido.",
+          "E-book Premium GRATIS (Solo Diciembre.)",
+          "¡COMPRA Y PAGA AL RECIBIR!",
+          "ENVÍO GRATIS",
+          "Garantía de 90 días",
+          "Pago 100% Seguro"
+        ],
+        "role": "MainProduct-template--26709166162207__main",
+        "y": 144
+      },
+      {
+        "heading": [
+          "\"De cero a músculo visible \"🔥",
+          "Antes",
+          "Después"
+        ],
+        "height": 730,
+        "lines": [
+          "\"De cero a músculo visible \"🔥",
+          "Nadie nace marcado. Como todo en la vida, no hay secreto: es trabajo y constancia. Todo empieza con el primer día. Y el tiempo no sobra: nadie quiere perderlo en viajes al gym ni esperando una máquina libre. Por eso TitanPush™ es liviano y lo usas en tu casa o donde quieras.",
+          "Antes",
+          "Después"
+        ],
+        "role": "shopify-section-template--26709166162207__1dec15b6-e51f-4064-b412-acf7a98422ef",
+        "y": 1641
+      },
+      {
+        "heading": [
+          "💪 Una tabla, todo el cuerpo",
+          "🎨 Tu color, tu músculo"
+        ],
+        "height": 1518,
+        "lines": [
+          "BONARELLIS",
+          "💪 Una tabla, todo el cuerpo",
+          "Nadie dijo que solo era para flexiones.",
+          "Las bandas elásticas despiertan lo que otros ejercicios no alcanzan.",
+          "Trabaja pecho, brazos, hombros, espalda y abdomen.",
+          "Todo con un solo kit, en tu casa o donde quieras.",
+          "Un solo producto. Todo el cuerpo.",
+          "BONARELLIS",
+          "🎨 Tu color, tu músculo",
+          "¿No sabes por dónde empezar?",
+          "Los colores lo hacen por ti.",
+          "Cada color de la tabla trabaja una zona distinta.",
+          "Elige el color, elige el músculo, y entrena."
+        ],
+        "role": "shopify-section-template--26709166162207__multirow_yhLkrP",
+        "y": 2371
+      },
+      {
+        "heading": [
+          "¿Por qué TitanPush™ es la Mejor Opción?",
+          "Mejor precio",
+          "Fácil de guardar",
+          "Cuerpo completo",
+          "Ebook incluido"
+        ],
+        "height": 706,
+        "lines": [
+          "¿Por qué TitanPush™ es la Mejor Opción?",
+          "Porque te da todo lo que buscas en un solo kit: resistencia que crece contigo, colores que te dicen qué músculo trabajar y un diseño liviano que llevas a cualquier parte. Con las bandas elásticas logras un trabajo muscular completo: pecho, brazos, hombros, espalda y abdomen. Y si lo sumas al ebook de alimentación, tienes el sistema completo para entrenar y definirte. Sin mensualidad de gym, sin viajes, sin filas.",
+          "Otras Marcas",
+          "Mejor precio",
+          "Fácil de guardar",
+          "Cuerpo completo",
+          "Ebook incluido"
+        ],
+        "role": "shopify-section-template--26709166162207__comparison_table_nkmqcf",
+        "y": 3970
+      },
+      {
+        "heading": [
+          "Testimonios",
+          "Daniela Torres",
+          "José Castillo",
+          "Manuel Rodríguez"
+        ],
+        "height": 868,
+        "lines": [
+          "Testimonios",
+          "★★★★★",
+          "Daniela Torres",
+          "Ocupa muy poquito espacio, se guarda fácil debajo de la cama y el trabajo con las bandas se siente igual o mejor que una máquina. Realmente vale cada peso que cuesta.",
+          "Barranquilla, Colombia",
+          "★★★★★",
+          "José Castillo",
+          "Compré esta tabla hace 2 meses y no puedo estar más feliz. Ya no pierdo tiempo ni plata yendo al gimnasio, entreno 30 minutos en la sala y listo. El material es súper resistente y las bandas le dan la fuerza precisa para marcar el pecho. Lo recomiendo !",
+          "Bogotá, Colombia",
+          "★★★★★",
+          "Manuel Rodríguez",
+          "Trabajo todo el día desde la casa y no me daba tiempo de ir al gym; ahora saco mi rutina diaria sin excusas ni pagar mensualidades. La tabla no se resbala y se siente de muy buena calidad. Un 10 de 10",
+          "Cali, Colombia",
+          "1",
+          "/"
+        ],
+        "role": "shopify-section-template--26709166162207__testimonials_GLP83V",
+        "y": 4706
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Skip to product information\n4.9 (721 reseñas)\nTitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.\n$184,900\n$109,900\nAHORRAS 40%\n6 personas están mirando esto.\nAdiós mensualidad del gym.\nLlévalo a todas partes.\nDespierta tu músculo dormido.\nE-book Premium GRATIS (Solo Diciembre.)\n¡COMPRA Y PAGA AL RECIBIR!\nENVÍO GRATIS\nGarantía de 90 días\nPago 100% Seguro\nEnvío Gratis\nAVISO: Pocas unidades en stock\nRecíbelo entre 22. Diciembre y 25. Diciembre.\nCompra hoy, recíbelo en 2 a 5 días\nGarantía total de satisfacción\nSinceramente el ebook de alimentación que regalan vale oro. Combinar la rutina con la comida fue la clave para que se me notara el cambio.\nVicente Fuentes\n★★★★★\nLlegó rápido a Cali y pago contra entrega. No ocupa espacio, se guarda debajo de la cama y el entrenamiento es completísimo. La mejor compra.\nMaría González\nLo mejor del kit son los elásticos. Te permiten hacer un entrenamiento de cuerpo entero en la casa: remos para la espalda, vuelos de hombro y curl de bíceps con súper buena tensión.\nEsteban Morales\nEnvío GRATIS a toda Colombia 🇨🇴\nPagás al recibir, 100% SEGURO!\n\"De cero a músculo visible \"🔥\nNadie nace marcado. Como todo en la vida, no hay secreto: es trabajo y constancia. Todo empieza con el primer día. Y el tiempo no sobra: nadie quiere perderlo en viajes al gym ni esperando una máquina libre. Por eso TitanPush™ es liviano y lo usas en tu casa o donde quieras.\nAntes\nDespués\nBONARELLIS\n💪 Una tabla, todo el cuerpo\nNadie dijo que solo era para flexiones.\nLas bandas elásticas despiertan lo que otros ejercicios no alcanzan.\nTrabaja pecho, brazos, hombros, espalda y abdomen.\nTodo con un solo kit, en tu casa o donde quieras.\nUn solo producto. Todo el cuerpo.\n🎨 Tu color, tu músculo\n¿No sabes por dónde empezar?\nLos colores lo hacen por ti.\nCada color de la tabla trabaja una zona distinta.\nElige el color, elige el músculo, y entrena.\n¿Por qué TitanPush™ es la Mejor Opción?\nPorque te da todo lo que buscas en un solo kit: resistencia que crece contigo, colores que te dicen qué músculo trabajar y un diseño liviano que llevas a cualquier parte. Con las bandas elásticas logras un trabajo muscular completo: pecho, brazos, hombros, espalda y abdomen. Y si lo sumas al ebook de alimentación, tienes el sistema completo para entrenar y definirte. Sin mensualidad de gym, sin viajes, sin filas.\nOtras Marcas\nMejor precio\nFácil de guardar\nCuerpo completo\nEbook incluido\nTestimonios\nDaniela Torres\nOcupa muy poquito espacio, se guarda fácil debajo de la cama y el trabajo con las bandas se siente igual o mejor que una máquina. Realmente vale cada peso que cuesta.\nBarranquilla, Colombia\nJosé Castillo\nCompré esta tabla hace 2 meses y no puedo estar más feliz. Ya no pierdo tiempo ni plata yendo al gimnasio, entreno 30 minutos en la sala y listo. El material es súper resistente y las bandas le dan la fuerza precisa para marcar el pecho. Lo recomiendo !\nBogotá, Colombia\nManuel Rodríguez\nTrabajo todo el día desde la casa y no me daba tiempo de ir al gym; ahora saco mi rutina diaria sin excusas ni pagar mensualidades. La tabla no se resbala y se siente de muy buena calidad. Un 10 de 10\nCali, Colombia\n1\n/\nof\n3",
+    "title": "TitanPush™ - Tabla Push Up con Bandas Elásticas + Accesorios.",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 6424,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Search",
+        "required": false,
+        "type": "search"
+      }
+    ],
+    "offers": [],
+    "sections": [],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 5045,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "¡COMPRA Y PAGA AL RECIBIR! ENVÍO GRATIS",
+        "y": 503
+      }
+    ]
+  }
+}

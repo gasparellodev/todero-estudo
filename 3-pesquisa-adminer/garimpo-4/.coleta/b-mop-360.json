@@ -1,0 +1,327 @@
+{
+  "target": {
+    "slug": "mop-360",
+    "label": "Mop autoescorrível",
+    "admin": "https://app.adminer.pro/users/me/products/670c0e5f4a562120dfa7286c",
+    "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+    "lastAd": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/03-Lavandería y orden/Mop autoescorrível/C01-50-de-descuento-y-compra-ahora-y-pagas-en-casa-u.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0920f073cf4a989bc12c9b",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Fundo preto com balde, mop giratório e três refis anunciados como gratuitos. Preço de $159.000 riscado por **$79.900**, selo de 50% OFF e endereço do site. **Hipótese.** **C2:** oferta centrada no conjunto completo. Demonstrar centrifugação e conferir quantidade efetivamente entregue.",
+        "id": "C01",
+        "advertiser": "TECNONNEK",
+        "reuse": 1,
+        "days": 38
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/03-Lavandería y orden/Mop autoescorrível/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "7",
+    "creatives": "5",
+    "grid": [
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920f073cf4a989bc12c9b"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920f06251c40550ed35ff"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920f02ae6324082535cdb"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · {{product.description}} · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920f0b0cc05e632168b78"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0920f0413846dac77ff430"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · Trapero grande 360 mas mopas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6498fd3e1b579b926d24df"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5caf02a6591cbaae94e2ef"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5937658c52adf7ee82a900"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a50280946a8a73070a6c0d5"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · 📢 ultimas · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 3,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a50280923b454c84c42e3b9"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · Envio gratis 🚚🚚🚚 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a98059ff4789d3dc953a77e"
+      },
+      {
+        "advertiser": "TECNONNEK",
+        "desc": "TECNONNEK · tecnonnek.com · ver mais ... · Trapero grande premiummas 3 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5028097783f9f835dd4ec5"
+      }
+    ],
+    "sales": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+    "seven": "Diminuiu 47%",
+    "title": "Trapero autoescurrible 360°"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/mop-360-tecnonnek",
+  "url": "https://tecnonnek.com/products/trapero-autoescurrible-360",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 0,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/032b27cf-d9b8-44e6-847c-ea0cc8b6648e.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/032b27cf-d9b8-44e6-847c-ea0cc8b6648e.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/032b27cf-d9b8-44e6-847c-ea0cc8b6648e.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 82
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/bb195b05-d833-4241-808e-0f5dfb3af43c.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/bb195b05-d833-4241-808e-0f5dfb3af43c.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/bb195b05-d833-4241-808e-0f5dfb3af43c.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 966
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/7f5696e0-3c7a-40e0-b5bc-527aed47e9ee.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/7f5696e0-3c7a-40e0-b5bc-527aed47e9ee.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/7f5696e0-3c7a-40e0-b5bc-527aed47e9ee.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 1701
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/67f95a5f-afae-4ac5-9b56-9614cca68842.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/67f95a5f-afae-4ac5-9b56-9614cca68842.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/67f95a5f-afae-4ac5-9b56-9614cca68842.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 3173
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/c93c1186-6dfd-409f-9853-0aeb6d36eea0.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/c93c1186-6dfd-409f-9853-0aeb6d36eea0.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/c93c1186-6dfd-409f-9853-0aeb6d36eea0.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 3907
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/0d39977b-e7f9-42d8-a41b-98183c51d71e.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/0d39977b-e7f9-42d8-a41b-98183c51d71e.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/0d39977b-e7f9-42d8-a41b-98183c51d71e.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 4643
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/7321699a-4668-498e-9871-cb11b01b42cb.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/7321699a-4668-498e-9871-cb11b01b42cb.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/7321699a-4668-498e-9871-cb11b01b42cb.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 5377
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/0f51d4d4-7ac9-4618-95a7-4ce0b4ca9763.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/0f51d4d4-7ac9-4618-95a7-4ce0b4ca9763.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/0f51d4d4-7ac9-4618-95a7-4ce0b4ca9763.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 6112
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/cde41109-33cc-497c-815d-30a9aafcd87d.png?width=480",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/cde41109-33cc-497c-815d-30a9aafcd87d.png",
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/cde41109-33cc-497c-815d-30a9aafcd87d.png?width=1024"
+        ],
+        "type": "candidate",
+        "y": 6847
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [],
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "PAGAR CON TARJETA O NEQUI",
+        "y": 834
+      },
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "PAGAR EN CASA",
+        "y": 893
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(18, 18, 18, 0.75)",
+    "h": 7613,
+    "media": [
+      {
+        "alt": "",
+        "index": 3,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/giphy_31_7c65e616-ff29-4aff-82f0-e35dd5373d78.gif"
+        ],
+        "type": "gif",
+        "y": 2437
+      }
+    ],
+    "sections": [],
+    "tags": [
+      [
+        "",
+        "_rsi-buy-now-button-app-block-hook",
+        false
+      ]
+    ],
+    "text": "PAGAR CON TARJETA O NEQUI\nPAGAR EN CASA",
+    "title": "TRAPERO CON BALDE 360 GRANDE EXCLUSIVO + 3 MOPA DE REGALO 🚚 ¡ENVÍO GRA – TECNONNEK OFICIAL",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 7613,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 3,
+      "section": "Topo ou galeria",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0631/2037/5908/files/giphy_31_7c65e616-ff29-4aff-82f0-e35dd5373d78.gif"
+      ],
+      "type": "gif",
+      "y": 2437,
+      "file": "animacao-01.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 9198,
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "PAGAR CON TARJETA O NEQUI",
+        "y": 1042
+      },
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "PAGAR EN CASA",
+        "y": 1108
+      }
+    ]
+  }
+}

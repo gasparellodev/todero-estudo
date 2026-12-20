@@ -1,0 +1,528 @@
+{
+  "target": {
+    "slug": "estante-com-ventosas",
+    "label": "Estante com ventosas",
+    "admin": "https://app.adminer.pro/users/me/products/6b0138ec1250470001cc7278",
+    "sales": "https://mercadify.com/products/organizador-bano-estante-con-ventosas",
+    "lastAd": "https://mercadify.com/products/organizador-bano-estante-con-ventosas",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Estante com ventosas/C01-envio-gratis-paga-en-casa.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0a712fbb994e698f625bcb",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **31,6 s.** 0s: banheiro e chamada de aproveitamento da parede. 4s: estante instalada. 12s: acionamento da ventosa. 20s: organização de cosméticos e toalhas. 31s: CTA de compra, frete grátis e pagamento em casa. Sem preço identificado. **Hipótese.** **G2:** transformação de parede vazia em espaço útil. Demonstrar instalação e sustentação de carga real.",
+        "id": "C01",
+        "advertiser": "Mercadify",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Estante com ventosas/C02-envio-gratis-paga-en-casa-vacurack-estante-o.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0bc26a18c03f2596b7807b",
+        "kind": ".jpg",
+        "obs": "**Evidência.** **Estático.** Estante metálica instalada, com cosméticos e acessórios. Hierarquia: problema de desorganização, fixação por ventosas, drenagem e ganchos. CTA de compra destacado. Sem preço. Copy utiliza voseo. **Hipótese.** Estrutura problema → produto ambientado → três funcionalidades → ação. Adaptar linguagem ao espanhol colombiano.",
+        "id": "C02",
+        "advertiser": "Mercadify",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Estante com ventosas/C03-envio-gratis-paga-en-casa.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0bc26af3f131b2f191eee6",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **28,5 s.** 0s: mulher limpa a parede com alerta para verificar a superfície antes da compra. 4s: fixação. 11–18s: produtos organizados sobre a estante. 25–28s: apresentadora exibe o produto e CTA de compra, frete grátis e pagamento em casa. Sem preço. **Hipótese.** **G1:** quebra de expectativa pela restrição de compatibilidade. Transformar uma possível objeção em demonstração honesta, esclarecendo superfícies adequadas na página.",
+        "id": "C03",
+        "advertiser": "Mercadify",
+        "reuse": 1,
+        "days": 3
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Estante com ventosas/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "14",
+    "creatives": "14",
+    "grid": [
+      {
+        "advertiser": "Mercadify",
+        "desc": "Mercadify · mercadify.com · ver mais ... · Vacurack™ – estante · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26aca5a942d63c193ae"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "Mercadify · mercadify.com · ver mais ... · Vacurack™ – estante · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26a18c03f2596b7807b"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "Mercadify · mercadify.com · ver mais ... · Vacurack™ – estante · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26aa42319a0d53599aa"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "Mercadify · mercadify.com · ver mais ... · Vacurack™ – estante · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26af3f131b2f191eee8"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "2 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0a712fbb994e698f625bcb"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26a715a846eb1ed76ff"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "Mercadify · mercadify.com · ver mais ... · Vacurack™ – estante · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26afa3d4a9866d34168"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26a5a30abbaeb39fbda"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26aa42319a0d53599ac"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc26af3f131b2f191eee6"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b07cdc2cc40647782e93006"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b07cdc34a56193e73dffeb0"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b07cdc2b71fce3a392ba049"
+      },
+      {
+        "advertiser": "Mercadify",
+        "desc": "3 dias · Mercadify · mercadify.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b07cdc2f06fdf4fdf350895"
+      }
+    ],
+    "sales": "https://mercadify.com/products/organizador-bano-estante-con-ventosas",
+    "seven": "Aumentou 180%",
+    "title": "VacuRack™ - Estante de baño en aluminio con 2 ventosas al vacío"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/estante-com-ventosas-mercadify",
+  "url": "https://mercadify.com/products/organizador-bano-estante-con-ventosas",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/hero_27d8475c-dfb3-460f-a231-5c07a66cd4f9.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/hero_27d8475c-dfb3-460f-a231-5c07a66cd4f9.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/hero_27d8475c-dfb3-460f-a231-5c07a66cd4f9.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 0
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/nueva_landing_vacurack.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/nueva_landing_vacurack.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/nueva_landing_vacurack.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 1061
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/nueva_landing_vacurack_1.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/nueva_landing_vacurack_1.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/nueva_landing_vacurack_1.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 1579
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/4_6e95ac74-b6f2-4551-acb5-e89f34413a7a.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/4_6e95ac74-b6f2-4551-acb5-e89f34413a7a.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/4_6e95ac74-b6f2-4551-acb5-e89f34413a7a.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 2096
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/6_7f1e4ac3-0622-4c8c-b0df-75be38fa7e2e.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/6_7f1e4ac3-0622-4c8c-b0df-75be38fa7e2e.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/6_7f1e4ac3-0622-4c8c-b0df-75be38fa7e2e.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 2744
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/5_79ac475c-85d2-4531-9d76-4d6e25e584f9.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/5_79ac475c-85d2-4531-9d76-4d6e25e584f9.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/5_79ac475c-85d2-4531-9d76-4d6e25e584f9.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 3261
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/7_24a77acb-29b6-44a1-a29b-7b20a6926e1c.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/7_24a77acb-29b6-44a1-a29b-7b20a6926e1c.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/7_24a77acb-29b6-44a1-a29b-7b20a6926e1c.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 3779
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/8_eaafc57d-53aa-479b-a0c4-ba8bdecc13c3.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/8_eaafc57d-53aa-479b-a0c4-ba8bdecc13c3.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/8_eaafc57d-53aa-479b-a0c4-ba8bdecc13c3.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 4426
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/1_1_0e0afb75-6318-4b6a-8183-9efbb914f0cb.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/1_1_0e0afb75-6318-4b6a-8183-9efbb914f0cb.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/1_1_0e0afb75-6318-4b6a-8183-9efbb914f0cb.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 4943
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/2_1_66952328-955a-4f58-874d-3e669f91f9a1.webp?width=480",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/2_1_66952328-955a-4f58-874d-3e669f91f9a1.webp",
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/2_1_66952328-955a-4f58-874d-3e669f91f9a1.webp?width=1024"
+        ],
+        "type": "candidate",
+        "y": 4943
+      },
+      {
+        "alt": "",
+        "index": 12,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://mercadify.com/cdn/shop/files/MFY_logo_en_blanco.png?v=1721943591&width=400",
+          "https://mercadify.com/cdn/shop/files/MFY_logo_en_blanco.png?v=1721943591&width=200"
+        ],
+        "type": "candidate",
+        "y": 5785
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [],
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "🛒 PIDE Y PAGA EN CASA 🔥",
+        "y": 580
+      },
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "🛒 PIDE Y PAGA EN CASA 🔥",
+        "y": 2676
+      },
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "🛒 PIDE Y PAGA EN CASA 🔥",
+        "y": 4358
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(3, 11, 23, 0.75)",
+    "h": 6632,
+    "media": [
+      {
+        "alt": "",
+        "index": 2,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/gifs_lg_1_dc3a5b85-a85b-4fbb-84d3-80a55f2ff4b2.gif"
+        ],
+        "type": "gif",
+        "y": 647
+      }
+    ],
+    "sections": [
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 0
+      },
+      {
+        "heading": [],
+        "height": 130,
+        "lines": [
+          "$99,900 COP",
+          "$149,900 COP",
+          "🛒 PIDE Y PAGA EN CASA 🔥"
+        ],
+        "role": "SECTION",
+        "y": 518
+      },
+      {
+        "heading": [],
+        "height": 414,
+        "lines": [],
+        "role": "SECTION",
+        "y": 647
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 1061
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 1579
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 2096
+      },
+      {
+        "heading": [],
+        "height": 130,
+        "lines": [
+          "$99,900 COP",
+          "$149,900 COP",
+          "🛒 PIDE Y PAGA EN CASA 🔥"
+        ],
+        "role": "SECTION",
+        "y": 2614
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 2744
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 3261
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 3779
+      },
+      {
+        "heading": [],
+        "height": 130,
+        "lines": [
+          "$99,900 COP",
+          "$149,900 COP",
+          "🛒 PIDE Y PAGA EN CASA 🔥"
+        ],
+        "role": "SECTION",
+        "y": 4296
+      },
+      {
+        "heading": [],
+        "height": 518,
+        "lines": [],
+        "role": "SECTION",
+        "y": 4426
+      },
+      {
+        "heading": [],
+        "height": 552,
+        "lines": [],
+        "role": "SECTION",
+        "y": 4943
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-cod-form-gempages-button-overwrite _rsi-cod-form-is-gempage _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-cod-form-gempages-button-overwrite _rsi-cod-form-is-gempage _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-cod-form-gempages-button-overwrite _rsi-cod-form-is-gempage _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-product-floating",
+        false
+      ]
+    ],
+    "text": "$99,900 COP\n$149,900 COP\n🛒 PIDE Y PAGA EN CASA 🔥",
+    "title": "VacuRack™ - Estante de baño en aluminio con 2 ventosas al vacío – Mercadify",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 4800,
+      "width": 414
+    },
+    {
+      "name": "parte-2.jpg",
+      "y": 4800,
+      "height": 1832,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 2,
+      "section": "Topo ou galeria",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0891/4327/9899/files/gifs_lg_1_dc3a5b85-a85b-4fbb-84d3-80a55f2ff4b2.gif"
+      ],
+      "type": "gif",
+      "y": 647,
+      "file": "animacao-01.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 8556,
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "🛒 PIDE Y PAGA EN CASA 🔥",
+        "y": 915
+      },
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "🛒 PIDE Y PAGA EN CASA 🔥",
+        "y": 3597
+      },
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "🛒 PIDE Y PAGA EN CASA 🔥",
+        "y": 6279
+      }
+    ]
+  }
+}

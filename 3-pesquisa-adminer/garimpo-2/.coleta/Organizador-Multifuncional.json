@@ -1,0 +1,171 @@
+{
+  "key": "Organizador-Multifuncional",
+  "id": "6b222f034abce200012ba493",
+  "head": "- text: Detalhes do Produto\n- generic: ORGANIZADOR MULTIFUNCIONAL\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 28° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: Aumentou 700%\n- paragraph: Publicado em\n- paragraph: 12/08/2026\n- paragraph: Vendido Por\n- paragraph: CO$99,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 19/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"16\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"8\"\n- link \"Página de Vendas\":\n  - /url: https://micasaviva.co/products/organizador-multifuncional\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://micasaviva.co/products/organizador-multifuncional",
+  "chart": [
+    "16/12",
+    "17/12",
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 5,
+  "advertisers": [
+    "Mi Casa Viva"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b262290dc3582587b8d2da3",
+      "advertiser": "Mi Casa Viva",
+      "date": "15 Oct 2026",
+      "days": 66,
+      "reuse": 6,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b262290dc3582587b8d2da3",
+      "copy": "😩 ANTES: buscas 20 minutos eso que necesitas. Estrés, caos, familia enojada. 😫 DESPUÉS: TODO a la vista, en su lugar, vida organizada. ✨🏡 Cambio que se siente desde el primer día. 💯 ¡ORDEN TU RESPIRO HOY! 🎁\nhttps://micasaviva.co/products/organizador-multifuncional",
+      "cta": "Saiba mais",
+      "dts": [
+        "6 anúncios usam esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "15/10/2026",
+        "Ativo",
+        "66 dias",
+        "Mi Casa Viva",
+        "micasaviva.co",
+        "😩 ANTES: buscas 20 minutos eso que necesitas. Estrés, caos, familia enojada. 😫 DESPUÉS: TODO a la vista, en su lugar, vida organizada. ✨🏡 Cambio que se siente desde el primer día. 💯 ¡ORDEN TU RESPIRO HOY! 🎁",
+        "https://micasaviva.co/products/organizador-multifuncional",
+        "Biblioteca",
+        "Página Venda",
+        "Transforma Tu Casa",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=689523140906703&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Transforma Tu Casa"
+      ],
+      "sales": "https://micasaviva.co/products/organizador-multifuncional",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b24d010b9c740f4d4655fe1",
+      "advertiser": "Mi Casa Viva",
+      "date": "17 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b24d010b9c740f4d4655fe1",
+      "copy": "😩 ANTES: buscas 20 minutos eso que necesitas. Estrés, caos, familia enojada. 😫 DESPUÉS: TODO a la vista, en su lugar, vida organizada. ✨🏡 Cambio que se siente desde el primer día. 💯 ¡ORDEN TU RESPIRO HOY! 🎁\nhttps://micasaviva.co/products/organizador-multifuncional",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 2 dias",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "2 dias",
+        "Mi Casa Viva",
+        "micasaviva.co",
+        "😩 ANTES: buscas 20 minutos eso que necesitas. Estrés, caos, familia enojada. 😫 DESPUÉS: TODO a la vista, en su lugar, vida organizada. ✨🏡 Cambio que se siente desde el primer día. 💯 ¡ORDEN TU RESPIRO HOY! 🎁",
+        "https://micasaviva.co/products/organizador-multifuncional",
+        "Biblioteca",
+        "Página Venda",
+        "Transforma Tu Casa",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=689523140906703&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Transforma Tu Casa"
+      ],
+      "sales": "https://micasaviva.co/products/organizador-multifuncional",
+      "truncated": false,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b262294a64d0a9bd60a55dd",
+      "advertiser": "Mi Casa Viva",
+      "date": "24 Oct 2026",
+      "days": 57,
+      "reuse": 4,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b262294a64d0a9bd60a55dd",
+      "copy": "⏰🚨 Cada día sin esto pierdes tiempo, pierdes paciencia, pierdes dinero buscando lo que ya tienes. 💸 La puerta a tu mejor casa se CIERRA pronto — ofertas así no duran. 🔥 ¡ACTÚA HOY O ARREPENTIMIENTO MAÑANA! ⚡\nhttps://micasaviva.co/products/organizador-multifuncional",
+      "cta": "Saiba mais",
+      "dts": [
+        "4 anúncios usam esse criativo",
+        "Atualizado há 18 horas",
+        "Plataformas",
+        "Publicado",
+        "24/10/2026",
+        "Ativo",
+        "57 dias",
+        "Mi Casa Viva",
+        "micasaviva.co",
+        "⏰🚨 Cada día sin esto pierdes tiempo, pierdes paciencia, pierdes dinero buscando lo que ya tienes. 💸 La puerta a tu mejor casa se CIERRA pronto — ofertas así no duran. 🔥 ¡ACTÚA HOY O ARREPENTIMIENTO MAÑANA! ⚡",
+        "https://micasaviva.co/products/organizador-multifuncional",
+        "Biblioteca",
+        "Página Venda",
+        "Últimas Unidades",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=689523140906703&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Últimas Unidades"
+      ],
+      "sales": "https://micasaviva.co/products/organizador-multifuncional",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [
+      {
+        "mark": " ",
+        "text": "¡PEDIR AHORA!"
+      },
+      {
+        "mark": "es-popup-button-overwrite ",
+        "text": "¡PEDIR AHORA!"
+      },
+      {
+        "mark": " ",
+        "text": "¡PEDIR AHORA!"
+      },
+      {
+        "mark": "es-popup-button-overwrite ",
+        "text": "¡PEDIR AHORA!"
+      },
+      {
+        "mark": " ",
+        "text": "¡PEDIR AHORA!"
+      },
+      {
+        "mark": "es-popup-button-overwrite ",
+        "text": "¡PEDIR AHORA!"
+      }
+    ],
+    "body": "HOY-ENVIO GRATIS\n¡PEDIR AHORA!\n\n🏆 Más de 1.250 pedidos entregados en Colombia\n\n🇨🇴 Envío GRATIS, rápido y seguro a todo el país\n\n📦\n⛟\n🏠\n¡PEDIR AHORA!\n¡PEDIR AHORA!\n¡PEDIR AHORA!\n[notificação de compra anunciada]\n✅ Compra verificada\n⚠️ Stock 5 unidades disponible\n|\n4.5/5\n|\n+673 compradores satisfechos",
+    "colors": {
+      "body": "rgb(254, 254, 254)",
+      "cta": "rgba(0, 0, 0, 0)"
+    },
+    "h": 18114,
+    "headings": [],
+    "title": "ORGANIZADOR MULTIFUNCIONAL – Mi Casa Viva",
+    "url": "https://micasaviva.co/products/organizador-multifuncional",
+    "w": 1408,
+    "print": "pagina-micasaviva.png",
+    "segments": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/.coleta/mi-casa-parts"
+  },
+  "photo": "foto-produto.webp",
+  "photoError": "Error: Error: Timed out after 11000ms waiting for download."
+}

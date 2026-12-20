@@ -1,0 +1,504 @@
+{
+  "target": {
+    "slug": "tapete-absorvente",
+    "label": "Tapete absorbente",
+    "admin": "https://app.adminer.pro/users/me/products/6b24d1313258fc00017e6792",
+    "sales": "https://variadomundoco.shop/products/tapete-absorbente",
+    "lastAd": "https://variadomundoco.shop/products/tapete-absorbente",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Tapete absorbente/C01-tapete-secado-rapido-paga-al-recibir.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b26225cb7cddc4a417dd4fb",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **168,9 s.** 0s: mãos sobre tapete cinza. 4s: pés sobre versão azul. 8–21s: água e marcas de umidade. 64s: água aplicada junto aos pés. 106s: uso no banheiro. 149s: ambientação junto ao box. Final com mensagem de disponibilidade. Montagem longa com legendas em espanhol. Sem preço identificado. **Hipótese.** **G2:** demonstração imediata da absorção. D1: volume conhecido de água, cronômetro e verificação da umidade residual, sem cortes que escondam o resultado.",
+        "id": "C01",
+        "advertiser": "Dicas & Truques",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Tapete absorbente/C02-tapete-secado-rapido-paga-al-recibir.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b24d129e9af65122e711f9b",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **168,5 s.** Mesma sequência visual de C03 nos quadros comparados: saída do banho, apresentação do tapete, água, verso e ambientação. Enquadramento com faixas pretas e sem as legendas comerciais encontradas em C03. Sem preço ou CTA explícito nos quadros. **Hipótese.** Referência de corpo demonstrativo reutilizável com diferentes camadas de comunicação. Testar texto localizado mantendo a mesma demonstração própria.",
+        "id": "C02",
+        "advertiser": "Dicas & Truques",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Tapete absorbente/C03-tapete-secado-rapido-paga-al-recibir.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b24d129e2a9d4d8507e93f6",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **168,5 s.** 0s: mulher de roupão no box. 4–12s: tapete enrolado, superfície e água. 42s: parte inferior. 85s: gotas. 127s: ambientação e legenda sobre limpeza. 148s: mensagem sobre ausência de necessidade de cartão. 168s: CTA de pedido com escassez. Sem preço identificado. **Hipótese.** **G1:** preocupação com piso molhado após o banho. Testar narrativa familiar sem prometer prevenção de acidentes sem comprovação.",
+        "id": "C03",
+        "advertiser": "Dicas & Truques",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/02-Baño/Tapete absorbente/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "6",
+    "creatives": "6",
+    "grid": [
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "2 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b26225cb7cddc4a417dd4fb"
+      },
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "2 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d129e9af65122e711f9b"
+      },
+      {
+        "advertiser": "Dicas & Truques",
+        "desc": "2 dias · Dicas & Truques · variadomundoco.shop · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d129e2a9d4d8507e93f6"
+      }
+    ],
+    "sales": "https://variadomundoco.shop/products/tapete-absorbente",
+    "seven": "Aumentou 200%",
+    "title": "Tapete Absorbente Para Baño"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/tapete-absorvente-variadomundoco",
+  "url": "https://variadomundoco.shop/products/tapete-absorbente",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 0,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/Capturadeecra2026-07-13_as14.33.04_large.png?v=1783964041"
+        ],
+        "type": "candidate",
+        "y": 110
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/01-tapete-bano-absorbente-medidas-40x60cm_large.webp?v=1795126992"
+        ],
+        "type": "candidate",
+        "y": 84
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/02-tapete-bano-antideslizante-azul-ducha_large.webp?v=1795126992"
+        ],
+        "type": "candidate",
+        "y": 84
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/03-tapete-bano-ovalado-azul-minimalista_large.webp?v=1795126992"
+        ],
+        "type": "candidate",
+        "y": 267
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": false,
+        "sources": [
+          "https://variadomundoco.shop/cdn/shop/files/04-tapete-bano-absorbente-gris-ducha_large.webp?v=1795126992"
+        ],
+        "type": "candidate",
+        "y": 267
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "¿Cansado de lidiar con el piso del baño mojado y el riesgo de resbalones?",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/Tapete-Antiderrapante-para-Banheiro-Livreconforto_6.webp?v=1783965304"
+        ],
+        "type": "candidate",
+        "y": 2285
+      },
+      {
+        "alt": "",
+        "index": 12,
+        "priority": 0,
+        "section": "Tecnología Avanzada para Zonas Húmedas:",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0626/7541/9178/files/Gemini_Generated_Image_5q7tir5q7tir5q7t.png?v=1762607376"
+        ],
+        "type": "candidate",
+        "y": 4814
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Tapete Absorbente Para Baño",
+        "y": 459
+      },
+      {
+        "tag": "H2",
+        "text": "¡Transforma tu salida de la ducha en un momento de seguridad, higiene y confort absoluto!",
+        "y": 951
+      },
+      {
+        "tag": "H3",
+        "text": "¿Cansado de lidiar con el piso del baño mojado y el riesgo de resbalones?",
+        "y": 1729
+      },
+      {
+        "tag": "H3",
+        "text": "¿Por qué el Tapete Absorbente es diferente a todo lo que has probado?",
+        "y": 2707
+      },
+      {
+        "tag": "H3",
+        "text": "Tecnología Avanzada para Zonas Húmedas:",
+        "y": 3576
+      },
+      {
+        "tag": "H4",
+        "text": "En Variado Mundo, queremos que quede completamente satisfecho con su compra. Por eso, ofrecemos una garantía de devolución de 30 días a partir de la fecha de entrega.",
+        "y": 5196
+      },
+      {
+        "tag": "H4",
+        "text": "Si por cualquier motivo no queda satisfecho, puede ponerse en contacto con nuestro equipo de atención al cliente y le reembolsaremos el importe pagado.",
+        "y": 5384
+      },
+      {
+        "tag": "H4",
+        "text": "Esta política aplica a todos los productos adquiridos en nuestro sitio web y se encuentra detallada en nuestra Política de Devoluciones.",
+        "y": 5572
+      },
+      {
+        "tag": "H4",
+        "text": "Nuestro compromiso es ofrecerle productos de alta calidad y una experiencia de compra segura y sin riesgos.",
+        "y": 5729
+      },
+      {
+        "tag": "H2",
+        "text": "¿Cómo funciona el Pago Contra Entrega?",
+        "y": 5987
+      },
+      {
+        "tag": "H3",
+        "text": "Pide sin tarjeta",
+        "y": 6087
+      },
+      {
+        "tag": "H3",
+        "text": "Envío gratis a todo el país",
+        "y": 6199
+      },
+      {
+        "tag": "H3",
+        "text": "Pagas en efectivo al recibir",
+        "y": 6311
+      },
+      {
+        "tag": "H3",
+        "text": "Garantía de Compra Segura (30 Días)",
+        "y": 6436
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas frecuentes",
+        "y": 6723
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Comprar ahora! Paga al recibir",
+        "y": 727
+      }
+    ],
+    "faq": [],
+    "fg": "rgb(0, 0, 0)",
+    "h": 8481,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Tapete Absorbente Para Baño",
+          "¡Transforma tu salida de la ducha en un momento de seguridad, higiene y confort absoluto!",
+          "¿Cansado de lidiar con el piso del baño mojado y el riesgo de resbalones?"
+        ],
+        "height": 5906,
+        "lines": [
+          "Tapete Absorbente Para Baño",
+          "COP $99.999",
+          "Cantidad:",
+          "Comprar ahora!",
+          "Paga al recibir",
+          "Sin tarjeta",
+          "Efectivo al recibir",
+          "Envío Gratis",
+          "2 a 5 días hábiles",
+          "Garantía 30 días",
+          "Devolución y reembolso",
+          "¡Transforma tu salida de la ducha en un momento de seguridad, higiene y confort absoluto!",
+          "Mantén el piso de tu baño seco y seguro con el Tapete Absorbente. Tecnología de secado rápido, cero malos olores y base antideslizante para proteger a toda tu familia.",
+          "¿Cansado de lidiar con el piso del baño mojado y el riesgo de resbalones?",
+          "No hay nada más incómodo (y peligroso) que salir de una ducha relajante y pisar un suelo frío, húmedo y resbaladizo. Además de causar incomodidad térmica, esa humedad acumulada en los tapetes tradicionales favorece la aparición de moho, bacterias y olores desagradables en tu hogar."
+        ],
+        "role": "shopify-section-template--18319001059513__template",
+        "y": 44
+      },
+      {
+        "heading": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Pide sin tarjeta",
+          "Envío gratis a todo el país",
+          "Pagas en efectivo al recibir",
+          "Garantía de Compra Segura (30 Días)"
+        ],
+        "height": 673,
+        "lines": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Haz tu pedido hoy sin riesgo y recibe directamente en tu domicilio.",
+          "1",
+          "Pide sin tarjeta",
+          "Completa tus datos de envío en menos de 1 minuto. No necesitas tarjeta de crédito ni pagos anticipados.",
+          "2",
+          "Envío gratis a todo el país",
+          "Despachamos tu pedido con guía de seguimiento. Tiempo estimado de entrega: 2 a 5 días hábiles.",
+          "3",
+          "Pagas en efectivo al recibir",
+          "Solo pagas directamente al repartidor en el momento en que recibes tu paquete en tus manos.",
+          "Garantía de Compra Segura (30 Días)",
+          "Cuentas con 30 días a partir de la fecha de entrega para solicitar la devolución y el reembolso del importe pagado si por cualquier motivo no quedas satisfecho, o si tu producto llega dañado o con defectos de fabricación. Escríbenos a contato@variadomundoco.shop para gestionarlo según nuestra Política de devoluciones y reembolsos."
+        ],
+        "role": "shopify-section-template--18319001059513__17951179475b4d5dc7",
+        "y": 5968
+      },
+      {
+        "heading": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Pide sin tarjeta",
+          "Envío gratis a todo el país",
+          "Pagas en efectivo al recibir",
+          "Garantía de Compra Segura (30 Días)"
+        ],
+        "height": 673,
+        "lines": [
+          "¿Cómo funciona el Pago Contra Entrega?",
+          "Haz tu pedido hoy sin riesgo y recibe directamente en tu domicilio.",
+          "1",
+          "Pide sin tarjeta",
+          "Completa tus datos de envío en menos de 1 minuto. No necesitas tarjeta de crédito ni pagos anticipados.",
+          "2",
+          "Envío gratis a todo el país",
+          "Despachamos tu pedido con guía de seguimiento. Tiempo estimado de entrega: 2 a 5 días hábiles.",
+          "3",
+          "Pagas en efectivo al recibir",
+          "Solo pagas directamente al repartidor en el momento en que recibes tu paquete en tus manos.",
+          "Garantía de Compra Segura (30 Días)",
+          "Cuentas con 30 días a partir de la fecha de entrega para solicitar la devolución y el reembolso del importe pagado si por cualquier motivo no quedas satisfecho, o si tu producto llega dañado o con defectos de fabricación. Escríbenos a contato@variadomundoco.shop para gestionarlo según nuestra Política de devoluciones y reembolsos."
+        ],
+        "role": "SECTION",
+        "y": 5968
+      },
+      {
+        "heading": [
+          "Preguntas frecuentes"
+        ],
+        "height": 996,
+        "lines": [
+          "Preguntas frecuentes",
+          "¿Qué métodos de pago aceptan?",
+          "Solo aceptamos pago en efectivo al momento de recibir tu pedido.",
+          "¿Puedo pagar con tarjeta de crédito o débito?",
+          "Lamentablemente por el momento no contamos con esos método de pago, pero pronto tendremos más actualizaciones para ti.",
+          "¿Hay algún costo adicional por el servicio de contra entrega?",
+          "No existe ningún costo adicional, el envió es completamente gratis.",
+          "¿Qué debo hacer si no estoy en casa cuando se entrega el producto?",
+          "No se preocupe, el día en que se realizará la entrega, recibirá una llamada o mensaje por parte del repartidor que llevará a cabo la entrega. Si no puede recibir ese día, se realizará otro intento.",
+          "¿Todos los productos vienen con garantía?",
+          "Sí. Todos los productos adquiridos en nuestro sitio web cuentan con una garantía de devolución de 30 días a partir de la fecha de entrega.",
+          "Si no estoy satisfecho con mi compra, ¿puedo devolverla?",
+          "Sí. Si por cualquier motivo no quedas satisfecho con tu compra, tienes hasta 30 días desde la fecha de entrega para escribirnos a contato@variadomundoco.shop y solicitar la devolución y el reembolso del importe pagado, según nuestra Política de reembolso.",
+          "¿Cuánto tiempo tarda generalmente la entrega?",
+          "El tiempo de entrega promedio es de 2 a 5 días útiles, dependiendo de la ciudad de la que nos haces tu pedido."
+        ],
+        "role": "shopify-section-template--18319001059513__c308ccd9-2113-4b81-a8bc-cfb028673566",
+        "y": 6659
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "Tapete Absorbente Para Baño\nCOP $99.999\nCantidad:\nComprar ahora!\nPaga al recibir\nSin tarjeta\nEfectivo al recibir\nEnvío Gratis\n2 a 5 días hábiles\nGarantía 30 días\nDevolución y reembolso\n¡Transforma tu salida de la ducha en un momento de seguridad, higiene y confort absoluto!\nMantén el piso de tu baño seco y seguro con el Tapete Absorbente. Tecnología de secado rápido, cero malos olores y base antideslizante para proteger a toda tu familia.\n¿Cansado de lidiar con el piso del baño mojado y el riesgo de resbalones?\nNo hay nada más incómodo (y peligroso) que salir de una ducha relajante y pisar un suelo frío, húmedo y resbaladizo. Además de causar incomodidad térmica, esa humedad acumulada en los tapetes tradicionales favorece la aparición de moho, bacterias y olores desagradables en tu hogar.\nLa solución definitiva para tu baño: A diferencia de las alfombras comunes que se mantienen empapadas por horas, el Tapete Absorbente está diseñado con una superficie altamente porosa que retiene la humedad al instante y se evapora velozmente. Une el cuidado preventivo con la elegancia minimalista que tu casa merece.\n¿Por qué el Tapete Absorbente es diferente a todo lo que has probado?\n✅ Absorción Instantánea: Su superficie de terciopelo de cristal retiene la humedad en segundos. Despídete de los tapetes encharcados y las marcas de agua por toda la casa.\n✅ Evita Resbalones y Caídas: Diseñado con un fondo de goma (PVC) antideslizante que se adhiere firmemente al piso. No se desliza, no se dobla ni se amontona. Máxima estabilidad para niños y adultos mayores.\n✅ Tecnología Quick Dry (Cero Moho): Gracias a su estructura transpirable de múltiples capas, el agua se evapora de forma natural en minutos, previniendo el moho y los olores desagradables.\n✅ Toque Ultra Suave: Aísla el frío del piso y proporciona una sensación aterciopelada y relajante para la planta de tus pies después de un largo día.\n✅ Alta Durabilidad y Fácil Limpieza: Olvídate del desgaste, el desvanecimiento del color o las pelusas de la microfibra. Se limpia fácilmente pasando un paño húmedo o enjuagándolo directamente con el cabezal de la ducha.\nTecnología Avanzada para Zonas Húmedas:\nNuestros tapetes utilizan un proceso de termofijación a alta temperatura que funde las capas de absorción profunda con la base de goma antideslizante, garantizando que el producto nunca pierda su forma. Su tecnología de poros minúsculos le permite absorber de 2 a 4 veces su propio peso en agua, manteniendo la superficie superior siempre lista para el siguiente uso.\nEs el equilibrio perfecto entre estética y funcionalidad, ideal para baños, cocinas o zonas de lavado.\nLo que sentirás en cada uso: ✨ La tranquilidad de pisar firme y seguro al salir del baño. ✨ La satisfacción de ver tu baño siempre limpio y organizado. ✨ El confort de no tocar el piso helado en los días más fríos.\nEspecificaciones del Producto:\nTamaño Extra Grande y Cómodo: 50 cm x 80 cm.\nMaterial Premium: PVC + Terciopelo Sintético (Veludo de Cristal) de alta densidad.\nDiseño: Elegante, se adapta a cualquier decoración.\nIncluye: 1x Tapete Absorbente\nEn Variado Mundo, queremos que quede completamente satisfecho con su compra. Por eso, ofrecemos una garantía de devolución de 30 días a partir de la fecha de entrega.\nSi por cualquier motivo no queda satisfecho, puede ponerse en contacto con nuestro equipo de atención al cliente y le reembolsaremos el importe pagado.\nEsta política aplica a todos los productos adquiridos en nuestro sitio web y se encuentra detallada en nuestra Política de Devoluciones.\nNuestro compromiso es ofrecerle productos de alta calidad y una experiencia de compra segura y sin riesgos.\n¿Cómo funciona el Pago Contra Entrega?\nHaz tu pedido hoy sin riesgo y recibe directamente en tu domicilio.\n1\nPide sin tarjeta\nCompleta tus datos de envío en menos de 1 minuto. No necesitas tarjeta de crédito ni pagos anticipados.\n2\nEnvío gratis a todo el país\nDespachamos tu pedido con guía de seguimiento. Tiempo estimado de entrega: 2 a 5 días hábiles.\n3\nPagas en efectivo al recibir\nSolo pagas directamente al repartidor en el momento en que recibes tu paquete en tus manos.\nGarantía de Compra Segura (30 Días)\nPreguntas frecuentes\n¿Qué métodos de pago aceptan?\nSolo aceptamos pago en efectivo al momento de recibir tu pedido.\n¿Puedo pagar con tarjeta de crédito o débito?\nLamentablemente por el momento no contamos con esos método de pago, pero pronto tendremos más actualizaciones para ti.\n¿Hay algún costo adicional por el servicio de contra entrega?\nNo existe ningún costo adicional, el envió es completamente gratis.\n¿Qué debo hacer si no estoy en casa cuando se entrega el producto?\nNo se preocupe, el día en que se realizará la entrega, recibirá una llamada o mensaje por parte del repartidor que llevará a cabo la entrega. Si no puede recibir ese día, se realizará otro intento.\n¿Todos los productos vienen con garantía?\nSí. Todos los productos adquiridos en nuestro sitio web cuentan con una garantía de devolución de 30 días a partir de la fecha de entrega.\nSi no estoy satisfecho con mi compra, ¿puedo devolverla?\n¿Cuánto tiempo tarda generalmente la entrega?\nEl tiempo de entrega promedio es de 2 a 5 días útiles, dependiendo de la ciudad de la que nos haces tu pedido.\n¿Puedo rastrear mi pedido en tiempo real?\nSi, enviaremos un código de seguimiento de tu pedido al correo una vez enviado tu pedido.\n¿Qué pasa si mi pedido llega fuera del plazo estipulado?\nPuede escribirnos a nuestro E-mail y te ayudaremos a gestionar tu pedido.",
+    "title": "Variado Mundo CO",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 8481,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Nombre y Apellido",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Ej: 3124009912",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Departamento",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ej: Bogotá",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Ej: Calle 20 #7N-15",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Ej: al lado de pastelpan",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "offers": [
+      "Compra 1 unidad",
+      "COP $99,999",
+      "¡Compra 2 unidades con un 30% de descuento!",
+      "COP $199,998",
+      "COP $139,999",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "método de envío 🇨🇴",
+      "Envío gratis",
+      "COMPLETA TU COMPRA - COP $99,999"
+    ],
+    "sections": [
+      "PEDIR HOY! PAGAR AL RECIBIR",
+      "Compra 1 unidad",
+      "Ahorra 0%",
+      "COP $99,999",
+      "¡Compra 2 unidades con un 30% de descuento!",
+      "Ahorra 30%",
+      "COP $199,998",
+      "COP $139,999",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "método de envío 🇨🇴",
+      "Envío gratis",
+      "¡Tu pedido está reservado durante los próximos 10 minutos!",
+      "👉Ingrese su dirección de entrega👈",
+      "Nombre y Apellido*",
+      "Whatsapp Principal*",
+      "Departamento*",
+      "Departamento",
+      "Bogotá",
+      "Amazonas",
+      "Antioquia",
+      "Arauca",
+      "Archipiélago de San Andrés Providencia y Santa Catalina",
+      "Atlántico",
+      "Bolívar"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 6,
+      "priority": 0,
+      "section": "¿Cansado de lidiar con el piso del baño mojado y el riesgo de resbalones?",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/Tapete-Antiderrapante-para-Banheiro-Livreconforto_6.webp?v=1783965304"
+      ],
+      "type": "animacao",
+      "y": 2285,
+      "file": "animacao-01.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0667/9370/1561/files/Tapete-Antiderrapante-para-Banheiro-Livreconforto_6.webp?v=1783965304"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 7902,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Releasit",
+        "label": "Comprar ahora! Paga al recibir",
+        "y": 334
+      }
+    ]
+  }
+}

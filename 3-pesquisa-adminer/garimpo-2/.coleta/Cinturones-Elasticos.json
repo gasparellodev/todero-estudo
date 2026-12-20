@@ -1,0 +1,155 @@
+{
+  "key": "Cinturones-Elasticos",
+  "id": "6a6cdffc1b4a0c0001590957",
+  "head": "- text: Detalhes do Produto\n- generic: PAR CINTURONES ELÁSTICOS PREMIUM | Color negro y sin hebillas 👖\n- paragraph: Detalhes do Produto\n- heading \"$\" [level=2]\n- paragraph:\n  - text: Vendas\n  - generic: \n- paragraph: 59 em 7 dias\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: Aumentou 400%\n- paragraph: Publicado em\n- paragraph: 29/07/2026\n- paragraph: Vendido Por\n- paragraph: CO$79,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 09/08/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"10\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"4\"\n- link \"Página de Vendas\":\n  - /url: https://marcretonline.com/products/cinturones-elasticos\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- paragraph: Gráfico momentaneamente indisponível. Estamos capturando a escala deste produto.\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://marcretonline.com/products/cinturones-elasticos",
+  "chart": [],
+  "cardCount": 14,
+  "advertisers": [
+    "Marcret Online"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6a9804c0e2fc179619e3643d",
+      "advertiser": "Marcret Online",
+      "date": "11 Aug 2026",
+      "days": 22,
+      "reuse": 2,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6a9804c0e2fc179619e3643d",
+      "copy": "❌ El cinturón clásico no fue diseñado para tu vida real: horas sentado, tráfico, reuniones largas, almuerzos de trabajo.\n✅ Esta es una solución mucho más práctica, no se nota tanto y no te aprieta en exceso.",
+      "cta": "Saiba mais",
+      "dts": [
+        "2 anúncios usam esse criativo",
+        "Atualizado há 4 meses",
+        "Plataformas",
+        "Publicado",
+        "12/08/2026",
+        "Ativo",
+        "22 dias",
+        "Marcret Online",
+        "marcretonline.com",
+        "❌ El cinturón clásico no fue diseñado para tu vida real: horas sentado, tráfico, reuniones largas, almuerzos de trabajo.",
+        "✅ Esta es una solución mucho más práctica, no se nota tanto y no te aprieta en exceso.",
+        "Biblioteca",
+        "Página Venda",
+        "❌ CERO PRESIÓN ABDOMINAL",
+        "Envío GRATIS solo hoy. Pago contra entrega 📦✅"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=111475688716746&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "❌ CERO PRESIÓN ABDOMINAL",
+        "Envío GRATIS solo hoy. Pago contra entrega 📦✅"
+      ],
+      "sales": "https://marcretonline.com/products/cinturones-elasticos",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6a8f277ed5ed8d078ed20f13",
+      "advertiser": "Marcret Online",
+      "date": "12 Aug 2026",
+      "days": 15,
+      "reuse": 1,
+      "title": "",
+      "type": "imagem",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6a8f277ed5ed8d078ed20f13",
+      "copy": "❌ El cinturón clásico no fue diseñado para tu vida real: horas sentado, tráfico, reuniones largas, almuerzos de trabajo.\n✅ Esta es una solución mucho más práctica, no se nota tanto y no te aprieta en exceso.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 4 meses",
+        "Plataformas",
+        "Publicado",
+        "12/08/2026",
+        "Ativo",
+        "15 dias",
+        "Marcret Online",
+        "marcretonline.com",
+        "❌ El cinturón clásico no fue diseñado para tu vida real: horas sentado, tráfico, reuniones largas, almuerzos de trabajo.",
+        "✅ Esta es una solución mucho más práctica, no se nota tanto y no te aprieta en exceso.",
+        "Biblioteca",
+        "Página Venda",
+        "❌ CERO PRESIÓN ABDOMINAL",
+        "Envío GRATIS solo hoy. Pago contra entrega 📦✅"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=111475688716746&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "❌ CERO PRESIÓN ABDOMINAL",
+        "Envío GRATIS solo hoy. Pago contra entrega 📦✅"
+      ],
+      "sales": "https://marcretonline.com/products/cinturones-elasticos",
+      "truncated": false,
+      "file": "C02-imagem.jpg",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6a8f277ed5ed8d078ed20f11",
+      "advertiser": "Marcret Online",
+      "date": "12 Aug 2026",
+      "days": 15,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6a8f277ed5ed8d078ed20f11",
+      "copy": "❌ El cinturón clásico no fue diseñado para tu vida real: horas sentado, tráfico, reuniones largas, almuerzos de trabajo.\n✅ Esta es una solución mucho más práctica, no se nota tanto y no te aprieta en exceso.",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 4 meses",
+        "Plataformas",
+        "Publicado",
+        "12/08/2026",
+        "Ativo",
+        "15 dias",
+        "Marcret Online",
+        "marcretonline.com",
+        "❌ El cinturón clásico no fue diseñado para tu vida real: horas sentado, tráfico, reuniones largas, almuerzos de trabajo.",
+        "✅ Esta es una solución mucho más práctica, no se nota tanto y no te aprieta en exceso.",
+        "Biblioteca",
+        "Página Venda",
+        "❌ CERO PRESIÓN ABDOMINAL",
+        "Envío GRATIS solo hoy. Pago contra entrega 📦✅"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=111475688716746&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "❌ CERO PRESIÓN ABDOMINAL",
+        "Envío GRATIS solo hoy. Pago contra entrega 📦✅"
+      ],
+      "sales": "https://marcretonline.com/products/cinturones-elasticos",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [],
+    "body": "SIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nSIN PRESIÓN ABDOMINAL 👌🏻\n\nMATERIALES DE ALTA CALIDAD ✅\n\n+3.700 PEDIDOS EL ÚLTIMO MES\n\nENVÍO GRATIS 📦\n\nPAGAS AL RECIBIR 🫱🏻‍🫲🏻\n\nPAGO CONTRA ENTREGA\nRealiza tu pedido Aqui\nIr directamente a la información del producto\nPAR CINTURONES ELÁSTICOS PREMIUM | Color negro y sin hebillas 👖\n★ ★ ★ ★ ★\n275 reseñas\nANTES: $139.900,00 COP\n$74.900,00 COP\n46\n%\nAhorra $65.000,00\n\nEnvío Gratis  • Disponible\n\nCompra Garantizada\n\nEstos son los mas vendidos de temporada navideña",
+    "checkoutTags": [
+      [
+        "shopify-block-ANzJhMVR0dzJTblF3e__easysell_cod_form_app_block_RXaK3U",
+        "shopify-block shopify-app-block"
+      ]
+    ],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgba(18, 18, 18, 0.75)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(18, 18, 18)"
+      }
+    },
+    "headings": [
+      "PAR CINTURONES ELÁSTICOS PREMIUM | Color negro y sin hebillas 👖"
+    ],
+    "title": "PAR CINTURONES ELÁSTICOS PREMIUM | Color negro y sin hebillas 👖 – MC 2",
+    "url": "https://marcretonline.com/products/cinturones-elasticos",
+    "blocked": false,
+    "print": "pagina-marcretonline.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

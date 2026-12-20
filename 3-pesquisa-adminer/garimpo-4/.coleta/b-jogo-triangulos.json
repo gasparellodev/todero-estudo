@@ -1,0 +1,716 @@
+{
+  "target": {
+    "slug": "jogo-triangulos",
+    "label": "Jogo de triângulos",
+    "admin": "https://app.adminer.pro/users/me/products/6a52830e654efd0001eb8988",
+    "sales": "https://entreriosmarket.com/products/juego-de-mesa-ajedrez-triangular",
+    "lastAd": "https://entreriosmarket.com/products/juego-de-mesa-ajedrez-triangular",
+    "ads": [],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/08-Noche de juego y sala/Jogo de triângulos/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "3",
+    "creatives": "3",
+    "grid": [
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Envío gratis y pago · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a9958831850317f7ef19e3f"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Envío gratis y pago · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a956d1d9548e5ea415659e0"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Envío gratis y pago · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a92bdfacf819d8e61463c70"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Un duelo de estrategia para · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a92bdfa21b6f3407c3e3566"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Diversión, estrategia y · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8f298e05f5de90c437c701"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Diversión, estrategia y · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 2,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a901ff14c89e62edd729dd3"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Juego familiar para 2 a 4 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8de6375507def827994163"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Diversión, estrategia y · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8de637ffb321cd1de30db3"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Diversión, estrategia y · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a7378ee6f6188fe67540fc2"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "2 dias · Entrerios market · entreriosmarket.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a731a68eac5986ba7ae23d1"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Un duelo de estrategia para · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a713f2d4d23c889a30bcb31"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Un duelo de estrategia para · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a713f2d4d23c889a30bcb35"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Un duelo de estrategia para · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6fb789497db37a94789340"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Diversión para toda la familia · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6b320d0ce40433793170c9"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Un duelo de estrategia para · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6b320cdcb537866a8722fb"
+      },
+      {
+        "advertiser": "Entrerios market",
+        "desc": "Entrerios market · entreriosmarket.com · ver mais ... · Un duelo de estrategia para · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a6b320cc7c3b423893aff42"
+      }
+    ],
+    "sales": "https://entreriosmarket.com/products/juego-de-mesa-ajedrez-triangular",
+    "seven": "Diminuiu 58%",
+    "title": "Juego De Mesa Ajedrez Triangular"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/jogo-triangulos-entreriosmarket",
+  "url": "https://entreriosmarket.com/products/juego-de-mesa-ajedrez-triangular",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 0,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_49p.m.-ezgif.com-resize.webp?v=1783708903&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_16_57p.m.-ezgif.com-resize.webp?v=1783710206&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_17_03p.m.-ezgif.com-resize.webp?v=1783711268&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_32p.m.-ezgif.com-resize.webp?v=1783711341&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_20_46p.m.-ezgif.com-resize.webp?v=1783711473&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_12p.m.-ezgif.com-resize.webp?v=1783711612&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_29_42p.m.-ezgif.com-resize.webp?v=1783711733&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 1,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=1946",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=246",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=493",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=600",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=713",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=823",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=990",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=1100",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=1206",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=1346",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=1426",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage10jul202608_34_13p.m.-ezgif.com-resize.webp?v=1783711780&width=1646"
+        ],
+        "type": "candidate",
+        "y": 33
+      },
+      {
+        "alt": "",
+        "index": 19,
+        "priority": 1,
+        "section": "Menos pantallas. Más retos en familia.",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_55_57p.m.-ezgif.com-resize.webp?v=1783767449&width=535",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_55_57p.m.-ezgif.com-resize.webp?v=1783767449&width=1500",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_55_57p.m.-ezgif.com-resize.webp?v=1783767449&width=165",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_55_57p.m.-ezgif.com-resize.webp?v=1783767449&width=360",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_55_57p.m.-ezgif.com-resize.webp?v=1783767449&width=750",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_55_57p.m.-ezgif.com-resize.webp?v=1783767449&width=1070"
+        ],
+        "type": "candidate",
+        "y": 1465
+      },
+      {
+        "alt": "",
+        "index": 20,
+        "priority": 1,
+        "section": "Menos pantallas. Más retos en familia.",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_59_19p.m.-ezgif.com-resize.webp?v=1783767676&width=535",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_59_19p.m.-ezgif.com-resize.webp?v=1783767676&width=1500",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_59_19p.m.-ezgif.com-resize.webp?v=1783767676&width=165",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_59_19p.m.-ezgif.com-resize.webp?v=1783767676&width=360",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_59_19p.m.-ezgif.com-resize.webp?v=1783767676&width=750",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202612_59_19p.m.-ezgif.com-resize.webp?v=1783767676&width=1070"
+        ],
+        "type": "candidate",
+        "y": 2116
+      },
+      {
+        "alt": "",
+        "index": 21,
+        "priority": 1,
+        "section": "Forma triángulos y conquista espacios",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_04_07p.m.-ezgif.com-resize.webp?v=1783769813&width=535",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_04_07p.m.-ezgif.com-resize.webp?v=1783769813&width=1500",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_04_07p.m.-ezgif.com-resize.webp?v=1783769813&width=165",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_04_07p.m.-ezgif.com-resize.webp?v=1783769813&width=360",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_04_07p.m.-ezgif.com-resize.webp?v=1783769813&width=750",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_04_07p.m.-ezgif.com-resize.webp?v=1783769813&width=1070"
+        ],
+        "type": "candidate",
+        "y": 2784
+      },
+      {
+        "alt": "",
+        "index": 22,
+        "priority": 1,
+        "section": "Un juego que entretiene y también hace pensar",
+        "shown": true,
+        "sources": [
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_27_44p.m.-ezgif.com-resize.webp?v=1783769815&width=535",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_27_44p.m.-ezgif.com-resize.webp?v=1783769815&width=1500",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_27_44p.m.-ezgif.com-resize.webp?v=1783769815&width=165",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_27_44p.m.-ezgif.com-resize.webp?v=1783769815&width=360",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_27_44p.m.-ezgif.com-resize.webp?v=1783769815&width=750",
+          "https://entreriosmarket.com/cdn/shop/files/ChatGPTImage11jul202601_27_44p.m.-ezgif.com-resize.webp?v=1783769815&width=1070"
+        ],
+        "type": "candidate",
+        "y": 3458
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Menos pantallas. Más retos en familia.",
+        "y": 615
+      },
+      {
+        "tag": "H2",
+        "text": "Menos pantallas. Más retos en familia.",
+        "y": 1890
+      },
+      {
+        "tag": "H2",
+        "text": "Forma triángulos y conquista espacios",
+        "y": 2541
+      },
+      {
+        "tag": "H2",
+        "text": "Un juego que entretiene y también hace pensar",
+        "y": 3209
+      },
+      {
+        "tag": "H2",
+        "text": "Reta a tu familia hoy",
+        "y": 3894
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas frecuentes",
+        "y": 4095
+      },
+      {
+        "tag": "H2",
+        "text": "Familias que ya aceptaron el reto",
+        "y": 4523
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "EasySell",
+        "label": "Pedir y Pagar en Casa Click para Ver Ofertas",
+        "y": 913
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(43, 44, 45, 0.75)",
+    "h": 5895,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Menos pantallas. Más retos en familia."
+        ],
+        "height": 1414,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "1",
+          "/",
+          "de",
+          "8",
+          "M",
+          "P",
+          "S",
+          "+1.500 familias en Colombia",
+          "★★★★★",
+          "4.8/5 ·",
+          "Juego familiar de estrategia",
+          "Menos pantallas. Más retos en familia.",
+          "Forma triángulos, conquista espacios y reta a niños y adultos en partidas llenas de estrategia.",
+          "DESCUENTO ESPECIAL"
+        ],
+        "role": "shopify-section-template--29331071566152__main",
+        "y": 27
+      },
+      {
+        "heading": [
+          "Menos pantallas. Más retos en familia."
+        ],
+        "height": 944,
+        "lines": [
+          "M",
+          "P",
+          "S",
+          "+1.500 familias en Colombia",
+          "★★★★★",
+          "4.8/5 ·",
+          "Juego familiar de estrategia",
+          "Menos pantallas. Más retos en familia.",
+          "Forma triángulos, conquista espacios y reta a niños y adultos en partidas llenas de estrategia.",
+          "DESCUENTO ESPECIAL",
+          "Ahorras $39.290 COP",
+          "$104.990 COP",
+          "$76.700 COP",
+          "Pedir y Pagar en Casa",
+          "Click para Ver Ofertas"
+        ],
+        "role": "ProductInfo-template--29331071566152__main",
+        "y": 482
+      },
+      {
+        "heading": [
+          "Menos pantallas. Más retos en familia."
+        ],
+        "height": 659,
+        "lines": [
+          "Menos pantallas. Más retos en familia.",
+          "Un juego de estrategia fácil de aprender, pensado para que niños y adultos compartan, compitan y se diviertan juntos."
+        ],
+        "role": "shopify-section-template--29331071566152__image_with_text_DjyxAN",
+        "y": 1441
+      },
+      {
+        "heading": [
+          "Forma triángulos y conquista espacios"
+        ],
+        "height": 668,
+        "lines": [
+          "Forma triángulos y conquista espacios",
+          "En cada turno estiras una banda, completas triángulos y reclamas el territorio con tus fichas. Gana quien conquiste más espacios."
+        ],
+        "role": "shopify-section-template--29331071566152__image_with_text_mDCqTd",
+        "y": 2100
+      },
+      {
+        "heading": [
+          "Un juego que entretiene y también hace pensar"
+        ],
+        "height": 668,
+        "lines": [
+          "Un juego que entretiene y también hace pensar",
+          "Ayuda a practicar estrategia, concentración, planificación y razonamiento espacial mientras todos juegan sin sentir que están estudiando."
+        ],
+        "role": "shopify-section-template--29331071566152__image_with_text_QibdwY",
+        "y": 2768
+      },
+      {
+        "heading": [
+          "Reta a tu familia hoy"
+        ],
+        "height": 626,
+        "lines": [
+          "Reta a tu familia hoy",
+          "Ideal para casa, reuniones, viajes o tardes familiares. Pídelo con pago contra entrega y empieza el reto en familia."
+        ],
+        "role": "shopify-section-template--29331071566152__image_with_text_E3kXYF",
+        "y": 3436
+      },
+      {
+        "heading": [
+          "Preguntas frecuentes"
+        ],
+        "height": 426,
+        "lines": [
+          "Preguntas frecuentes",
+          "Todo lo que necesitas saber antes de pedir tu juego familiar de estrategia.",
+          "¿Cómo se juega?",
+          "En cada turno debes estirar una banda elástica entre las clavijas del tablero. Cuando completas un triángulo, reclamas ese espacio con una ficha de tu color. Gana quien conquiste más triángulos.",
+          "¿Para cuántas personas es?",
+          "Es ideal para jugar de 2 a 4 personas. Pueden jugar niños, adultos, parejas, amigos o toda la familia en una tarde de juegos.",
+          "¿Es difícil de aprender?",
+          "No. La dinámica es fácil de entender desde la primera partida. Lo divertido es que, mientras más juegas, más estrategia empiezas a usar para bloquear, avanzar y conquistar espacios.",
+          "¿Qué incluye el producto?",
+          "Incluye tablero de juego, 4 bandejas para fichas, 84 fichas en 4 colores y 50 bandas elásticas para empezar a jugar.",
+          "¿Es recomendado para niños?",
+          "Sí, es una excelente opción para niños y familia porque ayuda a practicar estrategia, concentración y planificación mientras se divierten. Por contener piezas pequeñas, se recomienda usar bajo supervisión de un adulto y no dejarlo al alcance de niños menores de 3 años."
+        ],
+        "role": "shopify-section-template--29331071566152__custom_liquid_jiGWK8",
+        "y": 4062
+      },
+      {
+        "heading": [
+          "Familias que ya aceptaron el reto"
+        ],
+        "height": 326,
+        "lines": [
+          "Familias que ya aceptaron el reto",
+          "Comentarios de personas que buscaban un juego diferente para compartir en casa, reuniones o tardes familiares.",
+          "L",
+          "Laura M.",
+          "Bogotá, Colombia",
+          "★★★★★",
+          "“Lo compré para jugar con mis hijos y nos gustó mucho. Es fácil de entender, pero cada partida se vuelve más estratégica.”",
+          "✓ Cliente en Colombia",
+          "A",
+          "Andrés Felipe",
+          "Medellín, Colombia",
+          "★★★★★",
+          "“En casa todos terminaban con el celular. Ahora lo sacamos después de comer y siempre alguien pide otra partida.”",
+          "✓ Cliente en Colombia",
+          "P"
+        ],
+        "role": "shopify-section-template--29331071566152__custom_liquid_nthzGB",
+        "y": 4507
+      }
+    ],
+    "tags": [
+      [
+        "shopify-block-AM1h5c0RRNWFpaXc2c__easysell_cod_form_app_block_jTeTXU",
+        "shopify-block shopify-app-block",
+        true
+      ],
+      [
+        "es-popup-button",
+        "es-popup-button es-popup-button-product cart-shaker es-animation-shakeUpDown",
+        true
+      ],
+      [
+        "easysell-modal",
+        "es-modal",
+        false
+      ],
+      [
+        "easysell",
+        "es-css",
+        false
+      ]
+    ],
+    "text": "Envío gratis a Colombia · Pago contra entrega · Soporte por WhatsApp\nIr directamente a la información del producto\n1\n/\nde\n8\nM\nP\nS\n+1.500 familias en Colombia\n★★★★★\n4.8/5 ·\nJuego familiar de estrategia\nMenos pantallas. Más retos en familia.\nForma triángulos, conquista espacios y reta a niños y adultos en partidas llenas de estrategia.\nDESCUENTO ESPECIAL\nAhorras $39.290 COP\n$104.990 COP\n$76.700 COP\nPedir y Pagar en Casa\nClick para Ver Ofertas\nÚltimas unidades · Disponible para pedidos de hoy\nÚltimas 177 unidades disponibles para entrega en Colombia.\nStock actualizado el 18 de diciembre de 2026.\nLo que dicen las familias que ya lo probaron\nComentarios de personas que buscaban un juego diferente para compartir en casa.\nLaura Mendoza\nBogotá, Colombia\n“Lo compré para jugar con mis hijos y nos sorprendió. Es fácil de entender, pero cada partida se pone más estratégica.”\n✓ Compra verificada\nAndrés Felipe\nMedellín, Colombia\n“En casa todos terminaban con el celular. Ahora lo sacamos después de comer y siempre sale el ‘una más’.”\nPaola R.\nCali, Colombia\n“Me gustó porque entretiene sin pantalla y los niños tienen que pensar la jugada. También jugamos los adultos.”\nUn juego de estrategia fácil de aprender, pensado para que niños y adultos compartan, compitan y se diviertan juntos.\nForma triángulos y conquista espacios\nEn cada turno estiras una banda, completas triángulos y reclamas el territorio con tus fichas. Gana quien conquiste más espacios.\nUn juego que entretiene y también hace pensar\nAyuda a practicar estrategia, concentración, planificación y razonamiento espacial mientras todos juegan sin sentir que están estudiando.\nReta a tu familia hoy\nIdeal para casa, reuniones, viajes o tardes familiares. Pídelo con pago contra entrega y empieza el reto en familia.\nPreguntas frecuentes\nTodo lo que necesitas saber antes de pedir tu juego familiar de estrategia.\n¿Cómo se juega?\nEn cada turno debes estirar una banda elástica entre las clavijas del tablero. Cuando completas un triángulo, reclamas ese espacio con una ficha de tu color. Gana quien conquiste más triángulos.\n¿Para cuántas personas es?\nEs ideal para jugar de 2 a 4 personas. Pueden jugar niños, adultos, parejas, amigos o toda la familia en una tarde de juegos.\n¿Es difícil de aprender?\nNo. La dinámica es fácil de entender desde la primera partida. Lo divertido es que, mientras más juegas, más estrategia empiezas a usar para bloquear, avanzar y conquistar espacios.\n¿Qué incluye el producto?\nIncluye tablero de juego, 4 bandejas para fichas, 84 fichas en 4 colores y 50 bandas elásticas para empezar a jugar.\n¿Es recomendado para niños?\nSí, es una excelente opción para niños y familia porque ayuda a practicar estrategia, concentración y planificación mientras se divierten. Por contener piezas pequeñas, se recomienda usar bajo supervisión de un adulto y no dejarlo al alcance de niños menores de 3 años.\nFamilias que ya aceptaron el reto\nComentarios de personas que buscaban un juego diferente para compartir en casa, reuniones o tardes familiares.\nL\nLaura M.\n“Lo compré para jugar con mis hijos y nos gustó mucho. Es fácil de entender, pero cada partida se vuelve más estratégica.”\n✓ Cliente en Colombia\nA\n“En casa todos terminaban con el celular. Ahora lo sacamos después de comer y siempre alguien pide otra partida.”\n“Me gustó porque no es el típico juguete que usan cinco minutos y dejan tirado. Los niños se concentran bastante jugando.”\nC\nCamila Torres\nBarranquilla, Colombia\n“Lo llevamos a una reunión familiar y terminó jugando todo el mundo. Es simple al comienzo, pero uno se va metiendo en la estrategia.”\nJ\nJulián A.\nBucaramanga, Colombia\n“Lo compré para jugar con mi esposa y nos pareció muy entretenido. Sirve perfecto para hacer algo diferente en casa.”\nN\nNatalia Gómez\nPereira, Colombia\n“A mi hijo le encantó porque puede competir conmigo. Me gusta que no depende de pantallas y lo hace pensar cada jugada.”\nMarcela V.\nCartagena, Colombia\n“Llegó completo con sus fichas, bandejas y bandas. Es un juego bonito para tener en casa y compartir en familia.”",
+    "title": "Menos pantallas. Más retos en familia.",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 5895,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "EasySell",
+    "fields": [
+      {
+        "name": "NÚMERO WHATSAPP Y LLAMADAS *",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Nombre completo *",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Apellido Completo *",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Departamento *",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ciudad *",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Dirección Completa *",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "BARRIO",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "Correo electrónico",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "offers": [
+      "1 - Elige tu Oferta Aquí",
+      "1 Unidad",
+      "Antes $104990",
+      "$76,700 COP",
+      "2 Unidades | Ideal Para Regalar uno",
+      "$109,700 COP",
+      "3 Unidades",
+      "$169,900 COP",
+      "Opciones de envío",
+      "Envío gratis",
+      "2 - Escribe Tus Datos de Envío",
+      "🔥 Añade Juego de Mesa Salva a la Abeja por solo $43,000 COP",
+      "🔥 Añade Barajador de Cartas por solo $37,000 COP",
+      "Asegurar Envío en caso de Perdida o Siniestro por solo $4,000 COP",
+      "Subtotal",
+      "$153,400 COP",
+      "-$43,700 COP",
+      "Envío",
+      "Total"
+    ],
+    "sections": [
+      "Completa tu Orden de",
+      "Pago Contra Entrega Aquí",
+      "1 - Elige tu Oferta Aquí",
+      "1 Unidad",
+      "Antes $104990",
+      "$76,700 COP",
+      "2 Unidades | Ideal Para Regalar uno",
+      "$109,700 COP",
+      "3 Unidades",
+      "$169,900 COP",
+      "Opciones de envío",
+      "Envío gratis",
+      "Gratis",
+      "2 - Escribe Tus Datos de Envío",
+      "NÚMERO WHATSAPP Y LLAMADAS",
+      "*",
+      "Nombre completo",
+      "Apellido Completo",
+      "Departamento",
+      "AMAZONAS",
+      "ANTIOQUIA",
+      "ARAUCA",
+      "ARCHIPIELAGO DE SAN ANDRES",
+      "ATLANTICO",
+      "BOLIVAR",
+      "BOYACA"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 5112,
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "EasySell",
+        "label": "Pedir y Pagar en Casa Click para Ver Ofertas",
+        "y": 536
+      }
+    ]
+  }
+}

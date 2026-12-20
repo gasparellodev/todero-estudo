@@ -1,0 +1,192 @@
+{
+  "key": "Termo-Digital",
+  "id": "6b222ec625a4280001a69024",
+  "head": "- text: Detalhes do Produto\n- generic: Termo con pantalla digital premium 2X1\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 150° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: Aumentou 15%\n- paragraph: Publicado em\n- paragraph: 09/10/2026\n- paragraph: Vendido Por\n- paragraph: CO$99,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 18/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"269\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"150\"\n- link \"Página de Vendas\":\n  - /url: https://zonat.online/products/termo-con-pantalla-digital-premiun\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://zonat.online/products/termo-con-pantalla-digital-premiun",
+  "chart": [
+    "16/12",
+    "17/12",
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 28,
+  "advertisers": [
+    "La bodega de ofertas"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b25f87bd2cc9ba33db59df3",
+      "advertiser": "La bodega de ofertas",
+      "date": "15 Dec 2026",
+      "days": 5,
+      "reuse": 7,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b25f87bd2cc9ba33db59df3",
+      "copy": "🎁 ¡Esta Navidad regala algo que realmente van a usar!\n\nSorprende a tus personas favoritas con un termo elegante que muestra la temperatura de su bebida con solo tocar la pantalla.\n\n🌡️ Pantalla digital de temperatura.\n☕ Conserva tus bebidas calientes o frías.\n✨ Diseño elegante y sofisticado.\n😍 Ideal para llevar a cualquier lugar.\n\n🔥 ¡Lleva 2 termos premium por solo $99.900!\n\n🚚 Envío GRATIS a toda Colombia.\n📦 Paga cuando recibas tu pedido.\n\n¡Pide los tuyos hoy!",
+      "cta": "Saiba mais",
+      "dts": [
+        "7 anúncios usam esse criativo",
+        "Atualizado há 21 horas",
+        "Plataformas",
+        "Publicado",
+        "15/12/2026",
+        "Ativo",
+        "5 dias",
+        "La bodega de ofertas",
+        "zonat.online",
+        "🎁 ¡Esta Navidad regala algo que realmente van a usar!",
+        "Sorprende a tus personas favoritas con un termo elegante que muestra la temperatura de su bebida con solo tocar la pantalla.",
+        "🌡️ Pantalla digital de temperatura.",
+        "☕ Conserva tus bebidas calientes o frías.",
+        "✨ Diseño elegante y sofisticado.",
+        "😍 Ideal para llevar a cualquier lugar."
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=110977035080146&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "🤎 Uno para ti y otro para regalar",
+        "🎁 Resuelve tus regalos en una compra."
+      ],
+      "sales": "https://zonat.online/products/termo-con-pantalla-digital-premiun",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b25f9009b6a8b26678e59f5",
+      "advertiser": "La bodega de ofertas",
+      "date": "18 Dec 2026",
+      "days": 2,
+      "reuse": 2,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b25f9009b6a8b26678e59f5",
+      "copy": "🤎 Uno para ti y otro para esa persona especial.\n\nHay pequeños detalles que hacen más bonitos los momentos de cada día.\n\nDisfruten juntos de su bebida favorita con nuestros termos digitales premium.\n\n✨ Diseño elegante en tonos café y crema.\n🌡️ Indicador digital de temperatura.\n☕ Perfectos para acompañarlos a todas partes.\n\n🎁 ¡Lleva los dos por el precio de 1!\n\n🚚 Envío GRATIS a toda Colombia.\n📦 Pagas al recibir.\n\n¡Comparte un detalle diferente!",
+      "cta": "Saiba mais",
+      "dts": [
+        "2 anúncios usam esse criativo",
+        "Atualizado há 21 horas",
+        "Plataformas",
+        "Publicado",
+        "18/12/2026",
+        "Ativo",
+        "2 dias",
+        "La bodega de ofertas",
+        "zonat.online",
+        "🤎 Uno para ti y otro para esa persona especial.",
+        "Hay pequeños detalles que hacen más bonitos los momentos de cada día.",
+        "Disfruten juntos de su bebida favorita con nuestros termos digitales premium.",
+        "✨ Diseño elegante en tonos café y crema.",
+        "🌡️ Indicador digital de temperatura.",
+        "☕ Perfectos para acompañarlos a todas partes."
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=110977035080146&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "😱 ¡No es un termo cualquiera!",
+        "🚚 Envío GRATIS y pago al recibir."
+      ],
+      "sales": "https://zonat.online/products/termo-con-pantalla-digital-premiun",
+      "truncated": false,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "advertiser": "La bodega de ofertas",
+      "copy": "☕ ¡Que tu café no se enfríe antes de que puedas disfrutarlo!\n\nLleva tu bebida favorita al trabajo, a la universidad o donde quieras con nuestro Termo Digital Premium.\n\n🌡️ Conoce la temperatura con un solo toque.\n🔥 Conserva el calor durante horas.\n❄️ Ideal también para bebidas frías.\n🤎 Diseño elegante y fácil de transportar.\n\n¡Disfruta cada sorbo como debe ser!\n\n🚚 Envío GRATIS a toda Colombia.\n📦 Paga al recibir tu pedido.\n\n¡Ordena ahora!",
+      "cta": "Saiba mais",
+      "date": "15/12/2026",
+      "days": 2,
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 4 dias",
+        "Plataformas",
+        "Publicado",
+        "15/12/2026",
+        "Ativo",
+        "2 dias",
+        "La bodega de ofertas",
+        "zonat.online",
+        "☕ ¡Que tu café no se enfríe antes de que puedas disfrutarlo!",
+        "Lleva tu bebida favorita al trabajo, a la universidad o donde quieras con nuestro Termo Digital Premium.",
+        "🌡️ Conoce la temperatura con un solo toque.",
+        "🔥 Conserva el calor durante horas.",
+        "❄️ Ideal también para bebidas frías.",
+        "🤎 Diseño elegante y fácil de transportar.",
+        "¡Disfruta cada sorbo como debe ser!",
+        "🚚 Envío GRATIS a toda Colombia.",
+        "📦 Paga al recibir tu pedido.",
+        "¡Ordena ahora!",
+        "Biblioteca",
+        "Página Venda",
+        "🎁 El regalo que todos querrán",
+        "🌡️ Toca y descubre la temperatura.",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=110977035080146&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "🎁 El regalo que todos querrán",
+        "🌡️ Toca y descubre la temperatura."
+      ],
+      "reuse": 1,
+      "sales": "https://zonat.online/products/termo-con-pantalla-digital-premiun",
+      "truncated": false,
+      "type": "video",
+      "ad": "/users/me/ads_premium/6b2228fe4de18a56353c6b7d",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b2228fe4de18a56353c6b7d",
+      "file": "C03-video.mp4",
+      "replaced": "https://app.adminer.pro/users/me/ads_premium/6b25f8d75a4cbbb95bf3a1c5"
+    }
+  ],
+  "store": {
+    "actions": [
+      {
+        "mark": "rsi_buy_now_button sc-iJCSSv gIrdFf rsi_animation_none ",
+        "text": "PAGA AL RECIBIR"
+      }
+    ],
+    "body": "Skip to product information\n★★★★★ Disfruta cada sorbo a tu ritmo\n¡Tu café, siempre cerca y con un estilo excepcional!\n🌡️\nPantalla LED de temperatura: consulta la temperatura exacta de tu bebida de un vistazo gracias a su indicador digital en la tapa.\n⏳\nConservación térmica de 6 a 12 horas: diseñado para mantener tus bebidas calientes o frías durante toda tu jornada, según el uso y las condiciones.\n✨\nInterior y exterior de acero inoxidable: materiales resistentes y pensados para el uso diario, combinando durabilidad y un acabado sofisticado.\n🎒\nCapacidad de 450 ml y diseño portátil: ideal para llevar al trabajo, a la universidad o disfrutar de tu infusión favorita fuera de casa con total comodidad.\n☕\nUn detalle que transforma tu rutina.\nPrepara tu bebida favorita y acompáñala con estilo en cada momento.\nPAGA AL RECIBIR\n☕ Termo digital premium\n✦\n🌡️ Pantalla LED de temperatura\n✦\n✨ Diseño elegante en tonos café y crema\n✦\n🎁 Combo x2 por $99.900\n✦\n🤎 Combo x4 por $179.900\n✦\n🇨🇴 Recíbelo en la puerta de tu casa\n✦\n☕ Termo digital premium\n✦\n🌡️ Pantalla LED de temperatura\n✦\n✨ Diseño elegante en tonos café y crema\n✦\n🎁 Combo x2 por $99.900\n✦\n🤎 Combo x4 por $179.900\n✦\n🇨🇴 Recíbelo en la puerta de tu casa\n✦\nCada momento sabe mejor con estilo\n\nDisfruta tu bebida favorita con un termo elegante, pantalla digital y practicidad para cada día.\n\n01\nDiseño premium\n02\nTemperatura a la vista\n03\nPara cada momento\n04\nUn regalo especial\n✦\nDiseño elegante\n🌡️\nPantalla digital\n♥\nIdeal para regalar\n\nUn detalle práctico para disfrutar tus momentos favoritos.\n\n❮\n❯\nLo que comentan quienes ya disfrutan su bebida a su ritmo\n\nConoce las experiencias de quienes ya hicieron de su rutina un momento especial con el termo digital.\n\nKatherine P.\nBogotá\n¡Lo amé, está hermoso! Es igualito a la foto, tiene un diseño divino y la pantalla digital de temperatura funciona excelente para el café o el té.\nCompra verificada\n★★★★★\nJavier M.\nMedellín\nBuen diseño, excelente tamaño y se siente muy cómodo de usar. Mantiene las bebidas calientes durante horas sin ningún problema.\nCompra verificada\n★★★★★\nAndrés C.\nCali\nMuy bacano el termo, tiene muchísimo estilo y la pantalla digital es un plus muy chévere. Lo compré para usarlo en el trabajo y me ha encantado.\nCompra verificada\n★★★★★\nValeria S.\nBucaramanga\nEstá precioso, me encantó el color y el acabado. Es súper práctico para llevarlo a todas partes y queda divino sobre el escritorio.\nCompra verificada\n★★★★★\nopiniones de compradores\nLo que comentan quienes ya disfrutan su bebida a su ritmo\n★★★★★\n¡Lo amé, está hermoso!\n\nIgualito a la foto. Tiene un diseño divino y la pantalla digital de temperatura es súper útil para el café de la mañana.\n\nDiana L. — Palmira, Valle del Cauca\n★★★★★\nFunciona excelente\n\nBuen tamaño, se siente muy cómodo de llevar al trabajo y mantiene las bebidas calientes durante horas sin problema.\n\nEsteban C. — Cúcuta, Norte de Santander\n★★★★☆\nSúper práctico para la oficina\n\nMe encanta la apariencia y el color. Es perfecto para la oficina y queda divino sobre el escritorio.\n\nValeria C. — Bogotá, Cundinamarca\n★★★★★\nUn detalle divino\n\nLo compré pensando en un regalo y me pareció que tiene una presentación hermosa. Es ideal para quienes aman su cafecito.\n\nAndrea C. — Barranquilla, Atlántico\n★★★★★\nMuy bacano y elegante\n\nTiene muchísimo estilo y la pantalla es un plus excelente. Una compra súper recomendada.\n\nCamilo R. — Bello, Antioquia\n★★★★★\nPrecioso para el día a día\n\nLo que más me gusta es la combinación del diseño elegante con la pantalla digital. Muy útil para llevar a todas partes.\n\nLorena M. — Floridablanca, Santander\ndesliza para ver más ➔\npreguntas frecuentes sobre el termo digital\n¿Cómo funciona la pantalla LED y cuánto conserva la temperatura?\n¿Qué capacidad tiene y para qué bebidas sirve?\n¿Es fácil de llevar y cómodo para la rutina?\n¿Cómo funciona el proceso de envío en el país?\n¿Qué debo hacer si necesito solicitar una devolución?\n \n ",
+    "checkoutTags": [
+      [
+        "rsi_buy_now_button",
+        "sc-iJCSSv gIrdFf rsi_animation_none"
+      ],
+      [
+        "",
+        "rsi-icon"
+      ]
+    ],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgb(57, 37, 28)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(57, 37, 28)"
+      }
+    },
+    "headings": [
+      "¡Tu café, siempre cerca y con un estilo excepcional!",
+      "Cada momento sabe mejor con estilo",
+      "Lo que comentan quienes ya disfrutan su bebida a su ritmo",
+      "Lo que comentan quienes ya disfrutan su bebida a su ritmo",
+      "¡Lo amé, está hermoso!",
+      "Funciona excelente",
+      "Súper práctico para la oficina",
+      "Un detalle divino",
+      "Muy bacano y elegante",
+      "Precioso para el día a día",
+      "preguntas frecuentes sobre el termo digital",
+      "¿Cómo funciona la pantalla LED y cuánto conserva la temperatura?",
+      "¿Qué capacidad tiene y para qué bebidas sirve?",
+      "¿Es fácil de llevar y cómodo para la rutina?",
+      "¿Cómo funciona el proceso de envío en el país?",
+      "¿Qué debo hacer si necesito solicitar una devolución?"
+    ],
+    "title": "Termo con pantalla digital premium 2X1 – Zona T",
+    "url": "https://zonat.online/products/termo-con-pantalla-digital-premiun",
+    "blocked": false,
+    "print": "pagina-zonat.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

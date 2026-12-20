@@ -1,0 +1,171 @@
+{
+  "key": "Comedero-Elevado",
+  "id": "6b0135271250470001cc6805",
+  "head": "- text: Detalhes do Produto\n- generic: PetBowl Pro | Comedero Elevado x 2 unidades\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 62° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: Aumentou 483%\n- paragraph: Publicado em\n- paragraph: 30/09/2026\n- paragraph: Vendido Por\n- paragraph: CO$109,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 19/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"35\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"17\"\n- link \"Página de Vendas\":\n  - /url: https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades",
+  "chart": [
+    "17/12",
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 18,
+  "advertisers": [
+    "NAIA"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b21eaf8f2c65cf0dad88df1",
+      "advertiser": "NAIA",
+      "date": "28 Nov 2026",
+      "days": 19,
+      "reuse": 4,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b21eaf8f2c65cf0dad88df1",
+      "copy": "✨ Armarlo toma segundos y no necesitas herramientas. Set de 2 comederos elevados con altura ajustable para comida y agua. El cambio que tu perro o gato merece. Pago contra entrega. ✨",
+      "cta": "Saiba mais",
+      "dts": [
+        "4 anúncios usam esse criativo",
+        "Atualizado há 4 dias",
+        "Plataformas",
+        "Publicado",
+        "28/11/2026",
+        "Ativo",
+        "19 dias",
+        "NAIA",
+        "naiastore.com",
+        "✨ Armarlo toma segundos y no necesitas herramientas. Set de 2 comederos elevados con altura ajustable para comida y agua. El cambio que tu perro o gato merece. Pago contra entrega. ✨",
+        "Biblioteca",
+        "Página Venda",
+        "¡ ENVÍO GRATIS !",
+        "+ 1580 clientes satisfechos",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=672025902659784&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "¡ ENVÍO GRATIS !",
+        "+ 1580 clientes satisfechos"
+      ],
+      "sales": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "advertiser": "NAIA",
+      "copy": "🐾 Dale a tu mascota un lugar cómodo para comer: comederos elevados con altura ajustable y base que no se resbala. Set de 2, fácil de armar y sin herramientas. Pago contra entrega. 🐾",
+      "cta": "Saiba mais",
+      "date": "28/11/2026",
+      "days": 19,
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 4 dias",
+        "Plataformas",
+        "Publicado",
+        "28/11/2026",
+        "Ativo",
+        "19 dias",
+        "NAIA",
+        "naiastore.com",
+        "🐾 Dale a tu mascota un lugar cómodo para comer: comederos elevados con altura ajustable y base que no se resbala. Set de 2, fácil de armar y sin herramientas. Pago contra entrega. 🐾",
+        "Biblioteca",
+        "Página Venda",
+        "¡ ENVÍO GRATIS !",
+        "¡ ÚLTIMAS UNIDADES !",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=672025902659784&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "¡ ENVÍO GRATIS !",
+        "¡ ÚLTIMAS UNIDADES !"
+      ],
+      "reuse": 1,
+      "sales": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades",
+      "truncated": false,
+      "type": "video",
+      "ad": "/users/me/ads_premium/6b21edd9a4d502ae9a628ea2",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b21edd9a4d502ae9a628ea2",
+      "file": "C02-video.mp4",
+      "replaced": "https://app.adminer.pro/users/me/ads_premium/6b21eaf877f8a69c3ca76d7d"
+    },
+    {
+      "ad": "/users/me/ads_premium/6b21eddb95c2eb297396bae3",
+      "advertiser": "NAIA",
+      "date": "28 Nov 2026",
+      "days": 19,
+      "reuse": 4,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b21eddb95c2eb297396bae3",
+      "copy": "🐶 Se acabó el reguero a la hora de comer. Su base con ventosa lo mantiene firme en su lugar y la altura se ajusta al tamaño de tu perro o gato. Pídelo hoy. 🐶",
+      "cta": "Saiba mais",
+      "dts": [
+        "4 anúncios usam esse criativo",
+        "Atualizado há 4 dias",
+        "Plataformas",
+        "Publicado",
+        "28/11/2026",
+        "Ativo",
+        "19 dias",
+        "NAIA",
+        "naiastore.com",
+        "🐶 Se acabó el reguero a la hora de comer. Su base con ventosa lo mantiene firme en su lugar y la altura se ajusta al tamaño de tu perro o gato. Pídelo hoy. 🐶",
+        "Biblioteca",
+        "Página Venda",
+        "¡ ENVÍO GRATIS !",
+        "¡ SÚPER PROMO HOY !",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=672025902659784&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "¡ ENVÍO GRATIS !",
+        "¡ SÚPER PROMO HOY !"
+      ],
+      "sales": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [],
+    "body": "🔥 PROMOCIÓN POR TIEMPO LIMITADO 🔥\n🏃🏽‍♂️ CORRE ANTES DE QUE SE AGOTE 🏃🏽‍♂️\n🔥 PROMOCIÓN POR TIEMPO LIMITADO 🔥\n🏃🏽‍♂️ CORRE ANTES DE QUE SE AGOTE 🏃🏽‍♂️\n🔥 PROMOCIÓN POR TIEMPO LIMITADO 🔥\n🏃🏽‍♂️ CORRE ANTES DE QUE SE AGOTE 🏃🏽‍♂️\n🔥 PROMOCIÓN POR TIEMPO LIMITADO 🔥\n🏃🏽‍♂️ CORRE ANTES DE QUE SE AGOTE 🏃🏽‍♂️\nClick para agrandar\nPetBowl Pro | Comedero Elevado x 2 unidades\n$189,900.00 $109,900.00 AHORRO $80,000.00\nCOLOR: ROJO\nROJOROSADO\nCOMPRAR AHORA\nEsta oferta especial finaliza en:\n00\nHoras\n15\nMinutos\n00\nSegundos\nSolo quedan 27 productos en stock.\n \n \npersonas\n viendo este producto ahora!\nAlimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas\n\nLa solución práctica y efectiva que permite a tu mascota comer y beber de forma más cómoda, limpia y saludable, sin complicaciones ni accesorios incómodos.\n\n¿Te pasa esto?\n\nTu mascota debe agacharse demasiado para comer o beber.\n\nLos recipientes tradicionales se mueven constantemente, provocando derrames y suciedad en el piso.\n\nCon el tiempo, una mala postura puede generar incomodidad durante la alimentación, especialmente en mascotas mayores.\n\nAdemás, terminas limpiando agua y comida derramada varias veces al día.\n\n👉 Seguir así solo hace que el problema continúe.\n\nEs perfecto para todos los perros y gatos\n\nMejora la calidad de vida de tu peludo\n\nBonito y comodo\n\nLa solución definitiva: PetBowl Pro | Comedero Elevado\n\nDiseñado específicamente para brindar una experiencia de alimentación más cómoda, estable y saludable, permitiéndote:\n\n🔹 Reducir derrames y movimientos del recipiente\n\n🔹 Mejorar la comodidad de tu mascota al comer y beber\n\n🔹 Mantener el área de alimentación más limpia y organizada\n\nTodo en un solo producto, sin herramientas ni instalaciones complicadas.\n\n🧪 ¿CÓMO FUNCIONA?\n\n1️⃣ Ajusta la altura según el tamaño de tu mascota.\n\n2️⃣ Fija el soporte mediante la potente ventosa.\n\n3️⃣ Coloca el recipiente y agrega agua o alimento.\n\n4️⃣ Tu mascota disfruta una alimentación más cómoda y estable.\n\nAsí de fácil.\n\n💎 BENEFICIOS CLAVE\n\n🔹 Mejor Postura al Comer\n\nLa altura ajustable ayuda a que tu mascota se alimente de forma más cómoda, reduciendo la necesidad de inclinarse excesivamente.\n\n🔹 Menos Derrames y Más Limpieza\n\nLa base con sistema de fijación evita movimientos innecesarios y ayuda a mantener el piso limpio.\n\n🔹 Adaptable a Diferentes Mascotas\n\nSu diseño ajustable permite utilizarlo con perros y gatos de distintas edades y tamaños.\n\nNo sigas lidiando con derrames, desorden y posiciones incómodas al comer\n\nEmpieza hoy a disfrutar de una alimentación más cómoda, limpia y práctica para tu mascota con PetBowl Pro | Comedero Elevado.\n\n🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES\n\nMEDIOS DE PAGO",
+    "checkoutTags": [
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-product"
+      ],
+      [
+        "",
+        "_rsi-button-icon _rsi-button-icon-left"
+      ]
+    ],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgb(135, 135, 135)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(34, 34, 34)"
+      }
+    },
+    "headings": [
+      "PetBowl Pro | Comedero Elevado x 2 unidades",
+      "COLOR: ROJO",
+      "Esta oferta especial finaliza en:",
+      "Alimenta a tu Mascota con Mayor Comodidad sin Derrames ni Malas Posturas",
+      "¿Te pasa esto?",
+      "La solución definitiva: PetBowl Pro | Comedero Elevado",
+      "🧪 ¿CÓMO FUNCIONA?",
+      "💎 BENEFICIOS CLAVE",
+      "No sigas lidiando con derrames, desorden y posiciones incómodas al comer",
+      "🛒 COMPRAR AHORA – ÚLTIMAS UNIDADES DISPONIBLES"
+    ],
+    "title": "PetBowl Pro | Comedero Elevado x 2 unidades – NAIA STORE",
+    "url": "https://naiastore.com/products/petbowl-pro-comedero-elevado-x-2-unidades?variant=50383158673600",
+    "blocked": false,
+    "print": "pagina-naiastore.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

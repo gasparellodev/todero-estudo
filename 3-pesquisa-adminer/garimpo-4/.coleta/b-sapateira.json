@@ -1,0 +1,442 @@
+{
+  "target": {
+    "slug": "sapateira",
+    "label": "Sapateira modular",
+    "admin": "https://app.adminer.pro/users/me/products/6b237f7625a4280001a72eed",
+    "sales": "https://bluehome.store/products/organizador-5-niveles",
+    "lastAd": "https://bluehome.store/products/organizador-5-niveles",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/03-Lavandería y orden/Sapateira modular/C01-mas-espacio-sin-ampliar-tu-habitacion.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b21f32362c6a4aa108a64f4",
+        "kind": ".mp4",
+        "obs": "**Evidência.** **0s:** tela dividida, mostrando armazenamento de calçados e abertura das portas. Benefício imediato. **2–5s:** capacidade interna e detalhes dos puxadores. **7–10s:** estrutura montada e diferentes acabamentos. **12–18s:** preenchimento das prateleiras e ambientação. **20–21,7s:** embalagem, produto montado e CTA de pedido com pagamento em casa. Legendas cinéticas em espanhol e marca Blue Home. Sem preço visível. **Hipótese.** **G2 + D1:** combinar demonstração de uso e resultado decorativo em tela dividida. Validar montagem, capacidade, dimensões e quantidade de módulos efetivamente vendidos.",
+        "id": "C01",
+        "advertiser": "Blue HOME",
+        "reuse": 1,
+        "days": 21
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/03-Lavandería y orden/Sapateira modular/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "5",
+    "creatives": "5",
+    "grid": [
+      {
+        "advertiser": "Blue HOME",
+        "desc": "22 dias · Blue HOME · bluehome.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b237f63dc57d516f00ffca4"
+      },
+      {
+        "advertiser": "Blue HOME",
+        "desc": "21 dias · Blue HOME · bluehome.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21f32362c6a4aa108a64f4"
+      },
+      {
+        "advertiser": "Blue HOME",
+        "desc": "22 dias · Blue HOME · bluehome.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b237f635a4cbbb95be4dff8"
+      },
+      {
+        "advertiser": "Blue HOME",
+        "desc": "21 dias · Blue HOME · bluehome.store · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b21f132c3daa9eae22e4608"
+      }
+    ],
+    "sales": "https://bluehome.store/products/organizador-5-niveles",
+    "seven": "0%",
+    "title": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/sapateira-bluehome",
+  "url": "https://bluehome.store/products/organizador-5-niveles",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 0,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=713",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=1946",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=246",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=493",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=600",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=823",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=990",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=1100",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=1206",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=1346",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=1426",
+          "https://bluehome.store/cdn/shop/files/ANTES_2a6b7842-693d-4e4d-906c-fbaade65dbb1.webp?v=1795272250&width=1646"
+        ],
+        "type": "candidate",
+        "y": 0
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=1100",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=3840",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=375",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=550",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=750",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=1500",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=1780",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=2000",
+          "https://bluehome.store/cdn/shop/files/validacion_iconos.webp?v=1749844569&width=3000"
+        ],
+        "type": "candidate",
+        "y": 810
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 1,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=1100",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=3840",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=375",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=550",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=750",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=1500",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=1780",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=2000",
+          "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=3000"
+        ],
+        "type": "candidate",
+        "y": 872
+      },
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=1100",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=3840",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=375",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=550",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=750",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=1500",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=1780",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=2000",
+          "https://bluehome.store/cdn/shop/files/1_1_2_ad296715-65f3-4a72-af74-ed5f10afe84d.webp?v=1795272392&width=3000"
+        ],
+        "type": "candidate",
+        "y": 1095
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=1100",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=3840",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=375",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=550",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=750",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=1500",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=1780",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=2000",
+          "https://bluehome.store/cdn/shop/files/3_1_2_cd8ae5f8-0aa4-49a7-9fe9-697448c1cf36.webp?v=1795272392&width=3000"
+        ],
+        "type": "candidate",
+        "y": 1874
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=3840",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=375",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=550",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=750",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=1100",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=1500",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=1780",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=2000",
+          "https://bluehome.store/cdn/shop/files/2_1_2_088dab93-2ba7-40ef-9e0b-e5aeeb74ad66.webp?v=1795272392&width=3000"
+        ],
+        "type": "candidate",
+        "y": 2653
+      },
+      {
+        "alt": "",
+        "index": 6,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=3840",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=375",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=550",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=750",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=1100",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=1500",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=1780",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=2000",
+          "https://bluehome.store/cdn/shop/files/paga_en_casa_image.webp?v=1749844646&width=3000"
+        ],
+        "type": "candidate",
+        "y": 3432
+      },
+      {
+        "alt": "",
+        "index": 7,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=3840",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=375",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=550",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=750",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=1100",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=1500",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=1780",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=2000",
+          "https://bluehome.store/cdn/shop/files/6_1_2_d7c3dd91-9fd0-4e41-b42f-458ce58ce74c.webp?v=1795272391&width=3000"
+        ],
+        "type": "candidate",
+        "y": 3533
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=3840",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=375",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=550",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=750",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=1100",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=1500",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=1780",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=2000",
+          "https://bluehome.store/cdn/shop/files/5_1_2_86b6f77e-3770-43b0-895e-362b4c7f573e.webp?v=1795272391&width=3000"
+        ],
+        "type": "candidate",
+        "y": 4312
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "shown": true,
+        "sources": [
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=3840",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=375",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=550",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=750",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=1100",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=1500",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=1780",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=2000",
+          "https://bluehome.store/cdn/shop/files/4_1_2_c3345988-90cb-4c0c-a58d-1bdb8ff8b5d8.webp?v=1795272391&width=3000"
+        ],
+        "type": "candidate",
+        "y": 5091
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+        "y": 461
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "AGREGAR AL CARRITO",
+        "y": 730
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(18, 18, 18, 0.9)",
+    "h": 6289,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙"
+        ],
+        "height": 810,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "4.773 (despachos) 97% de aprobación",
+          "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+          "Precio habitual",
+          "$139.900,00 COP",
+          "Precio de oferta",
+          "$189.900,00 COP",
+          "AHORRA $50.000",
+          "AGREGAR AL CARRITO"
+        ],
+        "role": "shopify-section-template--28605887512889__main",
+        "y": 0
+      },
+      {
+        "heading": [
+          "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙"
+        ],
+        "height": 810,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "4.773 (despachos) 97% de aprobación",
+          "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+          "Precio habitual",
+          "$139.900,00 COP",
+          "Precio de oferta",
+          "$189.900,00 COP",
+          "AHORRA $50.000",
+          "AGREGAR AL CARRITO"
+        ],
+        "role": "MainProduct-template--28605887512889__main",
+        "y": 0
+      },
+      {
+        "heading": [],
+        "height": 223,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_gPqzcW",
+        "y": 872
+      },
+      {
+        "heading": [],
+        "height": 779,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_EY8Ei4",
+        "y": 1095
+      },
+      {
+        "heading": [],
+        "height": 779,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_86G7bF",
+        "y": 1874
+      },
+      {
+        "heading": [],
+        "height": 779,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_VVrgXt",
+        "y": 2653
+      },
+      {
+        "heading": [],
+        "height": 102,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_3HWD3z",
+        "y": 3432
+      },
+      {
+        "heading": [],
+        "height": 779,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_xxTxU8",
+        "y": 3533
+      },
+      {
+        "heading": [],
+        "height": 779,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_QAxkXJ",
+        "y": 4312
+      },
+      {
+        "heading": [],
+        "height": 779,
+        "lines": [],
+        "role": "shopify-section-template--28605887512889__image_banner_nhjJwP",
+        "y": 5091
+      }
+    ],
+    "tags": [
+      [
+        "bh-releasit-estilo",
+        "",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\n4.773 (despachos) 97% de aprobación\n👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙\nPrecio habitual\n$139.900,00 COP\nPrecio de oferta\n$189.900,00 COP\nAHORRA $50.000\nAGREGAR AL CARRITO",
+    "title": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 6289,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 2,
+      "priority": 1,
+      "section": "👟 Zapatero Organizador Multifuncional de 5 Niveles 🏠✨ | ¡Adiós a los zapatos regados! Más orden y espacio para tu hogar 💙",
+      "shown": true,
+      "sources": [
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=3000",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=3840",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=375",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=550",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=750",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=1100",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=1500",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=1780",
+        "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=2000"
+      ],
+      "type": "animacao",
+      "y": 872,
+      "file": "animacao-01.webp",
+      "source": "https://bluehome.store/cdn/shop/files/ezgif.com-video-to-webp-converter_f2a1dd1b-8b80-479b-b6a1-bb1176f1e901.webp?v=1795279354&width=3000"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 16696,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "AGREGAR AL CARRITO",
+        "y": 522
+      }
+    ]
+  }
+}

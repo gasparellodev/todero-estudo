@@ -1,0 +1,185 @@
+tabua-de-flexoes
+oferta|COP 109.900 diante de COP 184.900 na página. Kit com alças, bandas, acessórios e e-book, prometido no material comercial. A arte estática usa COP 189.900 como preço anterior.
+bloco|No topo, foto do kit, preço com referência, estrelas, oferta e chamada «¡Compra y paga al recibir!». Selos próximos prometem entrega em 2–5 dias e garantia.
+bloco|O bloco «De cero a músculo visible» usa comparação visual «Antes/Después». O uso das alças e as cores do tabuleiro aparecem depois, para explicar como variar os exercícios.
+bloco|«Una tabla, todo el cuerpo» apresenta a amplitude de uso. «Tu color, tu músculo» associa cores a grupos musculares e antecede a repetição do CTA.
+bloco|O comparativo lista preço, armazenamento e exercício de corpo inteiro. Depoimentos e elementos de confiança encerram a narrativa.
+gatilho|Kit completo, bônus, âncora de preço, conveniência em casa, garantia e prova social declarada.
+objecao|Quais exercícios e acessórios vêm no kit? Galeria e mapa de cores. Quanto demora e qual a cobertura? Selos de entrega e garantia. O antes/depois não valida hipertrofia.
+ponte|A página segue a oferta dos estáticos, mas usa preço anterior diferente. Com o vídeo, preserva o uso da tábua e o COD, enquanto troca a esquete pela oferta e pelo mecanismo já no topo.
+cubos-das-emocoes
+oferta|COP 79.900 por um jogo, ou COP 116.800 por dois. A oferta de duas unidades explicita dois presentes surpresa e economiza pela segunda unidade.
+bloco|Hero natalino com foto dos cubos e carta, promessa de reproduzir a carinha e tocar a campainha, estrelas e escolha entre um ou dois jogos.
+bloco|«Antes de pedir» reúne as dúvidas imediatas junto da chamada de compra. Aparecem depoimentos, contexto familiar e fotos com o jogo aberto.
+bloco|«Así de fácil» ensina em três passos. O guia mostra cinco modos de brincar e a ficha apresenta o kit com cubos, cartas e campainha.
+bloco|Comparativo com telas, conversa em estilo mensageria, instruções de COD e FAQ final com idade, regras, envio e devolução.
+gatilho|Presente de Natal, brincadeira em família, disputa visual imediata, segundo jogo com desconto e avaliações declaradas.
+objecao|O que vem, de que idade e quantos podem jogar? Ficha e FAQ. Como se joga? Passos com cartas, cubos e campainha. Como pagar e receber? Bloco COD e FAQ.
+ponte|Repete a rodada e o presente dos três anúncios. O preço da dupla e os brindes ganham destaque na página. Ao usar essa arquitetura fora do Natal, a ocasião de presente é uma hipótese a testar.
+suporte-tablet-carro
+oferta|COP 89.900 por um, de COP 116.900 na vitrine. No modal, duas unidades por COP 119.900.
+bloco|Galeria com o suporte, preço e botão COD. O primeiro argumento liga o produto a viagens com filhos ou outros passageiros.
+bloco|Duas animações aparecem cedo, uma na seção vinculada ao uso no encosto e outra com a comunicação de frete da marca. Seguem fotos de compatibilidade com dispositivos de 4,7–11 polegadas e rotação de 360°.
+bloco|«Todo lo que ofrece» desdobra o ajuste e a conveniência. O texto retorna a conforto e tranquilidade na viagem, com gráficos e avaliações.
+bloco|O rodapé comercial repete a foto/título e o CTA explícito de frete grátis e contraentrega.
+gatilho|Viagem mais tranquila, mecanismo que se entende pela montagem, preço de referência e kit de duas peças no COD.
+objecao|Serve no meu aparelho? Faixa de tela e exemplos. Inclina e estende? Imagens de rotação e montagem. Distância e diâmetro das hastes do encosto ainda precisam de medida.
+ponte|Os três vídeos abrem no carro com suporte ou tablet já em posição. A página mantém a cena e explica ajuste e compatibilidade antes do segundo CTA.
+sapateira
+oferta|A página imprime COP 139.900 e COP 189.900, com selo de economia de COP 50.000. Os rótulos acessíveis «habitual» e «oferta» aparecem em ordem contraditória, então conservar a evidência visual antes de reutilizar.
+bloco|Galeria com sapateira fechada e aberta, título de cinco níveis, números de aprovação, dois preços, economia e adição ao carrinho.
+bloco|A primeira faixa ilustrada após a oferta incorpora uma imagem em movimento. O restante alterna banners que mostram portas, níveis e calçados.
+bloco|Artes posteriores detalham 5 níveis, 10 portas, proteção contra pó e montagem modular, alternadas com depoimentos, tabela comparativa e política logística.
+gatilho|Transformação visual, organização sem bagunça e números declarados de despachos/aprovação.
+objecao|O que cabe e como abre? A galeria e a animação mostram as portas e prateleiras. Dimensões, número de pares grandes e montagem devem acompanhar a prova se o modelo do fornecedor mudar.
+ponte|O vídeo preservado começa com a configuração de portas/armazenamento e fecha com COD. A página repete o resultado de organizar sapatos e encaminha pelo texto «Agregar al carrito».
+mop-360
+oferta|A arte da página mostra 1 mop com 3 refis por COP 99.900, 2 com 6 por COP 169.900 e 3 com 9 por COP 229.000. O estático anuncia 1 por COP 79.900, de COP 159.000.
+bloco|Topo predominantemente gráfico, com balde, mop giratório e três refis. A compra se divide em «Pagar con tarjeta o Nequi» e «Pagar en casa».
+bloco|A escada ilustrada de 1/2/3 é seguida de um CTA em arte, selos de logística, avaliações atribuídas a quatro cidades e um GIF do conjunto.
+bloco|Faixas seguintes exibem as peças do kit, quatro cores, refis, rotatividade e blocos de confiança. A quantidade do brinde é mais explícita que os detalhes de reposição.
+gatilho|Kit completo com três mops, tarefa doméstica reconhecível, pagamento escolhido pelo comprador e mecanismo visível.
+objecao|Vem o balde e quantos refis? Hero em imagem. Como torce/escorre? Mídia de funcionamento. Checar peças incluídas e reposição por SKU.
+ponte|Repete balde, rotação e três refis do estático. A página muda o preço da primeira faixa, de COP 79.900 no criativo para COP 99.900 na arte atual. O acervo desse produto só tem a peça estática.
+potes-hermeticos
+oferta|Sete unidades por COP 89.900, de COP 160.000. COP 70.100 é a economia anunciada.
+bloco|Hero com recipientes transparentes e conjunto de sete unidades, preço e economia. A galeria e o GIF introduzem o manuseio logo depois da oferta.
+bloco|Organização e frescor entram como promessa. O material explica o fechamento Airlock e detalha o anel de silicone com imagens da tampa.
+bloco|Medidas e características, urgência de estoque, materiais e perguntas sobre entrega, garantia e retirada.
+gatilho|Organização que se vê, conjunto escalonado, mecanismo de vedação, economia e estoque escasso declarado.
+objecao|Qual a capacidade de cada peça, como fecha e quais acessórios? Medidas, fotos do kit e detalhe da tampa. Hermeticidade e vedação de líquido precisam de teste no SKU.
+ponte|Mantém os sete recipientes e o uso com itens de despensa dos três estáticos. O GIF acrescenta ação onde os anúncios tinham composições fixas.
+papel-aluminio-adesivo
+oferta|A página oferece 3 rolos por COP 94.900 e apresenta pacotes de 6 por COP 123.370 e 9 por COP 156.585. Banner e oferta textual usam «3x1», frete e COD.
+bloco|Título específico para a zona do fogão, seleção de pacotes, badge «Tienda Líder Platinum» e informações logísticas.
+bloco|Problema de gordura, prova visual de limpar e aplicações. GIFs de demonstração aparecem na argumentação de problema, uso e limpeza.
+bloco|Comparação cozinha protegida/desprotegida, instalação em três passos, como tirar e alegações de calor/desgaste. Combina fotos, comparativos e animações.
+bloco|Mais abaixo, medidas de 60 cm × 2 m por rolo, conteúdo do kit e FAQ sobre calor, retirada, entrega, pagamento, problemas e retirada em transportadora.
+gatilho|Antes/depois, limpeza em um gesto, quantidade por oferta, economia por rolo e redução de risco pela FAQ.
+objecao|Vai colar, tirar sem resíduo, onde serve e quantos metros cobre? Demonstrações e FAQ. A vitrine alega resistência ao calor, sem comprovação independente de temperatura máxima nem distância segura da chama.
+ponte|A oferta 3×1 e a parede junto ao fogão repetem os estáticos. Os GIFs da página desenvolvem a prova de aplicação e limpeza.
+tampao-filtro-pia
+oferta|Kit de duas peças por COP 89.900, de COP 159.900.
+bloco|Hero com a peça cromada, preço de duas e CTA que combina pedido, envio grátis e contraentrega.
+bloco|Alimentos, cabelo e pequenos objetos no ralo são o problema. A cesta retém os resíduos, com peça e animação próximas da explicação.
+bloco|«Funcionalidad» mostra pressão para alternar entre vedar e drenar. Depois vêm compatibilidade, adaptador e instalação sem ferramentas.
+bloco|Especificações de aço inox e medidas, lista de duas peças e fim da página.
+gatilho|Problema doméstico concreto, prova mecânica pelo clique e cesto, duas unidades e COD.
+objecao|Encaixa no meu ralo e como limpa? Adaptador e faixa de medidas na ficha, cesto removível e sequência de uso. Divulgar diâmetro real de encaixe e espaço exigido abaixo da boca.
+ponte|O gesto de apertar e o cesto reaparecem como promessa central. A peça de demonstração curta enfatiza instalação, a longa desmontagem e ajuste. A anatomia da página dedica seções a ambos.
+estante-com-ventosas
+oferta|COP 99.900 de COP 149.900, com «Pide y paga en casa» em três posições na captura móvel.
+bloco|A versão móvel abre com o hero de ventosa e a primeira oferta. Um GIF aparece ainda no trecho inicial, seguido do comparativo, dos preços e de mais dois CTAs distribuídos no corpo.
+bloco|As artes falam de duas ventosas a vácuo, fixação sem perfurar, parede liberada e alumínio. O complemento de computador apresenta a escada de quantidade detalhadamente.
+bloco|A explicação visual mostra montagem na parede, objetos organizados e fechamento de oferta. A extensão desse corpo varia de acordo com a renderização.
+gatilho|Instalação sem obra, recuperação de espaço, transformação visual e desconto.
+objecao|Gruda em qualquer parede e aguenta o quê? O anúncio C03 antecipa a necessidade de verificar a superfície. Repetir o aviso antes de pagar e validar carga/superfícies.
+ponte|Anúncios e vitrine compartilham banheiro, ventosas e organização. O aviso de superfície do C03 é a ponte mais útil de qualificação.
+tapete-absorvente
+oferta|COP 99.999 por um, ou COP 139.999 por dois no formulário.
+bloco|Galeria de tapete no banheiro, preço, variantes e botão fixo de compra contraentrega.
+bloco|A dor é o piso molhado após o banho. Texto e animação mostram o tapete recebendo água e explicam absorção, secagem e verso próprio para zonas úmidas.
+bloco|A página contrasta a tecnologia com um tapete comum e encerra com política de satisfação, pagamento sem cartão, entrega grátis e instrução de COD.
+gatilho|Demonstração visível de água, conveniência pós-banho, garantia publicada e preço por duas unidades.
+objecao|Quanto absorve, seca em quanto tempo e desliza no piso real? A página mostra uso/material e alega desempenho. Prova doméstica com quantidade de água, tempo, medida e base seria necessária para sustentar o comparativo.
+ponte|Os vídeos de arquivo mostram água, tapete em uso e verso. O loop da página reaproveita tomadas com recorte observado nos anúncios. C02 e C03 repetem substancialmente a mesma sequência no acervo.
+churrasqueira-portatil
+oferta|COP 119.990 por uma ou COP 168.000 por duas. Frete grátis e COD aparecem no corpo/rodapé.
+bloco|Hero mostra grelha, luvas e bolsa como brinde, com nota 4,7 declarada, «Oferta solo por hoy», opções de 1 e 2 e botão «Comprar oferta».
+bloco|Régua de compra, transportadora e entrega. No corpo, aparecem fotos de uso ao ar livre, destaque de acessórios, montagem ilustrada em seis passos e comparação de churrasqueiras.
+bloco|Depois vêm volume de entregas declarado, CTA, diagrama visual de medidas, FAQ e testemunhos. A FAQ trata de conforto para pessoas altas e uma avaliação menciona fresas de oficina, sinais de reaproveitamento sem revisão.
+gatilho|Preço por par, ocasião social ao ar livre, entrega e urgência diária declarada.
+objecao|Quanto ocupa, qual a área útil e como abre? O corpo oferece seis passos de montagem e diagrama aberta/fechada. A FAQ mistura referências de outra categoria. Confirmar material, kit e medidas no SKU.
+ponte|O anúncio estático usa portabilidade, acessórios e situação de churrasco. O hero e o corpo repetem a portabilidade e os brindes de luvas e bolsa. Parte da FAQ e das avaliações contém trechos de outras categorias.
+cta|Há três botões visíveis «COMPRAR OFERTA», no hero, no corpo após os números da loja e no fechamento. Elas aparecem no print. O acionamento e a abertura do formulário não foram confirmados.
+aspersor-360
+oferta|Forja exibe COP 79.900 e COP 159.800 e selo de 50%, com rótulos acessíveis de preço na ordem inversa ao sentido do desconto.
+bloco|A vitrine comparável traz o aspersor de três braços, avaliação declarada, oferta e CTA de pagar ao receber.
+bloco|Primeiro mostra a tarefa de regar à mão, depois explica como força da água gira os três braços e para que áreas o produto serve.
+bloco|Benefícios, antes/depois e tabela contra rega manual. CTA após comparação e avaliações atribuem ganhos a conveniência, alcance e instalação.
+bloco|Conteúdo da caixa, ficha de conector/pressão, FAQ sobre energia, pressão, vazamento, estabilidade e entrega, e o CTA final.
+gatilho|Economia de esforço rotineiro, comparação visual, giro 360°, prova social declarada e COD.
+objecao|Funciona na minha mangueira e pressão? Ficha e FAQ. Alcance e estabilidade mudam por instalação, pressão e terreno. Sem vídeo publicitário arquivado, a promessa da Tendoryx não é comparada com sequência de imagens.
+ponte|O anunciante original da amostra é a Tendoryx. O caso Forja documenta a arquitetura de um SKU comparável com ficha própria, sem assumir equivalência de criativo ou oferta.
+portao-de-tela-pet
+oferta|Uma por COP 69.900, duas por COP 99.900 e três por COP 139.900.
+bloco|Hero mostra a barreira de tela, medida 110 × 73 cm, seleção de 1–3 conjuntos, economia por unidade e CTA em dinheiro no recebimento.
+bloco|Lista visual das situações domésticas, seguida da tese de que o animal pode ver o outro lado sem circular por todo o ambiente.
+bloco|Conteúdo do kit, varas telescópicas e instalação sem furadeira. O corpo introduz prova social, benefícios e uso em mais de um acesso.
+bloco|FAQ por espessura de vão, instalação, empurrar, saltar, gatos, bebês, pagamento, envio e problemas.
+gatilho|Situações do dia a dia, kit com medidas e instalação, desconto progressivo e FAQ prática.
+objecao|Cabe, a fixação segura e o animal consegue pular? Medidas e FAQ respondem parte da dúvida. A alegação de uso com bebês não confirma certificação nem segurança infantil.
+ponte|Nenhuma peça previamente baixada para cotejo. A vitrine torna medida, instalação, animal e compatibilidade as provas centrais.
+removedor-de-pelos
+oferta|COP 59.900, de COP 85.000. A arte superior anuncia 2×1 e o texto de compra repete «Pide y paga al recibir» em três pontos.
+bloco|Vitrine curta, com galeria do AtrapaPelos Pet, preço e primeiro CTA explícito de pagar ao receber.
+bloco|A dor é pelo grudado em sofá, roupas, tapetes e carro. A solução e o comparativo em artes mostram o uso do guante e afirmam retirada com uma passada, reuso e ausência de pilhas.
+bloco|O corpo encerra com depoimentos e um CTA antes da FAQ ilustrada, começando por «¿Cómo funciona?».
+gatilho|Problema visual de pelos, compra simples, preço comparativo e CTA repetido.
+objecao|Em quais fibras funciona e como se limpa o coletor? A página apoia-se nas imagens. A cobertura por material, resultado em tecido específico e manutenção precisam de demonstração própria.
+ponte|Nenhuma peça baixada anteriormente para identificar o gancho ou conferir se alguma tomada se repete na página.
+comedouro-elevado
+oferta|Duas unidades por COP 109.900 na variante vermelha capturada, de COP 189.900. Modal oferece quatro por COP 189.900 diante de COP 219.800. O rótulo «20%» merece conferência aritmética.
+bloco|Galeria com tigelas, seleção de cor, preço, CTA e prazo de oferta. A manchete fala de conforto, derrames e postura.
+bloco|Problemas na alimentação, em seguida o produto instalado, o mecanismo e os benefícios. Fotos conduzem da bagunça ao recipiente posicionado.
+bloco|Fechamento «Últimas unidades» com GIF logo abaixo. Depois, recomendações de outros produtos.
+gatilho|Animal em uso, problema percebido do tutor, contagem regressiva e preço de pacote com envio grátis.
+objecao|Serve para meu animal, a base fixa e é fácil limpar? Produto e demonstrações tratam desses pontos. Validar capacidade, altura real e fixação em superfícies específicas. Efeito fisiológico não medido.
+ponte|Anúncios colocam o animal ou a tigela em cena cedo. A vitrine conserva conforto/menos derramamento, abre pela oferta e alonga a explicação.
+fecha-vao-dos-bancos
+oferta|Kit com duas peças por COP 79.900, de COP 135.000. Formulário oferece quatro por COP 125.000, de COP 159.800.
+bloco|Hero situa as duas peças no interior do carro e mostra preço, frete e COD.
+bloco|Problema de objetos caindo no vão, animação logo depois e solução: o fechamento ocupa a fresta em cada frente do carro.
+bloco|Blocos de design, características e conteúdo do kit. Uma segunda animação perto de «La compra incluye» reinscreve o produto no contexto de uso.
+gatilho|Microfrustração conhecida, demonstração de segundos, quantidade natural por carro e kit para dois carros.
+objecao|Cabe, atrapalha cinto/ajuste e vem para os dois lados? Desenho e lista do kit contextualizam. Confirmar largura, passagem de cinto e curso do banco no modelo real.
+ponte|Nenhum MP4 arquivado. As duas animações da página servem como referência direta para mostrar perda e prevenção sob o mesmo enquadramento.
+bolsa-viagem-expansivel
+oferta|COP 129.999 por uma bolsa e COP 194.999 por duas no modal. Há variante selecionável.
+bloco|Galeria, opções de cor, preço e CTA COD. O primeiro título promete dobrar o espaço, seguido por animação no primeiro bloco de argumento.
+bloco|Dor de falta de espaço, expansão em etapas, separação seco/molhado, uso em aeroporto e bolsos. O visual mostra a bolsa em situações de transporte.
+bloco|Outros usos, especificações, FAQ/garantia, informações de COD e rodapé.
+gatilho|Transformação de capacidade, viagem concreta, compartimentos e desconto para duas unidades.
+objecao|Quanto cresce, o que cabe e serve como item de cabine? As dimensões e compartimentos são demonstrados na descrição. A aceitação como bagagem depende da companhia e da configuração da bolsa.
+ponte|Sem anúncio baixado. A mídia da vitrine permite estudar a expansão com referência visual antes/depois, sem inferir gancho publicitário.
+faixa-elastica
+oferta|No modal, uma por COP 59.900, duas por COP 79.900, três por COP 99.900. Há oferta adicional de duas joelheiras por COP 15.000, antes de confirmar.
+bloco|Faixa de frete/COD e primeira oferta. A arte móvel mostra o exercitador, seis cordas e COP 59.900 de COP 89.900. Assim a captura atual substitui a impressão da arte de bolsa vista no acervo anterior.
+bloco|«Mírala de cerca» antecede a demonstração. Vêm seis cordas, comparação com bandas comuns, corpo em movimento e conveniência de treinar em casa.
+bloco|Conteúdo da compra e novo CTA. Depoimentos, FAQ de resistência, idosos, terapia e armazenamento e chamada de compra antes do WhatsApp/rodapé.
+gatilho|Mecanismo de seis cordas, comparação, conveniência em casa, pacote progressivo e oferta complementar no formulário.
+objecao|Que resistência, que exercícios e para quem? Demonstrações e FAQ alegam segurança e uso em terapia. Verificar resistência, modo de prender e instruções antes de associar o produto a terapia ou segurança física.
+ponte|O estático e a página móvel mostram exercícios em casa. A página adiciona primeira oferta, comparativo de cordas e promessa de mobilidade. Os dois recursos de vídeo pertencem à página e o anúncio preservado é estático.
+cta|A contagem de pedidos explícitos é de três. «Contraentrega» e «Compra segura» no topo e o nome do lojista no rodapé são sinais/links, fora da contagem de compra.
+pedal-exercitador
+oferta|COP 129.000, de COP 210.900, com botão COD/frete e opção de carrinho.
+bloco|Hero com foto do pedal, preço e as duas formas de avançar. O GIF aparece cedo, depois da oferta.
+bloco|Fotos e descrições do aparelho compacto se alternam, com uso de braços/pernas, ajuste de resistência e painel, conforme descrição da loja.
+bloco|Ficha de especificações e alerta de demanda no fecho, com seguidos elementos visuais de confiança/logística.
+gatilho|Praticidade no ambiente de casa, equipamento compacto, especificações, preço de referência e urgência declarada.
+objecao|Como ajustar carga, o que o painel mede, escorrega e vem montado? A ficha e o GIF detalham parte. Conferir firmeza, dimensões e montagem antes de anunciar uso específico.
+ponte|Há só um estático arquivado de close parcial. A vitrine adiciona contexto de uso e funcionamento.
+jogo-triangulos
+oferta|COP 76.700, de COP 104.990. No EasySell, duas unidades a COP 109.700 e seleção de pacote antes do endereço.
+bloco|Hero com «Menos pantallas. Más retos en familia», imagem do tabuleiro, economia e botão para ver ofertas e pagar em casa.
+bloco|Repete jogo em família e explica a regra: usar elásticos para formar triângulos e ocupar espaço. Fotos aproximam o mecanismo e as peças.
+bloco|Benefícios recreativos, CTA textual para desafiar a família, perguntas de idade/regras/conteúdo e avaliações declaradas.
+gatilho|Desafio em grupo, alternativa a telas, regra visual fácil de filmar e pacote para presentear.
+objecao|O que vem e como vence? Blocos de regra e FAQ. Confirmar faixa etária, supervisão e peças pequenas, além das quantidades apresentadas pela loja.
+ponte|Sem anúncio arquivado para cotejo. Página estrutura o mecanismo como jogo de triângulos e elásticos; o endereço comercial usa «ajedrez triangular».
+protetor-sofa
+oferta|COP 99.900, de COP 159.900. A peça muda conforme medida/design. O formulário mostra duas seleções e frete grátis.
+bloco|Galeria de sala, título de protetor com frete, preço, opção de compra e variante.
+bloco|Promessa de transformar a sala com chenille. GIF cedo, seguido de textura, designs e imagens do tecido em uso.
+bloco|Benefícios com segundo GIF, tabela visual de medidas, conteúdo de compra para 1, 2 ou 3 assentos, e fechamento comercial.
+gatilho|Resultado visual na sala, textura aproximada, variedade e alívio por saber tamanho/conteúdo antes do pedido.
+objecao|Qual peça serve e como assenta no sofá? Medidas e seleção. Fixação no uso, lavagem e diferença entre peça avulsa e conjunto precisam ser comunicadas de modo inequívoco.
+ponte|Sem anúncio arquivado. Os dois loops da página fundamentam abordagem visual de caimento e textura.
+luzes-solares
+oferta|A Zona T imprime «2x1 por COP 89.900», mas seu seletor mostra 1 por COP 89.900, 2 por COP 119.900 e 3 por COP 209.900. A quantidade por preço exige revisão antes de usar a oferta como referência.
+bloco|Hero de jardim, selo 2×1, frete, luz quente, instalação solar, horas declaradas e uma avaliação. Vêm três quantidades e botão «Paga al recibir». O topo e a faixa seguinte também anunciam um 2×1 incompatível com a escada explícita de preços.
+bloco|Faixa de benefícios e animações na transição do herói para o corpo. «Deja que tu jardín brille» organiza uso em quatro etapas: estaca, sol, acendimento e ambiente.
+bloco|Prova social fala de instalação, mudança do jardim e funcionamento sem tomada. Rodapé fecha a promessa de iluminação decorativa.
+gatilho|Transformação noturna, mecanismo simples, promoção, depoimentos e COD.
+objecao|Precisa de tomada, funciona na sombra, dura quanto e pode molhar? A página descreve carga, duração e IP65. Checar alegações no SKU e especificar exposição solar. Corrigir contradição em quantidade/preço.
+ponte|S1 e S3 aproximam a transformação de dia/noite e a instalação. S2 usa personagem, mas o visual da página compra pelo resultado no jardim e pela explicação do mecanismo. Chuva animada não valida IP.

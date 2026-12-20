@@ -1,0 +1,8 @@
+vit3-roscador|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Kit-Roscador-PVC/foto.jpg
+vit3-termo|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Termo-Digital/foto.jpg
+vit3-tapete|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Tapete-Sanitario/foto.jpg
+vit3-pelafacil|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Pelafacil/foto.jpg
+vit3-cinturon|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Cinturones-Elasticos/foto.jpg
+vit3-caneca|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Caneca-Cepillo-Bano/foto.jpg
+vit3-comedero|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Comedero-Elevado/foto.jpg
+vit3-solar|/Users/gasparellodev/Projects/garimpo-nova-loja/artefato/media/Solarmax/foto.jpg

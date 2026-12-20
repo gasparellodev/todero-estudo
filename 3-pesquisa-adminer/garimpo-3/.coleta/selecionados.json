@@ -1,0 +1,418 @@
+[
+  {
+    "c": "01-Cocina",
+    "n": "Tampão filtro de pia",
+    "id": "66e42dda7849a20007993d38",
+    "es": "¿Se te va la comida por el desagüe? El tapón atrapa los restos y te deja vaciar el lavaplatos.",
+    "terms": [
+      "tapón filtro lavaplatos acero inoxidable x2",
+      "colador tapón fregadero antirresiduos"
+    ],
+    "doubts": "Qual diâmetro e profundidade de ralo aceita? O kit inclui duas unidades e veda?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/66e42dda7849a20007993d38"
+  },
+  {
+    "c": "01-Cocina",
+    "n": "Papel de proteção de cozinha",
+    "id": "6615dfb534052a0007839917",
+    "es": "¿La grasa salpica el salpicadero? Cubre la zona compatible con una lámina fácil de limpiar.",
+    "terms": [
+      "papel aluminio adhesivo cocina 60 cm rollo",
+      "película autoadhesiva cocina salpicadero aluminio"
+    ],
+    "doubts": "Qual medida de cada rolo? Em quais superfícies cola? Qual distância de fontes de calor?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6615dfb534052a0007839917"
+  },
+  {
+    "c": "01-Cocina",
+    "n": "Organizadores de geladeira",
+    "id": "675d463fa3644b0001a8691c",
+    "es": "¿Te toca sacar todo para encontrar algo en la nevera? Separa los alimentos en cajas que puedas sacar de una.",
+    "terms": [
+      "organizador nevera x7 contenedores",
+      "caja organizadora frigorífico transparente manija"
+    ],
+    "doubts": "Dimensões, quantidade e material próprio para contato com alimentos?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/675d463fa3644b0001a8691c"
+  },
+  {
+    "c": "01-Cocina",
+    "n": "Potes herméticos",
+    "id": "6718b548e57c0f0001621ffe",
+    "es": "¿Las bolsas abiertas dejan el mueble hecho un reguero? Pasa lo que usas a recipientes que puedas cerrar.",
+    "terms": [
+      "recipientes herméticos cocina 7 piezas",
+      "set contenedores organizadores herméticos tapa"
+    ],
+    "doubts": "Quais capacidades, material, aplicação e acessórios?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6718b548e57c0f0001621ffe"
+  },
+  {
+    "c": "02-Baño",
+    "n": "Estante com ventosas",
+    "id": "6b0138ec1250470001cc7278",
+    "es": "¿Dónde pongo el champú sin taladrar? Pon la repisa con ventosas sobre una superficie lisa.",
+    "terms": [
+      "repisa baño aluminio ventosa al vacío",
+      "organizador de ducha sin taladro con ventosas"
+    ],
+    "doubts": "Qual superfície adere e quanto peso aguenta? Funciona no rejunte?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6b0138ec1250470001cc7278"
+  },
+  {
+    "c": "02-Baño",
+    "n": "Tapete absorbente",
+    "id": "6b24d1313258fc00017e6792",
+    "es": "¿Se moja el piso al salir de la ducha? Pon un tapete absorbente donde pisas.",
+    "terms": [
+      "tapete absorbente baño secado rápido antideslizante",
+      "alfombra de baño absorbe agua base goma"
+    ],
+    "doubts": "Qual é o tamanho? De que material é feito e como lavar? Se segura no piso molhado?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b24d1313258fc00017e6792"
+  },
+  {
+    "c": "02-Baño",
+    "n": "Escobilla com refil",
+    "id": "68fa82740f2e1d000176dc3b",
+    "es": "¿La escobilla vieja deja rincones sin limpiar? Usa el cabezal que llega debajo del borde y cambia el repuesto.",
+    "terms": [
+      "escobilla baño cabezal intercambiable repuesto",
+      "cepillo para inodoro base y repuesto"
+    ],
+    "doubts": "Quantos refis chegam? Como montar e limpar a base? A escova alcança sob a borda?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/68fa82740f2e1d000176dc3b"
+  },
+  {
+    "c": "02-Baño",
+    "n": "Mangueira duchinha sanitária",
+    "id": "6686b3aeed63fb2c335a0afd",
+    "es": "¿Te falta alcance para limpiar alrededor del sanitario? Instala una ducha de mano compatible con tu toma de agua.",
+    "terms": [
+      "manguera ducha sanitaria bidé gatillo",
+      "ducha higiénica inodoro manguera kit"
+    ],
+    "doubts": "Cabe na rosca de instalação? Quais peças, pressão e vedação?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6686b3aeed63fb2c335a0afd"
+  },
+  {
+    "c": "03-Lavandería y orden",
+    "n": "Sapateira modular",
+    "id": "6b237f7625a4280001a72eed",
+    "es": "¿Se amontonan los zapatos en la entrada? Sepáralos por nivel y libérate del reguero.",
+    "terms": [
+      "zapatero organizador 5 niveles modular",
+      "estante zapatos 5 repisas desmontable"
+    ],
+    "doubts": "Pares por nível, estabilidade e medidas da caixa?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b237f7625a4280001a72eed"
+  },
+  {
+    "c": "03-Lavandería y orden",
+    "n": "Varal dobrável",
+    "id": "69cbbc8db99a3f0001f7fa06",
+    "es": "¿Dónde tiendes la ropa si tienes poco espacio? Despliega el tendedero cuando lo necesites y pliégalo al terminar.",
+    "terms": [
+      "tendedero plegable ropa compacto portátil",
+      "tendedero aluminio ropa plegable secado"
+    ],
+    "doubts": "Quais medidas dobrado e aberto, carga e material? O varal é de piso ou de parede?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/69cbbc8db99a3f0001f7fa06"
+  },
+  {
+    "c": "03-Lavandería y orden",
+    "n": "Mop autoescorrível",
+    "id": "670c0e5f4a562120dfa7286c",
+    "es": "¿Te toca escurrir el trapero con la mano? Usa el balde giratorio para retirar el exceso de agua.",
+    "terms": [
+      "trapero autoescurrible 360 microfibra",
+      "mopa giratoria exprimidor integrado"
+    ],
+    "doubts": "Qual o volume do balde, peso da caixa, material e quantidade de refis? A oferta bate com o anúncio exato?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/670c0e5f4a562120dfa7286c"
+  },
+  {
+    "c": "03-Lavandería y orden",
+    "n": "Panos de microfibra",
+    "id": "679cae4eee584a000119c01c",
+    "es": "¿Quedan marcas después de secar? Pasa el paño compatible y deja el vidrio limpio.",
+    "terms": [
+      "paño microfibra limpieza vidrio x5",
+      "paños mágicos multisupeficie paquete 5"
+    ],
+    "doubts": "Quais materiais, dimensões e quantidade? Precisa de produto de limpeza?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/679cae4eee584a000119c01c"
+  },
+  {
+    "c": "04-Patio y jardín",
+    "n": "Gotejadores de jardim",
+    "id": "689720e7b6954f0001f94eb1",
+    "es": "¿Se seca la tierra de las materas cuando no estás? Ajusta el goteo a la planta y prueba cuánto tarda.",
+    "terms": [
+      "goteros riego materas ajustable",
+      "riego por goteo jardin kit picos"
+    ],
+    "doubts": "Quantidade, reservatório, vazão e tempo medido de irrigação?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/689720e7b6954f0001f94eb1"
+  },
+  {
+    "c": "04-Patio y jardín",
+    "n": "Aspersor de precisão",
+    "id": "6a8ecbee735e1e0001878341",
+    "es": "¿La manguera moja más el andén que el jardín? Ajusta el patrón del rociador a la zona que necesitas.",
+    "terms": [
+      "aspersor riego precisión jardín ajustable",
+      "rociador jardín patrón regulable manguera"
+    ],
+    "doubts": "Pressão recomendada, conexões e cobertura real?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6a8ecbee735e1e0001878341"
+  },
+  {
+    "c": "04-Patio y jardín",
+    "n": "Pá de jardim compacta",
+    "id": "669a5fdc409bb700b9bc584e",
+    "es": "¿Te cuesta mover tierra en las materas? Afloja y recoge con una pala que puedas manejar.",
+    "terms": [
+      "pala jardinería compacta trasplante macetas",
+      "pala mano jardinería dura con mango"
+    ],
+    "doubts": "Qual o material, dimensões e desempenho em solo argiloso?",
+    "score": 3,
+    "url": "https://app.adminer.pro/users/me/products/669a5fdc409bb700b9bc584e"
+  },
+  {
+    "c": "04-Patio y jardín",
+    "n": "Churrasqueira portátil",
+    "id": "6856985322cb90000195f709",
+    "es": "¿Quieres asar algo en el patio y tienes poco espacio? Abre la parrilla, úsala afuera y guárdala cuando enfríe.",
+    "terms": [
+      "parrilla portátil jardín plegable carbón",
+      "asador compacto patio plegable portátil"
+    ],
+    "doubts": "Qual o tamanho e peso embalado? Como desmonta e quais as instruções para uso externo?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6856985322cb90000195f709"
+  },
+  {
+    "c": "05-Mascotas",
+    "n": "Peitoral com guia",
+    "id": "6821e1d9eb27270001e390a5",
+    "es": "¿Tu perro jala mucho al salir? Ajusta el arnés a su medida antes de ponerle la correa.",
+    "terms": [
+      "arnés perro ajustable con correa",
+      "pechera para perro hebillas paseo tallas"
+    ],
+    "doubts": "Quais medidas de tórax e peso? A guia vem incluso? Como saber a talla?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6821e1d9eb27270001e390a5"
+  },
+  {
+    "c": "05-Mascotas",
+    "n": "Removedor de pelos pet",
+    "id": "6a95bc1a90966100015ee078",
+    "es": "¿Ves pelos de tu perro en el sofá? Pasa el removedor y junta los pelos en una sola pasada.",
+    "terms": [
+      "quitapelos mascotas reutilizable sofá",
+      "rodillo recolector pelos mascota mueble"
+    ],
+    "doubts": "Funciona em quais tecidos? Como esvazia e limpa?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6a95bc1a90966100015ee078"
+  },
+  {
+    "c": "05-Mascotas",
+    "n": "Fralda reutilizável canina",
+    "id": "68627d92efb83b0001eea26b",
+    "es": "¿Necesitas cuidar el sofá cuando tu perrita está en celo? Usa un pañal lavable de su talla.",
+    "terms": [
+      "pañal lavable perra celo ajustable",
+      "pañal canino hembra reutilizable velcro"
+    ],
+    "doubts": "Quais medidas, absorção e método de lavagem? Como evitar assaduras?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/68627d92efb83b0001eea26b"
+  },
+  {
+    "c": "05-Mascotas",
+    "n": "Portão de tela para pets",
+    "id": "6b01380c1250470001cc6fb1",
+    "es": "¿Tu perro se pasa a la cocina mientras preparas la comida? Pon una barrera de malla en el paso compatible.",
+    "terms": [
+      "puerta malla perros barrera mascota ajustable",
+      "red seguridad mascotas acceso sin taladro"
+    ],
+    "doubts": "Medidas, fixação e porte admitido? Não é barreira para crianças.",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b01380c1250470001cc6fb1"
+  },
+  {
+    "c": "06-Carro y viaje",
+    "n": "Kit fecha vão dos bancos",
+    "id": "67d6ccfda30e00000123ee34",
+    "es": "¿Otra vez se te cayó el celular entre el asiento y la consola? Tapa el espacio y mantén lo importante a mano.",
+    "terms": [
+      "relleno hueco asiento carro car gap x2",
+      "relleno espacio consola asiento auto agujero cinturón"
+    ],
+    "doubts": "Quais vãos e modelos servem? Interfere no cinto ou no curso do banco?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/67d6ccfda30e00000123ee34"
+  },
+  {
+    "c": "06-Carro y viaje",
+    "n": "Apoio de braço porta-objetos",
+    "id": "6a9806cea6d3e800018c1696",
+    "es": "¿Andas buscando dónde dejar el celular? Usa el apoyabrazos compatible para organizar lo que llevas.",
+    "terms": [
+      "reposabrazos carro organizador universal consola",
+      "apoyabrazos auto compartimento portaobjetos"
+    ],
+    "doubts": "Compatibilidade por console, dimensões, montagem e estabilidade?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6a9806cea6d3e800018c1696"
+  },
+  {
+    "c": "06-Carro y viaje",
+    "n": "Bolsa expansível de viagem",
+    "id": "6b24d1303258fc00017e6791",
+    "es": "¿Se te quedó todo por fuera de la maleta? Abre el cierre expansible del bolso para meter lo que falta.",
+    "terms": [
+      "bolso viaje expandible cremallera",
+      "maleta mano plegable extensible equipaje"
+    ],
+    "doubts": "Medidas expandida e fechada, tecido, cremalleras e política da companhia?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6b24d1303258fc00017e6791"
+  },
+  {
+    "c": "06-Carro y viaje",
+    "n": "Dispensador de viagem",
+    "id": "6a8ecd760036050001163144",
+    "es": "¿Te estorban varios frascos en el bolso? Lleva tus productos en un dispensador de viaje con varios compartimentos.",
+    "terms": [
+      "dispensador viaje 4 en 1 frascos recargables",
+      "dispensador cosméticos viaje cuatro contenedores"
+    ],
+    "doubts": "Capacidade por câmara, vedação e rotulagem dos frascos?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/6a8ecd760036050001163144"
+  },
+  {
+    "c": "07-Entreno en casa",
+    "n": "Faixa elástica FlexiFit",
+    "id": "67caee18e7bee800017941d9",
+    "es": "¿Quieres entrenar sin llenar la casa de máquinas? Usa una banda del nivel de resistencia adecuado.",
+    "terms": [
+      "banda elástica resistencia ejercicios casa",
+      "banda ejercicio multiagarre fitness portátil"
+    ],
+    "doubts": "Qual resistência, comprimento e instruções? O kit inclui uma ou múltiplas faixas?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/67caee18e7bee800017941d9"
+  },
+  {
+    "c": "07-Entreno en casa",
+    "n": "Treinador de bola com cordão",
+    "id": "675aa531025c780001436704",
+    "es": "¿El balón se te va cada vez que practicas? Entrena el toque en un espacio despejado con un cordón ajustable.",
+    "terms": [
+      "cinturón entrenador fútbol rebote cordón elástico",
+      "entrenador balón fútbol correa ajustable"
+    ],
+    "doubts": "O cordão é compatível com quais medidas de bola? Qual o alcance e inclui bola?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/675aa531025c780001436704"
+  },
+  {
+    "c": "07-Entreno en casa",
+    "n": "Barra de peito e braços",
+    "id": "6a907c4d0036050001179a58",
+    "es": "¿Quieres trabajar brazos y pecho sin salir? Usa la barra del nivel adecuado y sigue la postura indicada.",
+    "terms": [
+      "barra ejercitadora pecho brazos resistencia",
+      "barra flexión pecho brazos antideslizante"
+    ],
+    "doubts": "Qual resistência inicial? Que carga, materiais e instruções estão documentados?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6a907c4d0036050001179a58"
+  },
+  {
+    "c": "07-Entreno en casa",
+    "n": "Pedal exercitador portátil",
+    "id": "663206b258802b00bd5e5ae1",
+    "es": "¿Quieres pedalear en casa y tienes poco espacio? Usa el pedal compacto con una silla firme y una superficie estable.",
+    "terms": [
+      "mini bicicleta estática pedal portátil",
+      "pedalera ejercicio ajustable sentada manos pies"
+    ],
+    "doubts": "Qual peso volumétrico, estabilidade, resistência e espaço sob a cadeira?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/663206b258802b00bd5e5ae1"
+  },
+  {
+    "c": "08-Noche de juego y sala",
+    "n": "Jogo de triângulos",
+    "id": "6a52830e654efd0001eb8988",
+    "es": "¿Se cansaron de jugar lo mismo en la sala? Prueben formar triángulos y conquistar espacios en una partida familiar.",
+    "terms": [
+      "juego familiar formar triángulos bandas elásticas",
+      "tablero triangular estrategia pines fichas 2 a 4"
+    ],
+    "doubts": "Quais regras, tamanho, número de jogadores e idade segura para as peças pequenas?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/6a52830e654efd0001eb8988"
+  },
+  {
+    "c": "08-Noche de juego y sala",
+    "n": "Jogo Crazy TrashCan",
+    "id": "6b0bc1cf1250470001cd05f0",
+    "es": "¿Quieren un reto corto para jugar en familia? Armen el juego y prueben quién acierta más veces.",
+    "terms": [
+      "juego puntería papel papelera Crazy TrashCan",
+      "juego mesa papelera lanzar bolitas familia"
+    ],
+    "doubts": "Como o alvo se move? Exige pilha? Quais acessórios, idade e regras?",
+    "score": 3,
+    "url": "https://app.adminer.pro/users/me/products/6b0bc1cf1250470001cd05f0"
+  },
+  {
+    "c": "08-Noche de juego y sala",
+    "n": "Protetor para sofá",
+    "id": "67f9131e8567ce0001dc737c",
+    "es": "¿No quieres que la sala termine llena de manchas? Cubre el sofá con un protector de la medida correcta.",
+    "terms": [
+      "protector sofá lavable elástico",
+      "funda sofá protector derrames tallas"
+    ],
+    "doubts": "Qual formato de sofá serve, como fixa, resiste à água e pode lavar?",
+    "score": 5,
+    "url": "https://app.adminer.pro/users/me/products/67f9131e8567ce0001dc737c"
+  },
+  {
+    "c": "08-Noche de juego y sala",
+    "n": "Proteção de mesa",
+    "id": "67ea8b948567ce0001d406a3",
+    "es": "¿Las bebidas dejan marcas cuando se reúnen? Cubre la mesa con un protector que le quede bien.",
+    "terms": [
+      "protector de mesa transparente anti rayones",
+      "cubierta impermeable mesa comedor medidas"
+    ],
+    "doubts": "Qual material, espessura e medidas? Resiste a copos quentes e como limpa?",
+    "score": 4,
+    "url": "https://app.adminer.pro/users/me/products/67ea8b948567ce0001d406a3"
+  }
+]

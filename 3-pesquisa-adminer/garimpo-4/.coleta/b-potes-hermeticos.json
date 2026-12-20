@@ -1,0 +1,661 @@
+{
+  "target": {
+    "slug": "potes-hermeticos",
+    "label": "Potes herméticos",
+    "admin": "https://app.adminer.pro/users/me/products/6718b548e57c0f0001621ffe",
+    "sales": "https://marahstore.com.co/products/recipientes-hermeticos-de-cocina-7-und",
+    "lastAd": "https://marahstore.com.co/products/recipientes-hermeticos-de-cocina-7-und",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Potes herméticos/C01-envio-gratis-pago-contra-entrega.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6a907aaf9660197b324beeb0",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Bancada de cozinha com recipientes transparentes vazios, tampas brancas e etiquetas. Chamada destaca kit com 7 unidades. Sem preço ou CTA. **Hipótese.** **G2:** apresentação natural do kit, enfatizando quantidade e acessórios incluídos.",
+        "id": "C01",
+        "advertiser": "MARAH STORE",
+        "reuse": 1,
+        "days": 1
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Potes herméticos/C02-recipientes-hermeticos-de-cocina-7-und-optimiza-.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b222dabe5c5e6784ca12320",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Sete recipientes preenchidos, etiquetas reutilizáveis, marcador e ampliação da tampa. Lista de benefícios e aplicações. Sem preço ou CTA. **Hipótese.** **G2:** composição informativa que responde o que acompanha o kit. Validar vedação, material e capacidades.",
+        "id": "C02",
+        "advertiser": "MARAH STORE",
+        "reuse": 1,
+        "days": 3
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Potes herméticos/C03-envio-gratis-pago-contra-entrega.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6a924ed321b6f3407c3c3dca",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Mãos despejando macarrão em recipiente transparente. Selo de frete grátis em inglês. Sem preço ou CTA. **Hipótese.** **G2:** ação cotidiana como quadro zero, reduzindo a distância entre apresentação e demonstração.",
+        "id": "C03",
+        "advertiser": "MARAH STORE",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/01-Cocina/Potes herméticos/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "4",
+    "creatives": "4",
+    "grid": [
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222dabe5c5e6784ca12320"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222db2dacad4e7487c7611"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222db482308267872b5fa2"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b222dabdacad4e7487c7524"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b092104b926a4f048c129d0"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b09210493a2f3359f2a2c95"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc23fe4fed9d834245a78"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0921042393aaf00c5bc522"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "2 dias · MARAH STORE · marahstore.com.co · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a924ed321b6f3407c3c3dca"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "1 dia · MARAH STORE · marahstore.com.co · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a907aaf9660197b324beeb0"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8faae8ea15fc88ea7bd617"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8faae84c89e62edd6ff8d2"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8faae84c89e62edd6ff8c9"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8faae8dcb85b9a1b7ac9f1"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8faae84c89e62edd6ff8c5"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "MARAH STORE · marahstore.com.co · ver mais ... · Optimiza el espacio en tu · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8faae84c89e62edd6ff8cc"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "2 dias · MARAH STORE · marahstore.com.co · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8dd3e383c53d3e2b3d06c1"
+      },
+      {
+        "advertiser": "MARAH STORE",
+        "desc": "5 dias · MARAH STORE · marahstore.com.co · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a8dd3e399fb2df2de81339c"
+      }
+    ],
+    "sales": "https://marahstore.com.co/products/recipientes-hermeticos-de-cocina-7-und",
+    "seven": "0%",
+    "title": "Recipientes Hermeticos De Cocina 7 Und"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/potes-hermeticos-marahstore",
+  "url": "https://marahstore.com.co/products/recipientes-hermeticos-de-cocina-7-und",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "MARAH STORE ",
+        "index": 0,
+        "priority": 0,
+        "section": "Cierre hermetico con sello de silicona",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/MARAH.png?v=1727110473&width=240",
+          "https://marahstore.com.co/cdn/shop/files/MARAH.png?v=1727110473&width=600",
+          "https://marahstore.com.co/cdn/shop/files/MARAH.png?v=1727110473&width=120",
+          "https://marahstore.com.co/cdn/shop/files/MARAH.png?v=1727110473&width=180"
+        ],
+        "type": "candidate",
+        "y": 3434
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=713",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=1946",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=246",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=493",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=600",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=823",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=990",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=1100",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=1206",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=1346",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=1426",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=1646"
+        ],
+        "type": "candidate",
+        "y": 208
+      },
+      {
+        "alt": "",
+        "index": 2,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=713",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=1946",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=246",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=493",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=600",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=823",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=990",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=1100",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=1206",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=1346",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=1426",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=1646"
+        ],
+        "type": "candidate",
+        "y": 208
+      },
+      {
+        "alt": "Recipientes Hermeticos De Cocina 7 Und",
+        "index": 3,
+        "priority": 0,
+        "section": "Recipientes Hermeticos De Cocina 7 Und",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=208",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=416",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=54",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=74",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=104",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=162",
+          "https://marahstore.com.co/cdn/shop/files/1_0822423a-d74f-4dd1-9b0b-10d15c12f356.webp?v=1773855049&width=324"
+        ],
+        "type": "candidate",
+        "y": 606
+      },
+      {
+        "alt": "Recipientes Hermeticos De Cocina 7 Und",
+        "index": 4,
+        "priority": 0,
+        "section": "Recipientes Hermeticos De Cocina 7 Und",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=208",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=416",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=54",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=74",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=104",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=162",
+          "https://marahstore.com.co/cdn/shop/files/2_08dfbe00-0642-4a17-865a-b28ae2a90b4a.webp?v=1773855049&width=324"
+        ],
+        "type": "candidate",
+        "y": 606
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "¡MANTÉN TUS ALIMENTOS FRESCOS Y ORGANIZADOS!",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/Untitled_design_-_2022-09-19T150120.065_480x480_3a3ef84a-f1af-49db-bbe4-276d1c2c9d49.webp?v=1727293557&width=535",
+          "https://marahstore.com.co/cdn/shop/files/Untitled_design_-_2022-09-19T150120.065_480x480_3a3ef84a-f1af-49db-bbe4-276d1c2c9d49.webp?v=1727293557&width=1500",
+          "https://marahstore.com.co/cdn/shop/files/Untitled_design_-_2022-09-19T150120.065_480x480_3a3ef84a-f1af-49db-bbe4-276d1c2c9d49.webp?v=1727293557&width=165",
+          "https://marahstore.com.co/cdn/shop/files/Untitled_design_-_2022-09-19T150120.065_480x480_3a3ef84a-f1af-49db-bbe4-276d1c2c9d49.webp?v=1727293557&width=360",
+          "https://marahstore.com.co/cdn/shop/files/Untitled_design_-_2022-09-19T150120.065_480x480_3a3ef84a-f1af-49db-bbe4-276d1c2c9d49.webp?v=1727293557&width=750",
+          "https://marahstore.com.co/cdn/shop/files/Untitled_design_-_2022-09-19T150120.065_480x480_3a3ef84a-f1af-49db-bbe4-276d1c2c9d49.webp?v=1727293557&width=1070"
+        ],
+        "type": "candidate",
+        "y": 2291
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "Cierre exclusivo Airlock",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/imgi_24_D_NQ_NP_2X_901412-MLM70856943536_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_82a39963-3721-4239-a132-48a539e7f8ba.webp?v=1752778553&width=535",
+          "https://marahstore.com.co/cdn/shop/files/imgi_24_D_NQ_NP_2X_901412-MLM70856943536_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_82a39963-3721-4239-a132-48a539e7f8ba.webp?v=1752778553&width=1500",
+          "https://marahstore.com.co/cdn/shop/files/imgi_24_D_NQ_NP_2X_901412-MLM70856943536_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_82a39963-3721-4239-a132-48a539e7f8ba.webp?v=1752778553&width=165",
+          "https://marahstore.com.co/cdn/shop/files/imgi_24_D_NQ_NP_2X_901412-MLM70856943536_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_82a39963-3721-4239-a132-48a539e7f8ba.webp?v=1752778553&width=360",
+          "https://marahstore.com.co/cdn/shop/files/imgi_24_D_NQ_NP_2X_901412-MLM70856943536_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_82a39963-3721-4239-a132-48a539e7f8ba.webp?v=1752778553&width=750",
+          "https://marahstore.com.co/cdn/shop/files/imgi_24_D_NQ_NP_2X_901412-MLM70856943536_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_82a39963-3721-4239-a132-48a539e7f8ba.webp?v=1752778553&width=1070"
+        ],
+        "type": "candidate",
+        "y": 2948
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "Cierre hermetico con sello de silicona",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/imgi_30_D_NQ_NP_2X_988834-MLM70857003632_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_261b649c-eb51-451b-b768-e442b469fa11.webp?v=1752778554&width=535",
+          "https://marahstore.com.co/cdn/shop/files/imgi_30_D_NQ_NP_2X_988834-MLM70857003632_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_261b649c-eb51-451b-b768-e442b469fa11.webp?v=1752778554&width=1500",
+          "https://marahstore.com.co/cdn/shop/files/imgi_30_D_NQ_NP_2X_988834-MLM70857003632_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_261b649c-eb51-451b-b768-e442b469fa11.webp?v=1752778554&width=165",
+          "https://marahstore.com.co/cdn/shop/files/imgi_30_D_NQ_NP_2X_988834-MLM70857003632_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_261b649c-eb51-451b-b768-e442b469fa11.webp?v=1752778554&width=360",
+          "https://marahstore.com.co/cdn/shop/files/imgi_30_D_NQ_NP_2X_988834-MLM70857003632_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_261b649c-eb51-451b-b768-e442b469fa11.webp?v=1752778554&width=750",
+          "https://marahstore.com.co/cdn/shop/files/imgi_30_D_NQ_NP_2X_988834-MLM70857003632_082023-F-recipientes-hermeticos-de-almacenamiento-de-cocina-set-7-pz_261b649c-eb51-451b-b768-e442b469fa11.webp?v=1752778554&width=1070"
+        ],
+        "type": "candidate",
+        "y": 3623
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "Lo puedo reclamar en oficina",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/transportadoras.webp?v=1730910252&width=535",
+          "https://marahstore.com.co/cdn/shop/files/transportadoras.webp?v=1730910252&width=1500",
+          "https://marahstore.com.co/cdn/shop/files/transportadoras.webp?v=1730910252&width=165",
+          "https://marahstore.com.co/cdn/shop/files/transportadoras.webp?v=1730910252&width=360",
+          "https://marahstore.com.co/cdn/shop/files/transportadoras.webp?v=1730910252&width=750",
+          "https://marahstore.com.co/cdn/shop/files/transportadoras.webp?v=1730910252&width=1070"
+        ],
+        "type": "candidate",
+        "y": 5409
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Recipientes Hermeticos De Cocina 7 Und",
+        "y": 737
+      },
+      {
+        "tag": "H2",
+        "text": "¡MANTÉN TUS ALIMENTOS FRESCOS Y ORGANIZADOS!",
+        "y": 1848
+      },
+      {
+        "tag": "H2",
+        "text": "Cierre exclusivo Airlock",
+        "y": 2692
+      },
+      {
+        "tag": "H2",
+        "text": "Cierre hermetico con sello de silicona",
+        "y": 3333
+      },
+      {
+        "tag": "H2",
+        "text": "Medidas y características",
+        "y": 4055
+      },
+      {
+        "tag": "H2",
+        "text": "🚨 Compra ahora, quedan muy pocas unidades disponibles 🚨",
+        "y": 4457
+      },
+      {
+        "tag": "H2",
+        "text": "Características",
+        "y": 4617
+      },
+      {
+        "tag": "H2",
+        "text": "Preguntas frecuentes",
+        "y": 5010
+      },
+      {
+        "tag": "H3",
+        "text": "Cuanto tarda en llegar",
+        "y": 5183
+      },
+      {
+        "tag": "H3",
+        "text": "Cuanto tiene de garantia",
+        "y": 5246
+      },
+      {
+        "tag": "H3",
+        "text": "Lo puedo reclamar en oficina",
+        "y": 5309
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito",
+        "y": 3467
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(0, 0, 0, 0.75)",
+    "h": 8042,
+    "media": [
+      {
+        "alt": "",
+        "index": 7,
+        "section": "Recipientes Hermeticos De Cocina 7 Und",
+        "shown": true,
+        "sources": [
+          "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=535",
+          "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=1500",
+          "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=165",
+          "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=360",
+          "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=750",
+          "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=1070"
+        ],
+        "type": "gif",
+        "y": 1447
+      }
+    ],
+    "sections": [
+      {
+        "heading": [
+          "Recipientes Hermeticos De Cocina 7 Und"
+        ],
+        "height": 1047,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Recipientes Hermeticos De Cocina 7 Und",
+          "★ ★ ★ ★ ★",
+          "160 reseñas",
+          "ANTES: 160,000.00COP",
+          "89,900.00COP",
+          "44",
+          "%",
+          "Ahorra $70.100,00",
+          "Envio gratis • Disponible",
+          "Compra Garantizada. Compra tranquilo, este producto tiene 30 días de garantía",
+          "Más Vendido Entre los productos de esta categoría",
+          "A Valeria R. y a otras 171 personas les gusta este producto"
+        ],
+        "role": "shopify-section-template--18241414594812__main",
+        "y": 201
+      },
+      {
+        "heading": [
+          "Recipientes Hermeticos De Cocina 7 Und"
+        ],
+        "height": 1047,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Recipientes Hermeticos De Cocina 7 Und",
+          "★ ★ ★ ★ ★",
+          "160 reseñas",
+          "ANTES: 160,000.00COP",
+          "89,900.00COP",
+          "44",
+          "%",
+          "Ahorra $70.100,00",
+          "Envio gratis • Disponible",
+          "Compra Garantizada. Compra tranquilo, este producto tiene 30 días de garantía",
+          "Más Vendido Entre los productos de esta categoría",
+          "A Valeria R. y a otras 171 personas les gusta este producto"
+        ],
+        "role": "MainProduct-template--18241414594812__main",
+        "y": 201
+      },
+      {
+        "heading": [],
+        "height": 171,
+        "lines": [],
+        "role": "shopify-section-template--18241414594812__image_with_text_nqte4P",
+        "y": 1248
+      },
+      {
+        "heading": [
+          "¡MANTÉN TUS ALIMENTOS FRESCOS Y ORGANIZADOS!"
+        ],
+        "height": 844,
+        "lines": [
+          "¡MANTÉN TUS ALIMENTOS FRESCOS Y ORGANIZADOS!",
+          "¿Estás cansado de lidiar con alimentos en mal estado y una despensa desordenada? ¿Frustrado por encontrar tus ingredientes arruinados por la humedad o el aire? ¡Es hora de transformar tu cocina y decir adiós al caos con nuestro set de 7 contenedores herméticos! 🫙"
+        ],
+        "role": "shopify-section-template--18241414594812__image_with_text_dbxKHk",
+        "y": 1419
+      },
+      {
+        "heading": [
+          "Cierre exclusivo Airlock"
+        ],
+        "height": 657,
+        "lines": [
+          "Cierre exclusivo Airlock",
+          "Imagine una despensa donde cada alimento tiene su lugar, protegido de la humedad y el aire, manteniéndose fresco durante más tiempo."
+        ],
+        "role": "shopify-section-template--18241414594812__image_with_text_HWVLfw",
+        "y": 2263
+      },
+      {
+        "heading": [
+          "Cierre hermetico con sello de silicona"
+        ],
+        "height": 675,
+        "lines": [
+          "Cierre hermetico con sello de silicona",
+          "🥖 No importa si se trata de pastas, granos, cereales o legumbres, cada uno de tus ingredientes se mantendrá fresco y en perfecto estado. 🫘"
+        ],
+        "role": "shopify-section-template--18241414594812__image_with_text_A76Pqy",
+        "y": 2920
+      },
+      {
+        "heading": [
+          "Medidas y características"
+        ],
+        "height": 833,
+        "lines": [
+          "Medidas y características",
+          "Este set incluye",
+          "1 contenedor XL (1,9 L)",
+          "2 contenedores L (1,2 L)",
+          "2 contenedores M (0,8 L)",
+          "2 contenedores S (0,5 L)"
+        ],
+        "role": "shopify-section-template--18241414594812__image_with_text_HN6rAC",
+        "y": 3595
+      },
+      {
+        "heading": [
+          "🚨 Compra ahora, quedan muy pocas unidades disponibles 🚨"
+        ],
+        "height": 160,
+        "lines": [
+          "🚨 Compra ahora, quedan muy pocas unidades disponibles 🚨"
+        ],
+        "role": "shopify-section-template--18241414594812__rich_text_hgy9Et",
+        "y": 4427
+      },
+      {
+        "heading": [
+          "Características"
+        ],
+        "height": 396,
+        "lines": [
+          "Características",
+          "✅ Cierre 100% hermético para asegurar la frescura de tus alimentos.",
+          "✅ Mecanismo de cierre Airlock, fácil de abrir y cerrar.",
+          "✅ Cuerpo transparente para que puedas ver todos tus alimentos.",
+          "✅ Material: ABS, resistente y duradero.",
+          "✅ Libres de BPA."
+        ],
+        "role": "shopify-section-template--18241414594812__rich_text_WpWJMQ",
+        "y": 4587
+      },
+      {
+        "heading": [
+          "Preguntas frecuentes",
+          "Cuanto tarda en llegar",
+          "Cuanto tiene de garantia",
+          "Lo puedo reclamar en oficina"
+        ],
+        "height": 398,
+        "lines": [
+          "Preguntas frecuentes",
+          "Cuanto tarda en llegar",
+          "Cuanto tiene de garantia",
+          "Lo puedo reclamar en oficina"
+        ],
+        "role": "shopify-section-template--18241414594812__collapsible_content_3jp9mq",
+        "y": 4983
+      },
+      {
+        "heading": [],
+        "height": 136,
+        "lines": [],
+        "role": "shopify-section-template--18241414594812__image_with_text_KyUgWw",
+        "y": 5381
+      },
+      {
+        "heading": [],
+        "height": 1087,
+        "lines": [
+          "5.0",
+          "4 reseñas",
+          "Escriba un comentario",
+          "SL",
+          "Sara L.",
+          "Son hermosos tal como las imágenes",
+          "HG",
+          "Hernán G.",
+          "Compra verificada",
+          "Ya lo he pedido antes, tal como se muestra.",
+          "FA",
+          "Francisco A.",
+          "Compra verificada",
+          "es perfecto y grande , se ve bien",
+          "VG"
+        ],
+        "role": "shopify-section-template--18241414594812__172788339681d45142",
+        "y": 5517
+      }
+    ],
+    "tags": [
+      [
+        "shopify-block-AMWwyK1VFb01hQTA0O__releasit_cod_form_button_app_block_GQd4aM",
+        "shopify-block shopify-app-block rsi-app-block-container",
+        false
+      ],
+      [
+        "rsi-button-hook",
+        "_rsi-buy-now-button-app-block-hook _rsi-buy-now-button-app-block-hook-force",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nRecipientes Hermeticos De Cocina 7 Und\n★ ★ ★ ★ ★\n160 reseñas\nANTES: 160,000.00COP\n89,900.00COP\n44\n%\nAhorra $70.100,00\nEnvio gratis • Disponible\nCompra Garantizada. Compra tranquilo, este producto tiene 30 días de garantía\nMás Vendido Entre los productos de esta categoría\nA Valeria R. y a otras 171 personas les gusta este producto\n¡MANTÉN TUS ALIMENTOS FRESCOS Y ORGANIZADOS!\n¿Estás cansado de lidiar con alimentos en mal estado y una despensa desordenada? ¿Frustrado por encontrar tus ingredientes arruinados por la humedad o el aire? ¡Es hora de transformar tu cocina y decir adiós al caos con nuestro set de 7 contenedores herméticos! 🫙\nCierre exclusivo Airlock\nImagine una despensa donde cada alimento tiene su lugar, protegido de la humedad y el aire, manteniéndose fresco durante más tiempo.\nCierre hermetico con sello de silicona\n🥖 No importa si se trata de pastas, granos, cereales o legumbres, cada uno de tus ingredientes se mantendrá fresco y en perfecto estado. 🫘\nMedidas y características\nEste set incluye\n1 contenedor XL (1,9 L)\n2 contenedores L (1,2 L)\n2 contenedores M (0,8 L)\n2 contenedores S (0,5 L)\n🚨 Compra ahora, quedan muy pocas unidades disponibles 🚨\nCaracterísticas\n✅ Cierre 100% hermético para asegurar la frescura de tus alimentos.\n✅ Mecanismo de cierre Airlock, fácil de abrir y cerrar.\n✅ Cuerpo transparente para que puedas ver todos tus alimentos.\n✅ Material: ABS, resistente y duradero.\n✅ Libres de BPA.\nPreguntas frecuentes\nCuanto tarda en llegar\nCuanto tiene de garantia\nLo puedo reclamar en oficina\n5.0\n4 reseñas\nEscriba un comentario\nSL\nSara L.\nSon hermosos tal como las imágenes\nHG\nHernán G.\nCompra verificada\nYa lo he pedido antes, tal como se muestra.\nFA\nFrancisco A.\nes perfecto y grande , se ve bien\nVG\nVíctor G.\nMuy buenos la verdad, llegaron muy bien embalados y sin ningún problema, se sienten bien y sellan sin problemas, la caja vino un poco golpeada, pero tal cual solo el cartón, l...Mostrar reseña completa",
+    "title": "Recipientes Hermeticos De Cocina 7 Und",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 8042,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 7,
+      "section": "Recipientes Hermeticos De Cocina 7 Und",
+      "shown": true,
+      "sources": [
+        "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=1500",
+        "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=165",
+        "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=360",
+        "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=535",
+        "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=750",
+        "https://marahstore.com.co/cdn/shop/files/gif2_landing-min-3165529.gif?v=1727293269&width=1070"
+      ],
+      "type": "gif",
+      "y": 1447,
+      "file": "animacao-01.webp",
+      "formatNote": "WebP animado recebido do CDN para o endereço publicado como GIF"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 6369,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "Carrinho",
+        "label": "Carrito",
+        "y": 2722
+      }
+    ]
+  }
+}

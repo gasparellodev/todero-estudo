@@ -1,0 +1,454 @@
+{
+  "target": {
+    "slug": "fecha-vao-dos-bancos",
+    "label": "Kit fecha vão dos bancos",
+    "admin": "https://app.adminer.pro/users/me/products/67d6ccfda30e00000123ee34",
+    "sales": "https://savatienda.com/products/car-gap",
+    "lastAd": "https://savatienda.com/products/car-gap",
+    "ads": [],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/06-Carro y viaje/Kit fecha vão dos bancos/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "27",
+    "creatives": "16",
+    "grid": [
+      {
+        "advertiser": "Sava Tienda",
+        "desc": "Sava Tienda · savatienda.com · ver mais ... · +8.500 clientes satisfechos ✅ · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0a7078725bf1d2636de49b"
+      },
+      {
+        "advertiser": "Sava Tienda",
+        "desc": "Sava Tienda · savatienda.com · ver mais ... · +8.500 clientes satisfechos ✅ · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 2,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a69708bbc9a38ad0e3fdcfe"
+      }
+    ],
+    "sales": "https://savatienda.com/products/car-gap",
+    "seven": "Aumentou 285%",
+    "title": "Kit X 2 CAR GAP™ Relleno de Espacios"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/fecha-vao-dos-bancos-savatienda",
+  "url": "https://savatienda.com/products/car-gap",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 0,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=713",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=1946",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=246",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=493",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=600",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=823",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=990",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=1100",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=1206",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=1346",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=1426",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Kitx2_Variacion_1.webp?v=1762448563&width=1646"
+        ],
+        "type": "candidate",
+        "y": 53
+      },
+      {
+        "alt": "",
+        "index": 1,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=713",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=1946",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=246",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=493",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=600",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=823",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=990",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=1100",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=1206",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=1346",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=1426",
+          "https://savatienda.com/cdn/shop/files/CAR_GAP_Beneficios.webp?v=1762448563&width=1646"
+        ],
+        "type": "candidate",
+        "y": 53
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "¿Cansado de perder objetos entre los asientos?😫",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/savatienda.com_1_1.webp?v=1762449109"
+        ],
+        "type": "candidate",
+        "y": 1468
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "¡Tenemos la solución!💺",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/D_NQ_NP_2X_647300-CBT82540203537_022025-F.webp?v=1749505002"
+        ],
+        "type": "candidate",
+        "y": 2162
+      },
+      {
+        "alt": "",
+        "index": 12,
+        "priority": 0,
+        "section": "No pierda mas tiempo buscando objetos perdido entre los asientos ⏱️😫",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/CAR_GAP_Beneficios.webp?v=1762448563"
+        ],
+        "type": "candidate",
+        "y": 2813
+      },
+      {
+        "alt": "",
+        "index": 13,
+        "priority": 0,
+        "section": "👌Diseño Calidad",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/D_NQ_NP_2X_706393-MCO83879227450_042025-F_1.webp?v=1762448484"
+        ],
+        "type": "candidate",
+        "y": 3549
+      },
+      {
+        "alt": "",
+        "index": 14,
+        "priority": 0,
+        "section": "✅Características",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/CKit_x2_Unidades_1.webp?v=1762448354"
+        ],
+        "type": "candidate",
+        "y": 4592
+      },
+      {
+        "alt": "",
+        "index": 15,
+        "priority": 0,
+        "section": "🛍️La Compra Incluye",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0827/4581/9475/files/gif_compra_paga.webp?v=1729804819"
+        ],
+        "type": "candidate",
+        "y": 5292
+      },
+      {
+        "alt": "Superintendencia de Industria y Comercio y Cámara Colombiana de Comercio Electrónico",
+        "index": 16,
+        "priority": 0,
+        "section": "🛍️La Compra Incluye",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/Captura-de-Pantalla-2022-11-16-a-las-9.45.14-a.-m.-1.png?v=1752700919"
+        ],
+        "type": "candidate",
+        "y": 5485
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H1",
+        "text": "Kit X 2 CAR GAP™ Relleno de Espacios",
+        "y": 450
+      },
+      {
+        "tag": "H2",
+        "text": "¿Cansado de perder objetos entre los asientos?😫",
+        "y": 1398
+      },
+      {
+        "tag": "H1",
+        "text": "¡Tenemos la solución!💺",
+        "y": 1866
+      },
+      {
+        "tag": "H2",
+        "text": "No pierda mas tiempo buscando objetos perdido entre los asientos ⏱️😫",
+        "y": 2579
+      },
+      {
+        "tag": "H1",
+        "text": "👌Diseño Calidad",
+        "y": 3232
+      },
+      {
+        "tag": "H1",
+        "text": "✅Características",
+        "y": 3969
+      },
+      {
+        "tag": "H1",
+        "text": "🛍️La Compra Incluye",
+        "y": 5011
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "EasySell",
+        "label": "PEDIR Y PAGAR AL RECIBIR",
+        "y": 1007
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(46, 42, 57, 0.75)",
+    "h": 8488,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "Kit X 2 CAR GAP™ Relleno de Espacios",
+          "¿Cansado de perder objetos entre los asientos?😫",
+          "¡Tenemos la solución!💺",
+          "No pierda mas tiempo buscando objetos perdido entre los asientos ⏱️😫",
+          "👌Diseño Calidad"
+        ],
+        "height": 5569,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "SAVA TIENDA",
+          "Kit X 2 CAR GAP™ Relleno de Espacios",
+          "101 Reseñas",
+          "Precio habitual",
+          "$ 135.000",
+          "Precio de oferta",
+          "$ 79.900Oferta",
+          "MAS VENDIDO | +1000 Vendidos",
+          "✓",
+          "Evita que caigan tus cosas.",
+          "✓",
+          "2 piezas, para cada lado.",
+          "✓",
+          "Diseño Universal."
+        ],
+        "role": "shopify-section-template--24408300912898__main",
+        "y": 47
+      },
+      {
+        "heading": [
+          "Kit X 2 CAR GAP™ Relleno de Espacios",
+          "¿Cansado de perder objetos entre los asientos?😫",
+          "¡Tenemos la solución!💺",
+          "No pierda mas tiempo buscando objetos perdido entre los asientos ⏱️😫",
+          "👌Diseño Calidad"
+        ],
+        "height": 5168,
+        "lines": [
+          "SAVA TIENDA",
+          "Kit X 2 CAR GAP™ Relleno de Espacios",
+          "101 Reseñas",
+          "Precio habitual",
+          "$ 135.000",
+          "Precio de oferta",
+          "$ 79.900Oferta",
+          "MAS VENDIDO | +1000 Vendidos",
+          "✓",
+          "Evita que caigan tus cosas.",
+          "✓",
+          "2 piezas, para cada lado.",
+          "✓",
+          "Diseño Universal.",
+          "Color Disponible"
+        ],
+        "role": "ProductInfo-template--24408300912898__main",
+        "y": 436
+      },
+      {
+        "heading": [],
+        "height": 218,
+        "lines": [
+          "Kit x 2 Unidades",
+          "$ 79.900",
+          "Kit x 4 Unidades",
+          "MAS VENDIDO 🔥",
+          "$ 159.800",
+          "$ 125.000",
+          "PEDIR Y PAGAR AL RECIBIR"
+        ],
+        "role": "template--24408300912898__main",
+        "y": 854
+      }
+    ],
+    "tags": [
+      [
+        "easysell-embedded-offers",
+        "",
+        true
+      ],
+      [
+        "es-popup-button",
+        "es-popup-button es-popup-button-product cart-shaker es-animation-bounce",
+        true
+      ],
+      [
+        "easysell-modal",
+        "es-modal",
+        false
+      ],
+      [
+        "easysell",
+        "es-css",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nSAVA TIENDA\nKit X 2 CAR GAP™ Relleno de Espacios\n101 Reseñas\nPrecio habitual\n$ 135.000\nPrecio de oferta\n$ 79.900Oferta\nMAS VENDIDO | +1000 Vendidos\n✓\nEvita que caigan tus cosas.\n2 piezas, para cada lado.\nDiseño Universal.\nColor Disponible\nNegro\nKit x 2 Unidades\n$ 79.900\nKit x 4 Unidades\nMAS VENDIDO 🔥\n$ 159.800\n$ 125.000\nPEDIR Y PAGAR AL RECIBIR\nCalidad\nPremium\nGarantía\nde 30 Días\nEnvío\nGratis\nPaga\nal Recibir\nAhorra un 15% al pagar por anticipado\nRecibimos múltiples medios de pago\n¿Cansado de perder objetos entre los asientos?😫\n¡Tenemos la solución!💺\nNuestro CAR GAP™ es un accesorio simple e ingenioso diseñado para cerrar la brecha entre los asientos delanteros y la consola central de automóviles, camiones, SUV y minivans\nNo pierda mas tiempo buscando objetos perdido entre los asientos ⏱️😫\nEvita que objetos pequeños como llaves, teléfonos, monedas y otros objetos personales caigan al espacio entre el asiento del carro.\n👌Diseño Calidad\nEl diseño de calidad de nuestro CAR GAP™ se caracteriza por su atención al detalle y su funcionalidad. Fabricado con materiales de primera calidad, presenta una estructura robusta y duradera que garantiza su resistencia a lo largo tiempo.\n✅Características\n🌎Diseño Universal: Se adapta a una amplia variedad de modelos y marcas de automóviles, proporcionando una solución practica y versátil para rellenar los huecos entre los asiento.\n🔨Material Duradero: Fabricado con materiales de alta calidad y durabilidad, asegurando que el producto sea resistente al uso diario y al desgaste\n🔧Fácil Instalación: Su diseño simple y su método de instalación sin herramientas permiten que se coloque y retire fácilmente en cuestión de segundos, sin necesidad de complicaciones.\n🛍️La Compra Incluye\n👉 2 x CAR GAP™ Relleno de Asiento\n👉Color: Negro\n👉Material: Cuero Sintético de Poliuretano\n👉Tamaño: 44.5 x 7.3 x 3.4 cm\nComentarios de los clientes\n4.9\n101 reseñas\n5 estrella\n90\n4 estrella\n11\n3 estrella\n0\n2 estrella\n1 estrella\nEscriba un comentario\nEnrique R.\nBuen artículo, encaja perfecto en un bmw serie 1 2007.\nFrancisco\nEncaja perfecto en el espacio que hay entre el asiento y la consola central, evita que se me caigan las cosas por ahí\nIsabel J.\nYa no se me caen las cosas por el hueco de las sillas, muy bueno\nRosario O.\nSe adapta genial\nHernán S.\nSuper Recomendado vale la pena\nDaniel H.\nEs Ok. Me gusta mucho. Es muy útil la verdad\n1\n2\n3\n4\n5",
+    "title": "Kit X 2 CAR GAP™ Relleno de Espacios",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 8488,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "EasySell",
+    "fields": [
+      {
+        "name": "Nombre *",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Apellidos *",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Celular con WhatsApp *",
+        "required": true,
+        "type": "tel"
+      },
+      {
+        "name": "Departamento *",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ciudad/Municipio *",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Dirección Completa *",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Barrio/Sector *",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "offers": [
+      "Kit x 2 Unidades",
+      "$ 79.900",
+      "Kit x 4 Unidades",
+      "$ 159.800",
+      "$ 125.000",
+      "ENVÍO GRATIS",
+      "Subtotal",
+      "Envío",
+      "TOTAL",
+      "Pagas al Recibir : $ 79.900",
+      "Paga ahora solo : $ 67.915"
+    ],
+    "sections": [
+      "Kit x 2 Unidades",
+      "$ 79.900",
+      "Kit x 4 Unidades",
+      "MAS VENDIDO 🔥",
+      "$ 159.800",
+      "$ 125.000",
+      "ENVÍO GRATIS",
+      "Gratis",
+      "COMPLETE LOS DATOS DE SU PEDIDO",
+      "Nombre",
+      "*",
+      "Apellidos",
+      "Celular con WhatsApp",
+      "Departamento",
+      "Selecciona El Departamento",
+      "Antioquia",
+      "Atlántico",
+      "Bolívar",
+      "Boyacá",
+      "Caldas",
+      "Casanare",
+      "Cauca",
+      "Cesar",
+      "Córdoba",
+      "Cundinamarca",
+      "Huila"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "alt": "",
+      "index": 10,
+      "priority": 0,
+      "section": "¿Cansado de perder objetos entre los asientos?😫",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/savatienda.com_1_1.webp?v=1762449109"
+      ],
+      "type": "animacao",
+      "y": 1468,
+      "file": "animacao-01.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0655/0854/0674/files/savatienda.com_1_1.webp?v=1762449109"
+    },
+    {
+      "alt": "",
+      "index": 15,
+      "priority": 0,
+      "section": "🛍️La Compra Incluye",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/s/files/1/0827/4581/9475/files/gif_compra_paga.webp?v=1729804819"
+      ],
+      "type": "animacao",
+      "y": 5292,
+      "file": "animacao-02.webp",
+      "source": "https://cdn.shopify.com/s/files/1/0827/4581/9475/files/gif_compra_paga.webp?v=1729804819"
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 7402,
+    "ctas": [
+      {
+        "fixed": true,
+        "kind": "EasySell",
+        "label": "PEDIR Y PAGAR AL RECIBIR",
+        "y": 658
+      }
+    ]
+  }
+}

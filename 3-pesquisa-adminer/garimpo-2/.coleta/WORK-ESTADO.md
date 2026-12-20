@@ -1,0 +1,1 @@
+O GPT Work confirmou a leitura das 44 mídias distintas pela ferramenta Video Understanding, com amostragem de abertura, meio e fechamento. As fichas registram a análise peça a peça. A sessão ficou sem interpretação do áudio, por isso a locução e a trilha permanecem em aberto.

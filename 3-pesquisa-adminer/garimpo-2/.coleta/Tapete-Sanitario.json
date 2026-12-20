@@ -1,0 +1,201 @@
+{
+  "key": "Tapete-Sanitario",
+  "id": "65e8ca7606e80f0007d45130",
+  "head": "- text: Detalhes do Produto\n- generic: Tapete Sanitario para perros\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 150° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: 0%\n- paragraph: Publicado em\n- paragraph: 09/01/2024\n- paragraph: Vendido Por\n- paragraph: CO$149,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 16/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"144\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"130\"\n- link \"Página de Vendas\":\n  - /url: https://trendscol.com/products/tapete-sanitario-para-perros\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://trendscol.com/products/tapete-sanitario-para-perros",
+  "chart": [
+    "16/12",
+    "17/12",
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 24,
+  "advertisers": [
+    "Trends Pets"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b222d4c9810b8f934c5ccfe",
+      "advertiser": "Trends Pets",
+      "date": "10 Nov 2026",
+      "days": 37,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b222d4c9810b8f934c5ccfe",
+      "copy": "\"Mi Luna tardó 2 días en aprender. Llevaba 6 meses intentándolo con pañales sin éxito.\" — Andrea G.,\nEl tapete sanitario Tapee viene con arena ecológica que los perros reconocen por instinto. No hay que enseñarles: se acercan solos.\n⭐⭐⭐⭐⭐ 4.8/5 en más de 3.000 hogares colombianos\n👉 Pide el tuyo hoy: 20% OFF + arena GRATIS 📱 WhatsApp: 3143202260",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 4 dias",
+        "Plataformas",
+        "Publicado",
+        "10/11/2026",
+        "Ativo",
+        "37 dias",
+        "Trends Pets",
+        "trendscol.com",
+        "\"Mi Luna tardó 2 días en aprender. Llevaba 6 meses intentándolo con pañales sin éxito.\" — Andrea G.,",
+        "El tapete sanitario Tapee viene con arena ecológica que los perros reconocen por instinto. No hay que enseñarles: se acercan solos.",
+        "⭐⭐⭐⭐⭐ 4.8/5 en más de 3.000 hogares colombianos",
+        "👉 Pide el tuyo hoy: 20% OFF + arena GRATIS 📱 WhatsApp: 3143202260",
+        "Biblioteca",
+        "Página Venda"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=111649133879861&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Dejé de comprar pañales hace 4 meses",
+        "Tapee- Tapete sanitario para ..."
+      ],
+      "sales": "https://trendscol.com/products/tapete-sanitario-para-perros",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b0bc23f3ef3fc6020374442",
+      "advertiser": "Trends Pets",
+      "date": "26 Nov 2026",
+      "days": 4,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc23f3ef3fc6020374442",
+      "copy": "\"Mi Luna tardó 2 días en aprender. Llevaba 6 meses intentándolo con pañales sin éxito.\" — Andrea G.,\nEl tapete sanitario Tapee viene con arena ecológica que los perros reconocen por instinto. No hay que enseñarles: se acercan solos.\n⭐⭐⭐⭐⭐ 4.8/5 en más de 3.000 hogares colombianos\n👉 Pide el tuyo hoy: 20% OFF + arena GRATIS 📱 WhatsApp: 3143202260",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 21 dias",
+        "Plataformas",
+        "Publicado",
+        "26/11/2026",
+        "Ativo",
+        "4 dias",
+        "Trends Pets",
+        "trendscol.com",
+        "\"Mi Luna tardó 2 días en aprender. Llevaba 6 meses intentándolo con pañales sin éxito.\" — Andrea G.,",
+        "El tapete sanitario Tapee viene con arena ecológica que los perros reconocen por instinto. No hay que enseñarles: se acercan solos.",
+        "⭐⭐⭐⭐⭐ 4.8/5 en más de 3.000 hogares colombianos",
+        "👉 Pide el tuyo hoy: 20% OFF + arena GRATIS 📱 WhatsApp: 3143202260",
+        "Biblioteca",
+        "Página Venda"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=111649133879861&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Dejé de comprar pañales hace 4 meses",
+        "Tapee- Tapete sanitario para ..."
+      ],
+      "sales": "https://trendscol.com/products/tapete-sanitario-para-perros",
+      "truncated": false,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b222d4a7c3a3c04b2f78a27",
+      "advertiser": "Trends Pets",
+      "date": "16 Nov 2026",
+      "days": 31,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b222d4a7c3a3c04b2f78a27",
+      "copy": "\"Mi Luna tardó 2 días en aprender. Llevaba 6 meses intentándolo con pañales sin éxito.\" — Andrea G.,\nEl tapete sanitario Tapee viene con arena ecológica que los perros reconocen por instinto. No hay que enseñarles: se acercan solos.\n⭐⭐⭐⭐⭐ 4.8/5 en más de 3.000 hogares colombianos\n👉 Pide el tuyo hoy: 20% OFF + arena GRATIS 📱 WhatsApp: 3143202260",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 4 dias",
+        "Plataformas",
+        "Publicado",
+        "16/11/2026",
+        "Ativo",
+        "31 dias",
+        "Trends Pets",
+        "trendscol.com",
+        "\"Mi Luna tardó 2 días en aprender. Llevaba 6 meses intentándolo con pañales sin éxito.\" — Andrea G.,",
+        "El tapete sanitario Tapee viene con arena ecológica que los perros reconocen por instinto. No hay que enseñarles: se acercan solos.",
+        "⭐⭐⭐⭐⭐ 4.8/5 en más de 3.000 hogares colombianos",
+        "👉 Pide el tuyo hoy: 20% OFF + arena GRATIS 📱 WhatsApp: 3143202260",
+        "Biblioteca",
+        "Página Venda"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=111649133879861&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "Dejé de comprar pañales hace 4 meses",
+        "Tapee- Tapete sanitario para ..."
+      ],
+      "sales": "https://trendscol.com/products/tapete-sanitario-para-perros",
+      "truncated": false,
+      "file": "C03-video.mp4",
+      "failure": ""
+    }
+  ],
+  "store": {
+    "actions": [
+      {
+        "mark": " shopify-payment-button__button shopify-payment-button__button--unbranded ",
+        "text": "COMPRAR AHORA"
+      },
+      {
+        "mark": " shopify-payment-button__button shopify-payment-button__button--unbranded ",
+        "text": "COMPRAR AHORA"
+      },
+      {
+        "mark": " shopify-payment-button__button shopify-payment-button__button--unbranded ",
+        "text": "COMPRAR AHORA"
+      },
+      {
+        "mark": " shopify-payment-button__button shopify-payment-button__button--unbranded ",
+        "text": "COMPRAR AHORA"
+      },
+      {
+        "mark": " shopify-payment-button__button shopify-payment-button__button--unbranded ",
+        "text": "COMPRAR AHORA"
+      }
+    ],
+    "body": "🎄 Del 16 al 26 de diciembre solo despachamos pedidos con pago anticipado.\nPaga en línea y recibe tu pedido a tiempo para Navidad 🎁\n\nRÁPIDA ADAPTACIÓN \n¡El Único Tapete Sanitario con Arena ecológica que Controla Olores y Facilita la Adaptación!\nConsigue tu tapete sanitario con arena ecológica GRATIS en tu primera compra.\nCOMPRAR AHORA\nTAPETE SANITARIO + ARENA ECOLÓGICA + GUÍA DE ENTRENAMIENTO\n(+1000)\n$149.900,00\n$160.000,00\n\nDEJA DE PERDER DINERO\n\nHemos desarrollado una arena ecológica que no solo ahorra tiempo y dinero en la limpieza del hogar, sino que también permite a los perritos aprender de forma natural. Olvídate de productos que no cumplen sus promesas; nuestra arena es la solución efectiva que estabas buscando. Además, con tu compra, recibirás arena ecológica GRATIS para empezar a disfrutar de sus beneficios de inmediato. ¡Haz que el aseo de tu mascota sea más fácil y eficaz!\n\nPuedes comprarlo hoy con un 20% de descuento o seguir buscando productos que te harán perder tiempo y dinero.\n\nCOMPRAR AHORA\n¿CÓMO FUNCIONA?\nLa arena ecológica estimula el rápido aprendizaje, adicional ayuda a que el aseo se pueda realizar 1 vez a la semana sin producir malos olores, perder tiempo y desperdiciar dinero en productos de aseo que no funcionan. \n¿FUNCIONA?\nEl 99% de los peludos aprenden solos hacer sus necesidades en el tapete. El 1% restante se pueden educar, para esto brindamos un video de acompañamientos para que sepas cómo hacerlo. \nASEO\nLa Grama la puedes lavar 1 vez a la semana si utilizas la arena sanitaria que te obsequiamos con tu compra, la base acanalada se debe lavar 1 vez cada 3 semanas. \nCONTACTO\nWhatsApp: 3143202260. \nCuando realizas la compra, un asesor se comunicará contigo para verificar datos de envío y dudas que puedas tener.\nCOMPRAR AHORA\n¿Qué dicen nuestros clientes?\n“Mi hija tiene 18 años y era un complique por que solo le gustaba el papel periódico pero por su edad se resbalaba y untaba y su tapete fue la solución! Muchas gracias”\nMarta\nComentario De Facebook.\n“Super bueno mis bebés también hacen solo en su tapete 🐕‍🦺🐩😊😊 ”\nMARINA ORTIZ\nComentario De WhatsApp\n“Excelente tal y como lo pedí, cumplidos con la entrega, no se demora nada en llegar, y las medidas buenas lo recomiendo”\nLuisa Torres\nComentario De Facebook\n\"Súper recomendado\"\nPatricia C.\n\"Excelente, excelente porque cuando llueve no se pueden sacar y ellos muchas veces aguantan...\"\nSusan M.\n\"Feliz con su nuevo tapete\"\nCarl\nTAPEE🍃¡EL ÚNICO CON ARENA SANITARIA PARA CONTROLAR LOS MALOS OLORES!\nCOMPRAR AHORA\n99% De los compradores recomiendan este producto.\nTamaño\n¿Cómo lo lavo?\n¿Cómo lo pido?\n¿Cómo le enseño?\nFácil de limpiar\nHemos desarrollado nuestra arena sanitaria para facilitar su limpieza, y cuidar el aroma del hogar. Fácil y rápido.\n\nIdeal para perros grandes y pequeños\n\nFácil de limpiar\n\nLarga vida útil\n\nAhorra tiempo y dinero\n\nCuida la limpieza de tu hogar.\nCOMPRAR AHORA\nPreguntas frecuentes\n¿Cuál es el tiempo de entrega?\nPara Bogotá entregamos al siguiente día hábil de confirmar la compra, para ciudades principales entregamos de 2 a 5 días hábiles (Enviamos por la transportadora envía).\nUna vez realizada la compra una asesora se comunicará contigo para confirmar datos de entrega y medio de pago. \n¿Qué medios de pago hay?\nPago contra entrega: En efectivo, entrega en el 95% del territorio nacional. \nTarjeta de crédito: Si\nTarjeta débito: Si\nPSE: Si\nEfecty o Punto Baloto: Sí. \nTransferencia bancaría: Sí.\n¿Tiene garantía?\nNuestro producto es muy resistente y de larga duración; sin embargo, si el producto llega roto o en mal estado, nosotros cubrimos el 100% de la garantía.\n¿Cómo le puedo enseñar a mi perrit@?\nGracias al olor a pasto natural, un 95% de las mascotas aprenden de manera instintiva en la primera semana; sin embargo, si tu peludo hace parte del 5 % que necesita un acompañamiento, te brindamos por WhatsApp un video y recomendaciones para que le enseñes de manera práctica y fácil.",
+    "checkoutTags": [],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgb(0, 0, 0)"
+      },
+      "cta": {
+        "bg": "rgb(6, 145, 177)",
+        "fg": "rgb(255, 255, 255)"
+      },
+      "heading": null
+    },
+    "headings": [
+      "RÁPIDA ADAPTACIÓN",
+      "¡El Único Tapete Sanitario con Arena ecológica que Controla Olores y Facilita la Adaptación!",
+      "Consigue tu tapete sanitario con arena ecológica GRATIS en tu primera compra.",
+      "¿CÓMO FUNCIONA?",
+      "¿FUNCIONA?",
+      "ASEO",
+      "¿Qué dicen nuestros clientes?",
+      "Marta",
+      "Comentario De Facebook.",
+      "MARINA ORTIZ",
+      "Comentario De WhatsApp",
+      "Luisa Torres",
+      "Comentario De Facebook",
+      "Patricia C.",
+      "Susan M.",
+      "Carl",
+      "TAPEE🍃¡EL ÚNICO CON ARENA SANITARIA PARA CONTROLAR LOS MALOS OLORES!",
+      "99% De los compradores recomiendan este producto.",
+      "Fácil de limpiar",
+      "Cuida la limpieza de tu hogar.",
+      "Preguntas frecuentes",
+      "¿Cuál es el tiempo de entrega?",
+      "¿Qué medios de pago hay?",
+      "¿Tiene garantía?",
+      "¿Cómo le puedo enseñar a mi perrit@?"
+    ],
+    "title": "Tapete sanitario para perros – Tapee Colombia",
+    "url": "https://www.tapeecolombia.com/products/tapete-sanitario-para-perros",
+    "blocked": false,
+    "print": "pagina-trendscol.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

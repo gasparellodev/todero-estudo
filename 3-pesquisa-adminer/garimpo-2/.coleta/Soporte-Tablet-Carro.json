@@ -1,0 +1,190 @@
+{
+  "key": "Soporte-Tablet-Carro",
+  "id": "69289998c8bb240001404022",
+  "head": "- text: Detalhes do Produto\n- generic: Soporte Tablet para carro\n- paragraph: Detalhes do Produto\n- paragraph:\n  - text: Temperatura\n  - generic: \n- paragraph: 26° graus\n- paragraph:\n  - text: Escala 7 Dias\n  - generic: \n- paragraph: Aumentou 600%\n- paragraph: Publicado em\n- paragraph: 16/09/2025\n- paragraph: Vendido Por\n- paragraph: CO$89,900.00\n- paragraph: Análise de Tráfego\n- paragraph:\n  - text: Visitas no último mês\n  - generic: \n- paragraph: —\n- paragraph:\n  - text: Pico de Escala\n  - generic: \n- paragraph: 18/12/2026\n- paragraph:\n  - text: Anúncios Rodando\n  - generic: \n- paragraph: \"14\"\n- paragraph:\n  - text: Criativos Rodando\n  - generic: \n- paragraph: \"8\"\n- link \"Página de Vendas\":\n  - /url: https://entregandobrand.com/products/soporte-tablet-para-carro\n  - text: Página de Vendas\n- link \"Analisar Tráfego\":\n  - text: Analisar Tráfego\n- text: Vender Produto\n- generic: New\n- text: Adicionar à Loja\n- text: Adicionar à Esteira\n- text: Adicionar aos Favoritos\n- text: Denunciar Produto\n- generic: IA\n- button \"Temperatura do Produto\"\n- button \"Escala do Produto\"\n- button \"Preço do Produto\"",
+  "u": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+  "chart": [
+    "17/12",
+    "18/12",
+    "19/12"
+  ],
+  "cardCount": 12,
+  "advertisers": [
+    "Entregando.Co"
+  ],
+  "ads": [
+    {
+      "ad": "/users/me/ads_premium/6b25f34bbb2a10fadc8c99ce",
+      "advertiser": "Entregando.Co",
+      "date": "17 Dec 2026",
+      "days": 3,
+      "reuse": 4,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b25f34bbb2a10fadc8c99ce",
+      "copy": "La solución perfecta para mantener a tus hijos o acompañantes entretenidos durante todo el trayecto en carretera 🚗✨.\n\nCon este Soporte de Tablet para Carro, viajas con comodidad y tranquilidad:\n\n🔹 Brazo extensible y rotación 360°: Ajusta la distancia y el ángulo perfecto para cada asiento.\n🔹 Ajuste seguro: Mantiene el dispositivo firme incluso en viajes largos",
+      "cta": "Saiba mais",
+      "dts": [
+        "4 anúncios usam esse criativo",
+        "Atualizado há 21 horas",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "3 dias",
+        "Entregando.Co",
+        "entregandobrand.com",
+        "La solución perfecta para mantener a tus hijos o acompañantes entretenidos durante todo el trayecto en carretera 🚗✨.",
+        "Con este Soporte de Tablet para Carro, viajas con comodidad y tranquilidad:",
+        "🔹 Brazo extensible y rotación 360°: Ajusta la distancia y el ángulo perfecto para cada asiento.",
+        "🔹 Ajuste seguro: Mantiene el dispositivo firme incluso en viajes largos",
+        "Biblioteca",
+        "Página Venda"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=136533946203121&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "LLEVA DOS POR 119.900 + ENVIO GRATIS"
+      ],
+      "sales": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+      "truncated": false,
+      "file": "C01-video.mp4",
+      "failure": ""
+    },
+    {
+      "ad": "/users/me/ads_premium/6b24d013e9af65122e7118f6",
+      "advertiser": "Entregando.Co",
+      "date": "17 Dec 2026",
+      "days": 2,
+      "reuse": 1,
+      "title": "",
+      "type": "video",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b24d013e9af65122e7118f6",
+      "copy": "La solución perfecta para mantener a tus hijos o acompañantes entretenidos durante todo el trayecto en carretera 🚗✨.\n\nCon este Soporte de Tablet para Carro, viajas con comodidad y tranquilidad:\n\n🔹 Brazo extensible y rotación 360°: Ajusta la distancia y el ángulo perfecto para cada asiento.\n🔹 Ajuste seguro: Mantiene el dispositivo firme incluso en viajes largos",
+      "cta": "Saiba mais",
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 2 dias",
+        "Plataformas",
+        "Publicado",
+        "17/12/2026",
+        "Ativo",
+        "2 dias",
+        "Entregando.Co",
+        "entregandobrand.com",
+        "La solución perfecta para mantener a tus hijos o acompañantes entretenidos durante todo el trayecto en carretera 🚗✨.",
+        "Con este Soporte de Tablet para Carro, viajas con comodidad y tranquilidad:",
+        "🔹 Brazo extensible y rotación 360°: Ajusta la distancia y el ángulo perfecto para cada asiento.",
+        "🔹 Ajuste seguro: Mantiene el dispositivo firme incluso en viajes largos",
+        "Biblioteca",
+        "Página Venda"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=136533946203121&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "LLEVA DOS POR 119.900 + ENVIO GRATIS"
+      ],
+      "sales": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+      "truncated": false,
+      "file": "C02-video.mp4",
+      "failure": ""
+    },
+    {
+      "advertiser": "Entregando.Co",
+      "copy": "🚗 ¡EL SALVAVIDAS INFALIBLE PARA TUS VIAJES EN CARRETERA ESTA TEMPORADA! 👶🔥 SOPORTE DE TABLET CON BRAZO EXTENSIBLE Y ENVÍO GRATIS 🏷️Diseñado para ofrecer comodidad, entretenimiento y seguridad en cada kilómetro recorrido.",
+      "cta": "Saiba mais",
+      "date": "26/11/2026",
+      "days": 2,
+      "dts": [
+        "1 anúncio usa esse criativo",
+        "Atualizado há 23 dias",
+        "Plataformas",
+        "Publicado",
+        "26/11/2026",
+        "Ativo",
+        "2 dias",
+        "Entregando.Co",
+        "entregandobrand.com",
+        "🚗 ¡EL SALVAVIDAS INFALIBLE PARA TUS VIAJES EN CARRETERA ESTA TEMPORADA! 👶🔥 SOPORTE DE TABLET CON BRAZO EXTENSIBLE Y ENVÍO GRATIS 🏷️Diseñado para ofrecer comodidad, entretenimiento y seguridad en cada kilómetro recorrido.",
+        "Biblioteca",
+        "Página Venda",
+        "BAJÓ DE PRECIO!!!",
+        "Saiba mais"
+      ],
+      "meta": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&impression_search_field=has_impressions_lifetime&view_all_page_id=136533946203121&sort_data[direction]=desc&sort_data[mode]=relevancy_monthly_grouped",
+      "other": [
+        "BAJÓ DE PRECIO!!!"
+      ],
+      "reuse": 1,
+      "sales": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+      "truncated": false,
+      "type": "video",
+      "ad": "/users/me/ads_premium/6b091fdc2ae632408253561d",
+      "u": "https://app.adminer.pro/users/me/ads_premium/6b091fdc2ae632408253561d",
+      "file": "C03-video.mp4",
+      "replaced": "https://app.adminer.pro/users/me/ads_premium/6b24d013862590eb5e3324b1"
+    }
+  ],
+  "store": {
+    "actions": [],
+    "body": "Ir directamente a la información del producto\n (50)\n\nNuevo | +1016 Vendidos\n\nSoporte de Tablet para carro\nPrecio habitual\n$89.900,00\nPrecio de oferta\n$116.900,00\n23% DCTO\nCompra Aqui Contraentrega\nEnvio Gratis\n \nadd_shopping_cart\n\n20. Dic\n\nDespachado\n\nlocal_shipping\n\n21. Dic / 23. Dic\n\nEn Transito\n\nredeem\n\n24. Dic\n\nEntregado\n\nLa solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto\n\nViajar en auto con niños o acompañantes puede convertirse en una pesadilla si no tienen cómo entretenerse. Con este soporte ajustable de tablet para el reposacabezas, transformas el asiento trasero en un mini cine móvil, mejorando cada trayecto familiar o de trabajo.\n\nSOPORTE PARA REPOSACABEZAS DE TABLETA\n\nCompatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)\n\nEl brazo largo extensible te permite ver la tableta desde casi cualquier lugar del automóvil. Disfruta de un gran viaje en coche con tu familia y amigos.\n\nRotación de 360°\n\nTe permite ajustar la tableta en 360° y también inclinarla hacia abajo.\n\nCARACTERÍSTICAS\n\nTodo Lo Que Ofrece\nCompatibilidad Universal\nDiseño 3 en 1 con Brazo Extensible\nRotación de 360°\nInstalación Sencilla\nConstrucción Robusta\nUna inversión en paz mental y comodidad para toda la familia.\nAumenta el confort en tus viajes sin gastar una fortuna.\n \n \nAumenta el confort en tus viajes sin gastar una fortuna.\n \n \n (50)\nSoporte de Tablet para carro\nPrecio habitual\n$89.900,00\nPrecio de oferta\n$116.900,00\n23% DCTO\nCompra Aqui Contraentrega\nEnvio Gratis\nVer todos los detalles ",
+    "checkoutTags": [
+      [
+        "shopify-block-AdGtTdTBVaGp0NGdFb__releasit_cod_form_upsells_button_app_block_e9ddXX",
+        "shopify-block shopify-app-block rsi-app-block-container"
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description"
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle"
+      ],
+      [
+        "",
+        "_rsi-button-icon _rsi-button-icon-left"
+      ],
+      [
+        "shopify-block-AOVo2dkpzRnhTZ0ZVW__releasit_cod_form_upsells_button_app_block_F4KiGb",
+        "shopify-block shopify-app-block rsi-app-block-container"
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product _rsi-buy-now-button-product-in-description"
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle"
+      ],
+      [
+        "",
+        "_rsi-button-icon _rsi-button-icon-left"
+      ]
+    ],
+    "colors": {
+      "body": {
+        "bg": "rgb(255, 255, 255)",
+        "fg": "rgba(85, 85, 85, 0.9)"
+      },
+      "heading": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "fg": "rgb(85, 85, 85)"
+      }
+    },
+    "headings": [
+      "Soporte de Tablet para carro",
+      "La solución perfecta para entretener a tus hijos o acompañantes durante todo el trayecto",
+      "Compatible con iPad, Samsung Galaxy Tab, Kindle, iPhones y más (4.7” - 11”)",
+      "Rotación de 360°",
+      "Todo Lo Que Ofrece",
+      "Una inversión en paz mental y comodidad para toda la familia.",
+      "Aumenta el confort en tus viajes sin gastar una fortuna.",
+      "Aumenta el confort en tus viajes sin gastar una fortuna.",
+      "Soporte de Tablet para carro"
+    ],
+    "title": "Soporte de Tablet para carro – Entregando.Co",
+    "url": "https://entregandobrand.com/products/soporte-tablet-para-carro",
+    "blocked": false,
+    "print": "pagina-entregandobrand.jpg"
+  },
+  "photo": "foto-produto.webp"
+}

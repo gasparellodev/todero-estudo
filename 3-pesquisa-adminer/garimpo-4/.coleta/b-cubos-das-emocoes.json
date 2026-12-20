@@ -1,0 +1,694 @@
+{
+  "target": {
+    "slug": "cubos-das-emocoes",
+    "label": "Juego de emociones con cubos y campana · Caritas para armar en familia",
+    "admin": "https://app.adminer.pro/users/me/products/6b24d08f4abce200012cbc30",
+    "sales": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+    "lastAd": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Juego-Cubos-Emociones/C01-Rodada-e-guia-de-jogos.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b24d048b5ee1b904f763c5e",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** expressão montada com cubos ao lado da carta correspondente. Texto de guia com cinco jogos e caixa para presente. **3–9s:** pessoas jogando. **14s:** oferta de pack de duas unidades, com segunda mais barata. **Final:** envio grátis e pagamento ao receber. Sem preço numérico. **Hipótese de adaptação.** **Gancho de demonstração:** compreender a regra no primeiro quadro e acompanhar uma rodada real.",
+        "id": "C01",
+        "advertiser": "Hogarivo",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Juego-Cubos-Emociones/C02-Rosto-montado-e-unboxing.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b24d048f7ac3666afe1852e",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** rosto montado, título anunciando a chegada do jogo. **3s:** unboxing dos cubos, cartas e campainha. **9s:** cartas nas mãos. **14,5s:** componentes e oferta de duas unidades. **Final:** kit agrupado, envio grátis e COD. **Hipótese de adaptação.** **Gancho de descoberta/unboxing:** reduzir dúvidas sobre o conteúdo e conectar os componentes à brincadeira.",
+        "id": "C02",
+        "advertiser": "Hogarivo",
+        "reuse": 1,
+        "days": 2
+      },
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Juego-Cubos-Emociones/C03-Presente-e-campainha.mp4",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b24d048b5f88350ccac126a",
+        "kind": ".mp4",
+        "obs": "**Observação.** **0s:** cartas e cubos, comparação textual entre presente tradicional e jogo de emoções. **3s:** montagem. **8,6s:** competição entre jogadores, com cena compartilhada com C01. **14s:** pack de duas unidades. **Final:** envio grátis e COD. **Hipótese de adaptação.** **Gancho de ocasião:** discutir presente versus atividade compartilhada, usando o mesmo D1 de C01. Fora de datas especiais, a brincadeira permanece como hipótese.",
+        "id": "C03",
+        "advertiser": "Hogarivo",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-2/Juego-Cubos-Emociones/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "5",
+    "creatives": "5",
+    "grid": [
+      {
+        "advertiser": "Hogarivo",
+        "desc": "2 dias · Hogarivo · viveonlinenow.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d048b5ee1b904f763c5e"
+      },
+      {
+        "advertiser": "Hogarivo",
+        "desc": "2 dias · Hogarivo · viveonlinenow.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d048f7ac3666afe1852e"
+      },
+      {
+        "advertiser": "Hogarivo",
+        "desc": "2 dias · Hogarivo · viveonlinenow.com · ver mais ... · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b24d048b5f88350ccac126a"
+      }
+    ],
+    "sales": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+    "seven": "0%",
+    "title": "Juego de emociones con cubos y campana · Caritas para armar en familia"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/cubos-das-emocoes-viveonlinenow",
+  "url": "https://viveonlinenow.com/products/juego-emociones-cubos-campana",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "Hogarivo",
+        "index": 0,
+        "priority": 0,
+        "section": "Topo ou galeria",
+        "shown": true,
+        "sources": [
+          "https://viveonlinenow.com/cdn/shop/files/vo-camara-logo-hogarivo-camara-h.png?v=1793115882&width=400",
+          "https://viveonlinenow.com/cdn/shop/files/vo-camara-logo-hogarivo-camara-h.png?v=1793115882&width=200",
+          "https://viveonlinenow.com/cdn/shop/files/vo-camara-logo-hogarivo-camara-h.png?v=1793115882&width=300"
+        ],
+        "type": "candidate",
+        "y": 59
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H2",
+        "text": "REGALO DE NAVIDAD ★★★★★ 4,8 · 1.506 reseñas Juego de emociones: arma la carita, ponle nombre y toca la campana 16 cubos con caritas, tarjetas de modelo y una campana, en una caja metálica lista para regalar.",
+        "y": 648
+      },
+      {
+        "tag": "H2",
+        "text": "Antes de pedir",
+        "y": 1497
+      },
+      {
+        "tag": "H2",
+        "text": "Lo que cuentan los que ya lo tienen",
+        "y": 1901
+      },
+      {
+        "tag": "H2",
+        "text": "PARA JUGAR EN FAMILIA",
+        "y": 2393
+      },
+      {
+        "tag": "H2",
+        "text": "Una tarde para jugar en familia",
+        "y": 3141
+      },
+      {
+        "tag": "H2",
+        "text": "Así de fácil: 3 pasos",
+        "y": 3656
+      },
+      {
+        "tag": "H2",
+        "text": "5 juegos de emociones para jugar en familia",
+        "y": 4342
+      },
+      {
+        "tag": "H2",
+        "text": "Ficha del producto",
+        "y": 4989
+      },
+      {
+        "tag": "H2",
+        "text": "ESTE JUEGO VS. OTRA TARDE DE PANTALLAS",
+        "y": 5572
+      },
+      {
+        "tag": "H2",
+        "text": "Nos escriben así",
+        "y": 6094
+      },
+      {
+        "tag": "H2",
+        "text": "Pagas cuando lo recibes",
+        "y": 7107
+      },
+      {
+        "tag": "H2",
+        "text": "Antes de pedirlo",
+        "y": 7457
+      },
+      {
+        "tag": "H2",
+        "text": "Lo que dicen los que ya lo tienen",
+        "y": 7784
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "ORDENAR AHORA 🚛 ENVIO GRATIS + PAGO EN CASA",
+        "y": 1410
+      }
+    ],
+    "faq": [
+      "¿Qué trae?",
+      "¿Para qué edad es?",
+      "¿Cómo se juega?",
+      "¿Pueden jugar varios?",
+      "¿Sirve de regalo?",
+      "¿Puedo pedir dos?",
+      "¿Cuánto demora en llegar?",
+      "¿Qué pasa si no me gusta?"
+    ],
+    "fg": "rgba(0, 0, 0, 0.75)",
+    "h": 9686,
+    "media": [],
+    "sections": [
+      {
+        "heading": [
+          "REGALO DE NAVIDAD ★★★★★ 4,8 · 1.506 reseñas Juego de emociones: arma la carita, ponle nombre y toca la campana 16 cubos con caritas, tarjetas de modelo y una campana, en una caja metálica lista para regalar."
+        ],
+        "height": 776,
+        "lines": [
+          "Ir directamente a la información del producto",
+          "Abrir elemento multimedia 1 en una ventana modal",
+          "Abrir elemento multimedia 2 en una ventana modal",
+          "Abrir elemento multimedia 3 en una ventana modal",
+          "Abrir elemento multimedia 4 en una ventana modal",
+          "REGALO DE NAVIDAD",
+          "★★★★★",
+          "4,8 · 1.506 reseñas",
+          "Juego de emociones: arma la carita, ponle nombre y toca la campana",
+          "16 cubos con caritas, tarjetas de modelo y una campana, en una caja metálica lista para regalar."
+        ],
+        "role": "shopify-section-template--29204163625274__benefits",
+        "y": 118
+      },
+      {
+        "heading": [
+          "Antes de pedir"
+        ],
+        "height": 933,
+        "lines": [
+          "$79,900",
+          "$109,900",
+          "AHORRAS $30,000 · 27% OFF",
+          "🧩 16 cubos",
+          "con caritas",
+          "🔔 Campana",
+          "y tarjetas de modelo",
+          "🎁 Caja metálica",
+          "lista para regalar",
+          "📦 Pagas al recibir",
+          "envío gratis",
+          "PRECIO DE NAVIDAD",
+          "ELIGE TU OFERTA",
+          "LLEVA 1 JUEGO + 1 REGALO SORPRESA",
+          "$79,900"
+        ],
+        "role": "shopify-section-template--29204163625274__main",
+        "y": 894
+      },
+      {
+        "heading": [
+          "Antes de pedir"
+        ],
+        "height": 933,
+        "lines": [
+          "$79,900",
+          "$109,900",
+          "AHORRAS $30,000 · 27% OFF",
+          "🧩 16 cubos",
+          "con caritas",
+          "🔔 Campana",
+          "y tarjetas de modelo",
+          "🎁 Caja metálica",
+          "lista para regalar",
+          "📦 Pagas al recibir",
+          "envío gratis",
+          "PRECIO DE NAVIDAD",
+          "ELIGE TU OFERTA",
+          "LLEVA 1 JUEGO + 1 REGALO SORPRESA",
+          "$79,900"
+        ],
+        "role": "template--29204163625274__main",
+        "y": 894
+      },
+      {
+        "heading": [
+          "Lo que cuentan los que ya lo tienen"
+        ],
+        "height": 471,
+        "lines": [
+          "Lo que cuentan los que ya lo tienen",
+          "Carolina M.",
+          "Medellín",
+          "★",
+          "★",
+          "★",
+          "★",
+          "★",
+          "\"En familia\"",
+          "Lo jugamos mi hijo, su papá y yo en el comedor. El niño saca la tarjeta, arma la carita y toca la campana. Pagué al recibir.",
+          "Compra verificada",
+          "Rosalba T.",
+          "Pereira",
+          "★",
+          "★"
+        ],
+        "role": "shopify-section-template--29204163625274__resenas_top",
+        "y": 1871
+      },
+      {
+        "heading": [
+          "Lo que cuentan los que ya lo tienen"
+        ],
+        "height": 471,
+        "lines": [
+          "Lo que cuentan los que ya lo tienen",
+          "Carolina M.",
+          "Medellín",
+          "★",
+          "★",
+          "★",
+          "★",
+          "★",
+          "\"En familia\"",
+          "Lo jugamos mi hijo, su papá y yo en el comedor. El niño saca la tarjeta, arma la carita y toca la campana. Pagué al recibir.",
+          "Compra verificada",
+          "Rosalba T.",
+          "Pereira",
+          "★",
+          "★"
+        ],
+        "role": "me-ts-template--29204163625274__resenas_top",
+        "y": 1871
+      },
+      {
+        "heading": [
+          "PARA JUGAR EN FAMILIA"
+        ],
+        "height": 768,
+        "lines": [
+          "¿PARA QUIÉN ES?",
+          "PARA JUGAR EN FAMILIA",
+          "Seis momentos en los que este juego se luce.",
+          "1",
+          "·",
+          "LOS PAPÁS",
+          "Una tarde sin pantallas.",
+          "2",
+          "·",
+          "LOS ABUELOS",
+          "Para jugar con los nietos.",
+          "3",
+          "·",
+          "HERMANOS",
+          "A ver quién arma primero."
+        ],
+        "role": "shopify-section-template--29204163625274__momentos",
+        "y": 2343
+      },
+      {
+        "heading": [
+          "PARA JUGAR EN FAMILIA"
+        ],
+        "height": 768,
+        "lines": [
+          "¿PARA QUIÉN ES?",
+          "PARA JUGAR EN FAMILIA",
+          "Seis momentos en los que este juego se luce.",
+          "1",
+          "·",
+          "LOS PAPÁS",
+          "Una tarde sin pantallas.",
+          "2",
+          "·",
+          "LOS ABUELOS",
+          "Para jugar con los nietos.",
+          "3",
+          "·",
+          "HERMANOS",
+          "A ver quién arma primero."
+        ],
+        "role": "vo-mom-template--29204163625274__momentos",
+        "y": 2343
+      },
+      {
+        "heading": [
+          "Una tarde para jugar en familia"
+        ],
+        "height": 470,
+        "lines": [
+          "Una tarde para jugar en familia",
+          "16 cubos con caritas, tarjetas de modelo y una campana, todo en una caja metálica. Pagas cuando llega a tu casa."
+        ],
+        "role": "shopify-section-template--29204163625274__solution",
+        "y": 3111
+      },
+      {
+        "heading": [
+          "Una tarde para jugar en familia"
+        ],
+        "height": 470,
+        "lines": [
+          "Una tarde para jugar en familia",
+          "16 cubos con caritas, tarjetas de modelo y una campana, todo en una caja metálica. Pagas cuando llega a tu casa."
+        ],
+        "role": "SECTION",
+        "y": 3111
+      },
+      {
+        "heading": [
+          "Así de fácil: 3 pasos"
+        ],
+        "height": 699,
+        "lines": [
+          "CÓMO SE USA",
+          "Así de fácil: 3 pasos",
+          "1",
+          "Saca una tarjeta",
+          "−",
+          "Con una carita.",
+          "2",
+          "Arma la carita",
+          "−",
+          "Con los cubos.",
+          "3",
+          "Toca la campana",
+          "−",
+          "Y a otra tarjeta."
+        ],
+        "role": "shopify-section-template--29204163625274__mech",
+        "y": 3581
+      },
+      {
+        "heading": [
+          "Así de fácil: 3 pasos"
+        ],
+        "height": 699,
+        "lines": [
+          "CÓMO SE USA",
+          "Así de fácil: 3 pasos",
+          "1",
+          "Saca una tarjeta",
+          "−",
+          "Con una carita.",
+          "2",
+          "Arma la carita",
+          "−",
+          "Con los cubos.",
+          "3",
+          "Toca la campana",
+          "−",
+          "Y a otra tarjeta."
+        ],
+        "role": "SECTION",
+        "y": 3581
+      },
+      {
+        "heading": [
+          "5 juegos de emociones para jugar en familia"
+        ],
+        "height": 647,
+        "lines": [
+          "GUÍA GRATIS",
+          "5 juegos de emociones para jugar en familia",
+          "1. La carita de la tarjeta",
+          "Sacas una tarjeta y armas la misma carita con los cubos.",
+          "2. Adivina cómo se siente",
+          "Uno arma una carita y los demás dicen qué emoción es.",
+          "3. Carrera de campana",
+          "El primero que arma la carita y toca la campana gana la ronda.",
+          "4. Cuéntame cuándo",
+          "Cada uno cuenta cuándo se sintió como la carita que armó.",
+          "5. De memoria",
+          "Miras la tarjeta 5 segundos, la tapas y armas la carita de memoria.",
+          "Para jugar en la mesa, en la sala o en la sobremesa de Navidad."
+        ],
+        "role": "shopify-section-template--29204163625274__juegos",
+        "y": 4280
+      },
+      {
+        "heading": [
+          "Ficha del producto"
+        ],
+        "height": 584,
+        "lines": [
+          "LO QUE RECIBES",
+          "Ficha del producto",
+          "Qué es",
+          "Juego de emociones con cubos de caritas",
+          "Incluye",
+          "16 cubos, tarjetas de modelo, 1 campana y caja metálica",
+          "Cubos",
+          "4 bloques de 2x2 cubos: azul, verde, amarillo y rojo",
+          "Edad",
+          "Desde 3 años, con un adulto cerca",
+          "Jugadores",
+          "Uno o varios, por turnos",
+          "Entrega",
+          "En su caja metálica, lista para regalar",
+          "Imágenes de uso ilustrativas."
+        ],
+        "role": "shopify-section-template--29204163625274__ficha",
+        "y": 4927
+      },
+      {
+        "heading": [
+          "ESTE JUEGO VS. OTRA TARDE DE PANTALLAS"
+        ],
+        "height": 543,
+        "lines": [
+          "ESTE JUEGO VS. OTRA TARDE DE PANTALLAS",
+          "Juego de emociones",
+          "Solo pantallas",
+          "Se juega en familia, en la mesa",
+          "Armas la carita y le pones nombre",
+          "Campana para el que termina primero",
+          "Caja metálica lista para regalar",
+          "Pagas al recibir y envío gratis"
+        ],
+        "role": "shopify-section-template--29204163625274__cmp",
+        "y": 5511
+      },
+      {
+        "heading": [
+          "Nos escriben así"
+        ],
+        "height": 713,
+        "lines": [
+          "Nos escriben así",
+          "2:09",
+          "‹",
+          "Carolina",
+          "HOY",
+          "¡Hola Carolina! ¿Ya te llegó el juego? 😊",
+          "2:04 p. m.",
+          "si ya llego, lo sacamos de la caja y lo pusimos en la cama del niño",
+          "2:06 p. m.",
+          "viene con la campana y las tarjetas",
+          "2:07 p. m.",
+          "¡Qué bueno! Gracias por contarnos 🙌",
+          "2:08 p. m.",
+          "+",
+          "11:27"
+        ],
+        "role": "shopify-section-template--29204163625274__whatsapp",
+        "y": 6054
+      },
+      {
+        "heading": [],
+        "height": 250,
+        "lines": [
+          "EN HOGARIVO LO VEMOS ASÍ:",
+          "Una tarde de Navidad sin pantallas: arma la carita, ponle nombre y toca la campana."
+        ],
+        "role": "shopify-section-template--29204163625274__manifesto",
+        "y": 6767
+      },
+      {
+        "heading": [],
+        "height": 250,
+        "lines": [
+          "EN HOGARIVO LO VEMOS ASÍ:",
+          "Una tarde de Navidad sin pantallas: arma la carita, ponle nombre y toca la campana."
+        ],
+        "role": "vo-man-template--29204163625274__manifesto",
+        "y": 6767
+      },
+      {
+        "heading": [
+          "Pagas cuando lo recibes"
+        ],
+        "height": 349,
+        "lines": [
+          "PAGAS AL RECIBIR",
+          "Pagas cuando lo recibes",
+          "Lo recibes, lo revisas y pagas al mensajero. Si tienes dudas, escríbenos por WhatsApp.",
+          "Pagas al recibir",
+          "Envío gratis",
+          "Te respondemos por WhatsApp"
+        ],
+        "role": "shopify-section-template--29204163625274__guarantee",
+        "y": 7016
+      },
+      {
+        "heading": [
+          "Pagas cuando lo recibes"
+        ],
+        "height": 349,
+        "lines": [
+          "PAGAS AL RECIBIR",
+          "Pagas cuando lo recibes",
+          "Lo recibes, lo revisas y pagas al mensajero. Si tienes dudas, escríbenos por WhatsApp.",
+          "Pagas al recibir",
+          "Envío gratis",
+          "Te respondemos por WhatsApp"
+        ],
+        "role": "template--29204163625274__guarantee",
+        "y": 7016
+      },
+      {
+        "heading": [
+          "Antes de pedirlo"
+        ],
+        "height": 347,
+        "lines": [
+          "PREGUNTAS FRECUENTES",
+          "Antes de pedirlo",
+          "¿Qué trae?",
+          "¿Para qué edad es?",
+          "¿Cómo se juega?",
+          "¿Pueden jugar varios?",
+          "¿Sirve de regalo?",
+          "¿Puedo pedir dos?",
+          "¿Cuánto demora en llegar?",
+          "¿Qué pasa si no me gusta?"
+        ],
+        "role": "shopify-section-template--29204163625274__faq_product",
+        "y": 7395
+      },
+      {
+        "heading": [
+          "Antes de pedirlo"
+        ],
+        "height": 347,
+        "lines": [
+          "PREGUNTAS FRECUENTES",
+          "Antes de pedirlo",
+          "¿Qué trae?",
+          "¿Para qué edad es?",
+          "¿Cómo se juega?",
+          "¿Pueden jugar varios?",
+          "¿Sirve de regalo?",
+          "¿Puedo pedir dos?",
+          "¿Cuánto demora en llegar?",
+          "¿Qué pasa si no me gusta?"
+        ],
+        "role": "template--29204163625274__faq_product",
+        "y": 7395
+      },
+      {
+        "heading": [
+          "Lo que dicen los que ya lo tienen"
+        ],
+        "height": 1271,
+        "lines": [
+          "Lo que dicen los que ya lo tienen",
+          "5",
+          "★",
+          "(10)",
+          "4",
+          "★",
+          "(1)",
+          "3",
+          "★",
+          "(0)",
+          "2",
+          "★",
+          "(0)",
+          "1",
+          "★"
+        ],
+        "role": "shopify-section-template--29204163625274__testimonials",
+        "y": 7754
+      },
+      {
+        "heading": [
+          "Lo que dicen los que ya lo tienen"
+        ],
+        "height": 1271,
+        "lines": [
+          "Lo que dicen los que ya lo tienen",
+          "5",
+          "★",
+          "(10)",
+          "4",
+          "★",
+          "(1)",
+          "3",
+          "★",
+          "(0)",
+          "2",
+          "★",
+          "(0)",
+          "1",
+          "★"
+        ],
+        "role": "me-ts-template--29204163625274__testimonials",
+        "y": 7754
+      }
+    ],
+    "tags": [
+      [
+        "",
+        "_rsi-buy-now-button-app-block-hook",
+        false
+      ]
+    ],
+    "text": "Ir directamente a la información del producto\nAbrir elemento multimedia 1 en una ventana modal\nAbrir elemento multimedia 2 en una ventana modal\nAbrir elemento multimedia 3 en una ventana modal\nAbrir elemento multimedia 4 en una ventana modal\nREGALO DE NAVIDAD\n★★★★★\n4,8 · 1.506 reseñas\nJuego de emociones: arma la carita, ponle nombre y toca la campana\n16 cubos con caritas, tarjetas de modelo y una campana, en una caja metálica lista para regalar.\n$79,900\n$109,900\nAHORRAS $30,000 · 27% OFF\n🧩 16 cubos\ncon caritas\n🔔 Campana\ny tarjetas de modelo\n🎁 Caja metálica\nlista para regalar\n📦 Pagas al recibir\nenvío gratis\nPRECIO DE NAVIDAD\nELIGE TU OFERTA\nLLEVA 1 JUEGO + 1 REGALO SORPRESA\nPRECIO ESPECIAL\n1 regalo sorpresa\nMEJOR PRECIO\n2 JUEGOS: EL 2.º A $36.900 + 2 REGALOS SORPRESA\n$116,800\n$159,800\nAHORRAS $43.000\n2 regalos sorpresa\nORDENAR AHORA 🚛\nENVIO GRATIS + PAGO EN CASA\nAntes de pedir\nEnvío y entrega\nCómo pagas\nSe rieron toda la noche.\n— Carolina M. ★★★★★\nMi nieto no lo suelta.\n— Luz Dary R. ★★★★★\nLlegó rápido. Pagué al recibir.\n— Diana P. ★★★★★\n‹\n›\nPAGAS AL RECIBIR\nENVÍO GRATIS A TODA COLOMBIA\nTE ATENDEMOS POR WHATSAPP\nENVÍO GRATIS\nCAJA DE REGALO\n2.º A $36.900\nLo que cuentan los que ya lo tienen\nCarolina M.\nMedellín\n★\n\"En familia\"\nLo jugamos mi hijo, su papá y yo en el comedor. El niño saca la tarjeta, arma la carita y toca la campana. Pagué al recibir.\nCompra verificada\nRosalba T.\nPereira\n\"Para los nietos\"\nMis dos nietos lo juegan en la sala: la niña arma la carita y el niño toca la campana, y se turnan. Ya pedí otro.\nBrayan S.\nBucaramanga\n\"Dos juegos\"\nPedí dos: uno para mi hija y otro para mi sobrina. El segundo me salió a $36.900. Mi hija me ganó la primera ronda.\n1 / 3\n¿PARA QUIÉN ES?\nPARA JUGAR EN FAMILIA\nSeis momentos en los que este juego se luce.\n1\n·\nLOS PAPÁS\nUna tarde sin pantallas.\n2\nLOS ABUELOS\nPara jugar con los nietos.\n3\nHERMANOS\nA ver quién arma primero.\n4\nAMIGO SECRETO\nUn detalle que sí se juega.\n5\nDE NAVIDAD\nRegalo en su caja metálica.\n6\nTARDES DE LLUVIA\nUn juego para la mesa.\nUna caja para la mesa y listo.\nUna tarde para jugar en familia\n16 cubos con caritas, tarjetas de modelo y una campana, todo en una caja metálica. Pagas cuando llega a tu casa.\nCÓMO SE USA\nAsí de fácil: 3 pasos\nSaca una tarjeta\n−\nCon una carita.\nArma la carita\nCon los cubos.\nToca la campana\nY a otra tarjeta.\nGUÍA GRATIS\n5 juegos de emociones para jugar en familia\n1. La carita de la tarjeta\nSacas una tarjeta y armas la misma carita con los cubos.\n2. Adivina cómo se siente\nUno arma una carita y los demás dicen qué emoción es.\n3. Carrera de campana\nEl primero que arma la carita y toca la campana gana la ronda.\n4. Cuéntame cuándo\nCada uno cuenta cuándo se sintió como la carita que armó.\n5. De memoria\nMiras la tarjeta 5 segundos, la tapas y armas la carita de memoria.\nPara jugar en la mesa, en la sala o en la sobremesa de Navidad.\nLO QUE RECIBES\nFicha del producto\nQué es\nJuego de emociones con cubos de caritas\nIncluye\n16 cubos, tarjetas de modelo, 1 campana y caja metálica\nCubos\n4 bloques de 2x2 cubos: azul, verde, amarillo y rojo\nEdad\nDesde 3 años, con un adulto cerca\nJugadores\nUno o varios, por turnos\nEntrega\nEn su caja metálica, lista para regalar\nImágenes de uso ilustrativas.\nESTE JUEGO VS. OTRA TARDE DE PANTALLAS\nJuego de emociones\nSolo pantallas\nSe juega en familia, en la mesa\nArmas la carita y le pones nombre\nCampana para el que termina primero\nCaja metálica lista para regalar\nPagas al recibir y envío gratis\nNos escriben así\n2:09\nCarolina\nHOY\n¡Hola Carolina! ¿Ya te llegó el juego? 😊\n2:04 p. m.\nsi ya llego, lo sacamos de la caja y lo pusimos en la cama del niño\n2:06 p. m.\nviene con la campana y las tarjetas\n2:07 p. m.\n¡Qué bueno! Gracias por contarnos 🙌\n2:08 p. m.\n+\n11:27\nDon Hernando\n¡Hola don Hernando! ¿Cómo le fue?\n11:20 a. m.\nbien, lo estoy envolviendo para mi sobrino\n11:25 a. m.\nla caja metálica quedó bonita para regalo\n11:26 a. m.\n¡Con gusto! El segundo te sale en $36.900 😊\n11:27 a. m.\nMensaje\n6:46\nAndrea\nAYER\n¡Hola Andrea! ¿Le gustó?\n6:40 p. m.\nsi, mi hija lo armo en su escritorio y toco la campana\n6:43 p. m.\npague al recibir\n¡Gracias por la confianza! ✨\n6:45 p. m.\nEN HOGARIVO LO VEMOS ASÍ:\nUna tarde de Navidad sin pantallas: arma la carita, ponle nombre y toca la campana.\nPagas cuando lo recibes\nLo recibes, lo revisas y pagas al mensajero. Si tienes dudas, escríbenos por WhatsApp.\nPagas al recibir\nEnvío gratis\nTe respondemos por WhatsApp\nPREGUNTAS FRECUENTES\nAntes de pedirlo\n¿Qué trae?\n¿Para qué edad es?\n¿Cómo se juega?\n¿Pueden jugar varios?\n¿Sirve de regalo?\n¿Puedo pedir dos?\n¿Cuánto demora en llegar?\n¿Qué pasa si no me gusta?\nLo que dicen los que ya lo tienen\n(10)\n(1)\n(0)\nlo jugamos con mi hijo y su papa en la sala, se rieron toda la noche\nAndrés F.\nlo compre para el amigo secreto de la oficina, llego en su cajita metalica y se ve bonito\nLuz Dary R.\nmi nieto lo arma solo y toca la campana, no lo suelta\nYuliana P.\nmi hijo de 5 años lo juega en la alfombra, le gusta armar las caritas\npedi dos, el segundo salio mas barato, uno para mi hija y otro para mi sobrina\nlo envolvi de regalo de Navidad para mi sobrino y se ve lindo con el lazo",
+    "title": "Juego de emociones con cubos y campana · Caritas para armar en familia – ViveOnline",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 9686,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "status": "CTA público sem abertura de formulário identificável com segurança."
+  },
+  "material": [],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 8319,
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Carrinho",
+        "label": "ORDENAR AHORA 🚛 ENVIO GRATIS + PAGO EN CASA",
+        "y": 858
+      }
+    ]
+  }
+}

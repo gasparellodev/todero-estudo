@@ -1,0 +1,601 @@
+{
+  "target": {
+    "slug": "faixa-elastica",
+    "label": "Faixa elástica FlexiFit",
+    "admin": "https://app.adminer.pro/users/me/products/67caee18e7bee800017941d9",
+    "sales": "https://tupedidocolombia.com/products/flexifit-band",
+    "lastAd": "https://tupedidocolombia.com/products/flexifit-band",
+    "ads": [
+      {
+        "file": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/07-Entreno en casa/Faixa elástica FlexiFit/C01-pidela-aqui-en-oferta-calidad-5-5-mas-de-700-c.jpg",
+        "url": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a2e669280b08f29be7",
+        "kind": ".jpg",
+        "obs": "**Evidência.** Produto ampliado, homem e mulher mais velhos realizando exercícios sentados. Chamada de manutenção da força em casa. CTA de pedido e pagamento em casa. Sem preço. **Hipótese.** **G3:** identificação com o público e contexto doméstico. Demonstrar resistência e movimentos adequados, sem promessas universais.",
+        "id": "C01",
+        "advertiser": "Tu Pedido Colombia 3",
+        "reuse": 1,
+        "days": 2
+      }
+    ],
+    "origin": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-3/07-Entreno en casa/Faixa elástica FlexiFit/ficha.md",
+    "backup": []
+  },
+  "adminer": {
+    "ads": "14",
+    "creatives": "13",
+    "grid": [
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a2e669280b08f29be7"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 2,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a3e669280b08f29bea"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a29c419bf33cb9a4e3"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a2dc4cbc195ddf852d"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Saiba Mais · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a2b935af2b4e3c5f5b"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a2ad66123230948163"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6b0bc2a2e669280b08f29be4"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5027ff86e38711b41f2e0a"
+      },
+      {
+        "advertiser": "Tu Pedido Colombia 3",
+        "desc": "Tu Pedido Colombia 3 · tupedidocolombia.com · ver mais ... · Calidad 5/5 ⭐⭐⭐⭐⭐ más de 700 · Comprar Agora · Favoritar · Adicionar à Esteira",
+        "reuse": 1,
+        "u": "https://app.adminer.pro/users/me/ads_premium/6a5027ff23b454c84c42e2ec"
+      }
+    ],
+    "sales": "https://tupedidocolombia.com/products/flexifit-band",
+    "seven": "0%",
+    "title": "FLEXIFIT BAND"
+  },
+  "folder": "/Users/gasparellodev/Documents/ChatGPT/minerador/garimpo-4/paginas/faixa-elastica-tupedidocolombia",
+  "url": "https://tupedidocolombia.com/products/flexifit-band",
+  "page": {
+    "animationCandidates": [
+      {
+        "alt": "",
+        "index": 3,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/1.webp?v=1795830652&width=480"
+        ],
+        "type": "candidate",
+        "y": 909
+      },
+      {
+        "alt": "",
+        "index": 4,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/Conservar_diseno_original_2x79.900_95cf75c0_2K.webp?v=1795830652&width=480"
+        ],
+        "type": "candidate",
+        "y": 909
+      },
+      {
+        "alt": "",
+        "index": 5,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/3.webp?v=1795830652&width=480"
+        ],
+        "type": "candidate",
+        "y": 909
+      },
+      {
+        "alt": "",
+        "index": 8,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/5037337584526363892.webp?v=1790788194&width=480"
+        ],
+        "type": "candidate",
+        "y": 2066
+      },
+      {
+        "alt": "",
+        "index": 9,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/5037337584526363894.webp?v=1790788259&width=480"
+        ],
+        "type": "candidate",
+        "y": 2685
+      },
+      {
+        "alt": "",
+        "index": 10,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/5037337584526363896.webp?v=1790788332&width=480"
+        ],
+        "type": "candidate",
+        "y": 3864
+      },
+      {
+        "alt": "",
+        "index": 11,
+        "priority": 0,
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/s/files/1/0720/3133/8770/files/5037337584526363895.webp?v=1790788504&width=480"
+        ],
+        "type": "candidate",
+        "y": 4542
+      }
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "blocker": false,
+    "blocks": [
+      {
+        "tag": "H2",
+        "text": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "y": 621
+      }
+    ],
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "CONTRAENTREGA",
+        "y": 686
+      },
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "COMPRA SEGURA",
+        "y": 686
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "¡PIDE AHORA Y PAGA AL RECIBIR! 🔥 ENVÍO GRATIS",
+        "y": 745
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "¡PIDE AHORA Y PAGA AL RECIBIR! 🔥 ENVÍO GRATIS",
+        "y": 4347
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "¡PIDE AHORA Y PAGA AL RECIBIR! 🔥 ENVÍO GRATIS",
+        "y": 5728
+      },
+      {
+        "fixed": false,
+        "kind": "CTA",
+        "label": "Tu Pedido Colombia",
+        "y": 7374
+      }
+    ],
+    "faq": [],
+    "fg": "rgba(252, 252, 252, 0.9)",
+    "h": 7444,
+    "media": [
+      {
+        "index": 0,
+        "poster": "",
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/videos/c/o/v/1665c8640f534b2ba25c279e7059a4a2.mp4"
+        ],
+        "type": "video",
+        "y": 1526
+      },
+      {
+        "index": 1,
+        "poster": "",
+        "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+        "shown": true,
+        "sources": [
+          "https://cdn.shopify.com/videos/c/o/v/49e85822437f41ffbfd43f7714a9b142.mp4"
+        ],
+        "type": "video",
+        "y": 3291
+      }
+    ],
+    "sections": [
+      {
+        "heading": [
+          "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5"
+        ],
+        "height": 778,
+        "lines": [
+          "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+          "ENVÍO GRATIS",
+          "CONTRAENTREGA",
+          "COMPRA SEGURA",
+          "¡PIDE AHORA Y PAGA AL RECIBIR!",
+          "🔥 ENVÍO GRATIS"
+        ],
+        "role": "SECTION",
+        "y": 63
+      },
+      {
+        "heading": [],
+        "height": 439,
+        "lines": [],
+        "role": "SECTION",
+        "y": 899
+      },
+      {
+        "heading": [],
+        "height": 551,
+        "lines": [
+          "✅ DESCUBRE LA BANDA FIT FLEX",
+          "Diseñada con 6 cuerdas de alta densidad para máxima resistencia y total seguridad en cada movimiento."
+        ],
+        "role": "SECTION",
+        "y": 1401
+      },
+      {
+        "heading": [],
+        "height": 587,
+        "lines": [
+          "¿CANSADA DE LA RIGIDEZ Y EL DOLOR EN EL CUERPO AL MOVERTE?",
+          "Una solución práctica y segura para tu rutina diaria",
+          "VER ANTES Y DESPUÉS"
+        ],
+        "role": "SECTION",
+        "y": 1952
+      },
+      {
+        "heading": [],
+        "height": 620,
+        "lines": [
+          "🚨¡BANDAS COMUNES VS BANDA DE 6 CUERDAS!",
+          "Bandas comunes: Se rompen rápido, se deforman y resbalan en los pies.",
+          "VER LA COMPARATIVA"
+        ],
+        "role": "SECTION",
+        "y": 2539
+      },
+      {
+        "heading": [],
+        "height": 605,
+        "lines": [
+          "⚡ ¡ENTRENA EN CASA CON TOTAL COMODIDAD!",
+          "La forma más fácil y segura de activar tu cuerpo",
+          "VER BENEFICIOS"
+        ],
+        "role": "SECTION",
+        "y": 3159
+      },
+      {
+        "heading": [],
+        "height": 573,
+        "lines": [
+          "📦 ¡ESTO ES LO QUE RECIBIRÁS!",
+          "Energía y comodidad para tu día a día",
+          "VER QUÉ INCLUYE"
+        ],
+        "role": "SECTION",
+        "y": 3764
+      },
+      {
+        "heading": [],
+        "height": 109,
+        "lines": [
+          "¡PIDE AHORA Y PAGA AL RECIBIR!",
+          "🔥 ENVÍO GRATIS"
+        ],
+        "role": "SECTION",
+        "y": 4335
+      },
+      {
+        "heading": [],
+        "height": 637,
+        "lines": [
+          "¡LO QUE DICEN QUIENES YA LA USAN!",
+          "⭐⭐⭐⭐⭐ Opiniones de clientes"
+        ],
+        "role": "SECTION",
+        "y": 4443
+      },
+      {
+        "heading": [],
+        "height": 507,
+        "lines": [
+          "🔴¡PREGUNTAS FRECUENTES!",
+          "Respuestas claras sobre LA BANDA FIT FLEX antes de realizar tu pedido",
+          "1. ¿Se rompe o se deforma con el uso continuo?",
+          "No. Cuenta con 6 cuerdas elásticas de alta resistencia diseñadas para mantener su elasticidad sin deformarse ni romperse.",
+          "2. ¿Sirve para personas mayores o en terapia de movilidad?",
+          "Sí. Su resistencia progresiva y soporte antideslizante permiten ejercitarse de forma segura y sin impacto articular perjudicial.",
+          "3. ¿Qué partes del cuerpo puedo ejercitar?",
+          "Permite un entrenamiento integral: brazos, hombros, espalda, abdomen, glúteos y piernas.",
+          "4. ¿Ocupa mucho espacio o es difícil de guardar?",
+          "No. Es compacta y muy ligera, por lo que puedes doblarla y guardarla en cualquier cajón o bolso sin ocupar espacio."
+        ],
+        "role": "SECTION",
+        "y": 5079
+      },
+      {
+        "heading": [],
+        "height": 100,
+        "lines": [
+          "⚡ ¡ACTÍVATE CON MÁS CONFIANZA!",
+          "Terapia y entrenamiento en un solo producto"
+        ],
+        "role": "SECTION",
+        "y": 5587
+      },
+      {
+        "heading": [],
+        "height": 139,
+        "lines": [
+          "¡PIDE AHORA Y PAGA AL RECIBIR!",
+          "🔥 ENVÍO GRATIS"
+        ],
+        "role": "SECTION",
+        "y": 5686
+      },
+      {
+        "heading": [],
+        "height": 96,
+        "lines": [
+          "✅¡PIDE HOY Y PAGA AL RECIBIR!"
+        ],
+        "role": "SECTION",
+        "y": 5825
+      }
+    ],
+    "tags": [
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-overwrite",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product",
+        true
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        true
+      ],
+      [
+        "_rsi-buy-now-button-floating",
+        "_rsi-buy-now-button-floating",
+        false
+      ],
+      [
+        "_rsi-buy-now-button",
+        "_rsi-buy-now-button _rsi-buy-now-button-shaker _rsi-buy-now-button-with-subtitle _rsi-buy-now-button-product-floating",
+        false
+      ],
+      [
+        "",
+        "_rsi-buy-now-button-subtitle",
+        false
+      ]
+    ],
+    "text": "PAGO CONTRAENTREGA\nENVÍO GRATIS\nÚLTIMOS EN OFERTA\nGARANTÍA\n💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5\nCONTRAENTREGA\nCOMPRA SEGURA\n¡PIDE AHORA Y PAGA AL RECIBIR!\n🔥 ENVÍO GRATIS\n👁️ MÍRALA DE CERCA\nConoce la banda multifuncional Fit Flex\n💪 RESISTENTE\n🛡️ SEGURA\n🔄 MULTIFUNCIONAL\n6 CUERDAS\n✅ DESCUBRE LA BANDA FIT FLEX\nDiseñada con 6 cuerdas de alta densidad para máxima resistencia y total seguridad en cada movimiento.\n¿CANSADA DE LA RIGIDEZ Y EL DOLOR EN EL CUERPO AL MOVERTE?\nUna solución práctica y segura para tu rutina diaria\nVER ANTES Y DESPUÉS\n🚨¡BANDAS COMUNES VS BANDA DE 6 CUERDAS!\nBandas comunes: Se rompen rápido, se deforman y resbalan en los pies.\nVER LA COMPARATIVA\n⚡ ¡ENTRENA EN CASA CON TOTAL COMODIDAD!\nLa forma más fácil y segura de activar tu cuerpo\nVER BENEFICIOS\n📦 ¡ESTO ES LO QUE RECIBIRÁS!\nEnergía y comodidad para tu día a día\nVER QUÉ INCLUYE\n¡LO QUE DICEN QUIENES YA LA USAN!\n⭐⭐⭐⭐⭐ Opiniones de clientes\n🔴¡PREGUNTAS FRECUENTES!\nRespuestas claras sobre LA BANDA FIT FLEX antes de realizar tu pedido\n1. ¿Se rompe o se deforma con el uso continuo?\nNo. Cuenta con 6 cuerdas elásticas de alta resistencia diseñadas para mantener su elasticidad sin deformarse ni romperse.\n2. ¿Sirve para personas mayores o en terapia de movilidad?\nSí. Su resistencia progresiva y soporte antideslizante permiten ejercitarse de forma segura y sin impacto articular perjudicial.\n3. ¿Qué partes del cuerpo puedo ejercitar?\nPermite un entrenamiento integral: brazos, hombros, espalda, abdomen, glúteos y piernas.\n4. ¿Ocupa mucho espacio o es difícil de guardar?\nNo. Es compacta y muy ligera, por lo que puedes doblarla y guardarla en cualquier cajón o bolso sin ocupar espacio.\n⚡ ¡ACTÍVATE CON MÁS CONFIANZA!\nTerapia y entrenamiento en un solo producto\n✅¡PIDE HOY Y PAGA AL RECIBIR!\nPídelo en WhatsApp",
+    "title": "FLEXIFIT BAND – Tu Pedido Colombia",
+    "vh": 896,
+    "vw": 414
+  },
+  "status": "Vitrine observada.",
+  "screens": [
+    {
+      "name": "parte-1.jpg",
+      "y": 0,
+      "height": 7444,
+      "width": 414
+    }
+  ],
+  "form": {
+    "app": "Releasit",
+    "fields": [
+      {
+        "name": "Nombre",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Apellidos",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Departamento",
+        "required": true,
+        "type": "select-one"
+      },
+      {
+        "name": "Ciudad",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Dirección Completa + Barrio y Localidad",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "Número",
+        "required": true,
+        "type": "tel"
+      }
+    ],
+    "offers": [
+      "$59.900,00",
+      "$119.800,00",
+      "$79.900,00",
+      "$179.700,00",
+      "$99.900,00",
+      "Subtotal",
+      "Envío",
+      "Total",
+      "¡Oferta! puedes Agregar 2 Rodilleras Profesionales por sólo $15.000,00 adicionales.",
+      "¡CONFIRMA TU PEDIDO! $59.900,00",
+      "🎉Felicidades tienes envío GRATIS"
+    ],
+    "sections": [
+      "🔥1x Banda Fit flex",
+      "1 BANDA",
+      "$59.900,00",
+      "⭐2x Bandas Fit Flex",
+      "2 BANDAS",
+      "$119.800,00",
+      "$79.900,00",
+      "🎉3x Bandas Fit flex",
+      "3 BANDAS",
+      "$179.700,00",
+      "$99.900,00",
+      "Subtotal",
+      "Envío",
+      "GRATIS",
+      "Total",
+      "Nombres*",
+      "Apellidos*",
+      "Departamento*",
+      "Departamento",
+      "Bogotá",
+      "Amazonas",
+      "Antioquia",
+      "Arauca",
+      "Archipiélago de San Andrés Providencia y Santa Catalina",
+      "Atlántico",
+      "Bolívar"
+    ],
+    "status": "Abertura observada sem preenchimento e sem envio."
+  },
+  "material": [
+    {
+      "index": 0,
+      "poster": "",
+      "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/videos/c/o/v/1665c8640f534b2ba25c279e7059a4a2.mp4"
+      ],
+      "type": "video",
+      "y": 1526,
+      "file": "video-01.mp4"
+    },
+    {
+      "index": 1,
+      "poster": "",
+      "section": "💎BANDA MULTIFUNCIONAL FIT FLEX I 6 CUERDASI⭐⭐⭐⭐⭐4.9/5",
+      "shown": true,
+      "sources": [
+        "https://cdn.shopify.com/videos/c/o/v/49e85822437f41ffbfd43f7714a9b142.mp4"
+      ],
+      "type": "video",
+      "y": 3291,
+      "issue": "A interface não devolveu o arquivo de vídeo no prazo."
+    }
+  ],
+  "captureBefore": {
+    "viewport": 1280,
+    "height": 11869,
+    "ctas": [
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "CONTRAENTREGA",
+        "y": 1117
+      },
+      {
+        "fixed": false,
+        "kind": "Âncora",
+        "label": "COMPRA SEGURA",
+        "y": 1117
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "¡PIDE AHORA Y PAGA AL RECIBIR! 🔥 ENVÍO GRATIS",
+        "y": 1179
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "¡PIDE AHORA Y PAGA AL RECIBIR! 🔥 ENVÍO GRATIS",
+        "y": 7762
+      },
+      {
+        "fixed": false,
+        "kind": "Releasit",
+        "label": "¡PIDE AHORA Y PAGA AL RECIBIR! 🔥 ENVÍO GRATIS",
+        "y": 10441
+      },
+      {
+        "fixed": false,
+        "kind": "CTA",
+        "label": "Tu Pedido Colombia",
+        "y": 11854
+      }
+    ]
+  }
+}
